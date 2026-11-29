@@ -1,27 +1,27 @@
 {
-  "generated": "2026-11-28T15:10:35.834715-05:00",
-  "count": 735,
-  "cancelled": 86,
+  "generated": "2026-11-29T02:34:45.526362-05:00",
+  "count": 666,
+  "cancelled": 133,
   "regions": {
-    "us": 443,
-    "europe": 292,
+    "us": 453,
+    "europe": 213,
     "mexico": 0
   },
   "sources": {
     "poetry-project": 4,
     "brown-arts": 13,
-    "harvard-film-archive": 9,
-    "gwu-arts": 99,
+    "harvard-film-archive": 8,
+    "gwu-arts": 101,
     "redcat": 17,
-    "berkeley-arts": 31,
-    "northwest-film-forum": 84,
-    "artsatl": 178,
+    "berkeley-arts": 20,
+    "northwest-film-forum": 80,
+    "artsatl": 179,
     "noma": 8,
     "cac-new-orleans": 3,
     "ica-london": 3,
-    "matadero-madrid": 11,
-    "cccb": 140,
-    "silent-green": 56
+    "matadero-madrid": 6,
+    "cccb": 138,
+    "silent-green": 55
   },
   "errors": {
     "chicago-humanities": "No current Chicago Humanities events found",
