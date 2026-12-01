@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:31:32.804344-05:00",
+  "updated": "2026-11-30T21:17:46.583800-05:00",
   "events": {
     "74ee0c22537578607ca2c98bc02f@global-arts-culture": {
       "source": "poetry-project",
@@ -2075,57 +2075,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "58add1a7677fb288bc5ba4ad346d@global-arts-culture": {
-      "source": "gwu-arts",
-      "source_id": "54312633362741-2027-01-21T13:00:00-05:00",
-      "title": "Cannupa Hanska Luger’s REFLECT",
-      "start": "2027-01-21T13:00:00-05:00",
-      "end": "2027-01-21T17:00:00-05:00",
-      "venue": "Flagg Building",
-      "address": "500 17th Street NW, Washington DC 20006",
-      "city": "Washington, DC",
-      "country": "United States",
-      "region": "us",
-      "category": "Arts & Culture",
-      "url": "https://calendar.gwu.edu/event/cannupa-hanska-lugers-reflect",
-      "description": "REFLECT traces the evolution of artist Cannuap Hanska Luger’s Mirror Shield Project . In 2016, when the Dakota Access Pipeline threatened the waters of his ancestral homelands, Luger circulated a video demonstrating how to make “mirror shields” from inexpensive materials. Conceived during the Indigenous-led resistance at Standing Rock, North Dakota, the tutorial functioned as a call to collective action, an invitation for people across the country to stand in solidarity with the Water Protectors. Carried by Water Protectors in frontline actions and collective formations, the mirrored surfaces offered protection while redirecting the field of vision. More than a thousand mirror shields were c",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "1e0acf4dd376c94bb8dd638ee63c@global-arts-culture": {
-      "source": "gwu-arts",
-      "source_id": "54569894817945-2027-01-21T13:00:00-05:00",
-      "title": "Eric Gottesman’s NIGHT AND DAY",
-      "start": "2027-01-21T13:00:00-05:00",
-      "end": "2027-01-21T17:00:00-05:00",
-      "venue": "Flagg Building",
-      "address": "500 17th Street NW, Washington DC 20006",
-      "city": "Washington, DC",
-      "country": "United States",
-      "region": "us",
-      "category": "Arts & Culture",
-      "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
-      "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay, written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artists",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "99c81aceea53d3a617c7872d8e75@global-arts-culture": {
-      "source": "gwu-arts",
-      "source_id": "54312633362741-2027-01-22T13:00:00-05:00",
-      "title": "Cannupa Hanska Luger’s REFLECT",
-      "start": "2027-01-22T13:00:00-05:00",
-      "end": "2027-01-22T17:00:00-05:00",
-      "venue": "Flagg Building",
-      "address": "500 17th Street NW, Washington DC 20006",
-      "city": "Washington, DC",
-      "country": "United States",
-      "region": "us",
-      "category": "Arts & Culture",
-      "url": "https://calendar.gwu.edu/event/cannupa-hanska-lugers-reflect",
-      "description": "REFLECT traces the evolution of artist Cannuap Hanska Luger’s Mirror Shield Project . In 2016, when the Dakota Access Pipeline threatened the waters of his ancestral homelands, Luger circulated a video demonstrating how to make “mirror shields” from inexpensive materials. Conceived during the Indigenous-led resistance at Standing Rock, North Dakota, the tutorial functioned as a call to collective action, an invitation for people across the country to stand in solidarity with the Water Protectors. Carried by Water Protectors in frontline actions and collective formations, the mirrored surfaces offered protection while redirecting the field of vision. More than a thousand mirror shields were c",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "4ef6cc12730d873c81afbeca349f@global-arts-culture": {
       "source": "redcat",
       "source_id": "https://www.redcat.org/events/calarts-winter-dance-festival-2026-12-04T20:00:00-08:00",
@@ -2636,23 +2585,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "9e63e8e3ad49145cbc58734e4c23@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "334209-2026-12-01T11:00:00-08:00",
-      "title": "Exhibit | An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72",
-      "start": "2026-12-01T11:00:00-08:00",
-      "end": "2026-12-01T16:00:00-08:00",
-      "venue": "2121 Allston Way, Berkeley, CA 94720",
-      "address": "2121 Allston Way, Berkeley, CA 94720",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/330968-exhibit-an-archive-of-archives-roman-vishniacs",
-      "description": "An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72 shares some of Vishniac’s iconic images documenting Jewish life in Central and Eastern Europe between 1930 and 1940. The exhibition closes Dec 17, 2026.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "a84fd3bf5599258f6ada8790e278@global-arts-culture": {
       "source": "berkeley-arts",
       "source_id": "334266-2026-12-01T11:00:00-08:00",
@@ -2684,6 +2616,23 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330842-nancy-lee-katz-a-private-pantheon-part-1",
       "description": "Nancy Lee Katz: A Private Pantheon explores the artist’s decades-long effort to photograph artists, writers, musicians, and thinkers she admired, including Justice Ruth Bader Ginsburg, Stephen Sondheim, Philip Glass, Elie Wiesel, and Seiji Ozawa. Part 1 on view through Dec 17, 2026.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "9e63e8e3ad49145cbc58734e4c23@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334209-2026-12-01T11:00:00-08:00",
+      "title": "Exhibit | An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72",
+      "start": "2026-12-01T11:00:00-08:00",
+      "end": "2026-12-01T16:00:00-08:00",
+      "venue": "2121 Allston Way, Berkeley, CA 94720",
+      "address": "2121 Allston Way, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330968-exhibit-an-archive-of-archives-roman-vishniacs",
+      "description": "An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72 shares some of Vishniac’s iconic images documenting Jewish life in Central and Eastern Europe between 1930 and 1940. The exhibition closes Dec 17, 2026.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5203,6 +5152,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "cf9a8ae9950d7cec0819b7d29b99@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "324869-2026-12-10T19:30:00-05:00",
+      "title": "Cam Kirk Studios: Night School Final Exam",
+      "start": "2026-12-10T19:30:00-05:00",
+      "end": "2026-12-10T21:30:00-05:00",
+      "venue": "Center Stage Theater",
+      "address": "Center Stage Theater, Atlanta, 30309",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/cam-kirk-studios-night-school-final-exam/",
+      "description": "Cam Kirk Studios presents Night School Final Exam, a live photography competition showcasing emerging photographers and creative talent. Following a qualifier featuring 30 teams, the top 10 finalists will compete at Center Stage in Atlanta. Participants will use identical camera and lighting setups to showcase their photography skills and creativity, with models styled in PUMA. Join Cam Kirk Studios for an evening celebrating photography, artistic expression, and emerging creative talent. Event Website: https://www.camkirkstudios.com/finalexams Tickets: https://www.ticketmaster.com/event/0E00653CC775E233 Venue: https://www.centerstage-atlanta.com/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "57e49ac6131b71565a95c8a72c94@global-arts-culture": {
       "source": "artsatl",
       "source_id": "10050110-2026-12-10T20:00:00-05:00",
@@ -5339,6 +5305,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "393d3d728e73f01ffef1c0c42c58@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10055054-2026-12-11T20:00:00-05:00",
+      "title": "Christmas with Atlanta Master Chorale",
+      "start": "2026-12-11T20:00:00-05:00",
+      "end": "2026-12-11T21:30:00-05:00",
+      "venue": "Schwartz Center for Performing Arts",
+      "address": "Emory University, 1700 N Decatur Rd, Atlanta, GA, 30307",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Music",
+      "url": "https://www.artsatl.org/event/christmas-with-atlanta-master-chorale-2/2026-12-11/",
+      "description": "Atlanta Master Chorale’s largest and most beloved concert of the year returns — and this season, it returns with an announcement that will define the city’s cultural calendar through the holiday season. Internationally acclaimed mezzo-soprano Jamie Barton is coming home to Atlanta. Barton makes her first appearance with Atlanta Master Chorale since Christmas 2013 — returning not simply as an admired regional artist, but as one of the defining mezzo-sopranos of her generation, a 2026 Grammy Award winner for Best Opera Recording, and an artist whose career has placed her on the stages of the Metropolitan Opera, the Royal Opera House Covent Garden, the Bayreuth Festival, and the world’s great c",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "34c7a75859e6196d2b319e7bbd4f@global-arts-culture": {
       "source": "artsatl",
       "source_id": "10052388-2026-12-11T22:00:00-05:00",
@@ -5373,6 +5356,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "91cd2bec9a96e11574c4e771f269@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10055055-2026-12-12T16:00:00-05:00",
+      "title": "Christmas with Atlanta Master Chorale",
+      "start": "2026-12-12T16:00:00-05:00",
+      "end": "2026-12-12T17:30:00-05:00",
+      "venue": "Schwartz Center for Performing Arts",
+      "address": "Emory University, 1700 N Decatur Rd, Atlanta, GA, 30307",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Music",
+      "url": "https://www.artsatl.org/event/christmas-with-atlanta-master-chorale-2/2026-12-12/1/",
+      "description": "Atlanta Master Chorale’s largest and most beloved concert of the year returns — and this season, it returns with an announcement that will define the city’s cultural calendar through the holiday season. Internationally acclaimed mezzo-soprano Jamie Barton is coming home to Atlanta. Barton makes her first appearance with Atlanta Master Chorale since Christmas 2013 — returning not simply as an admired regional artist, but as one of the defining mezzo-sopranos of her generation, a 2026 Grammy Award winner for Best Opera Recording, and an artist whose career has placed her on the stages of the Metropolitan Opera, the Royal Opera House Covent Garden, the Bayreuth Festival, and the world’s great c",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "b1a8a59f33965e3f012299268440@global-arts-culture": {
       "source": "artsatl",
       "source_id": "10043618-2026-12-12T18:00:00-05:00",
@@ -5387,6 +5387,23 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/a-fine-line/2026-12-12/",
       "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e176e782ee640d2047ce6090c170@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10055048-2026-12-12T19:00:00-05:00",
+      "title": "Dear Mama’s Girls",
+      "start": "2026-12-12T19:00:00-05:00",
+      "end": "2026-12-12T22:00:00-05:00",
+      "venue": "City of South Fulton Southwest Arts Center",
+      "address": "915 New Hope Rd SW, Atlanta, 30331",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/dear-mamas-girls/2026-12-12/",
+      "description": "Celebrate the power of storytelling with the City of South Fulton’s presentation of “Dear Mama’s Girls”, a heartfelt dramatic production about family, sisterhood and the bonds between women. The performances will take place Saturday, December 12, and Sunday, December 13, at the Southwest Arts Center. Doors open at 7 p.m., with the show beginning at 8 p.m. each evening. Set in 1998 in the green room of “The Ricky Jones Show”, the play follows two estranged sisters brought face-to-face after years of silence, pride and unfinished business. What starts as a lighthearted TV appearance soon unfolds into an emotional reckoning as long-buried family truths come to light. Dear Mama’s Girls is a cele",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5458,6 +5475,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "2b485ac1287ac7b9b76f50ae9279@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10055056-2026-12-12T20:00:00-05:00",
+      "title": "Christmas with Atlanta Master Chorale",
+      "start": "2026-12-12T20:00:00-05:00",
+      "end": "2026-12-12T21:30:00-05:00",
+      "venue": "Schwartz Center for Performing Arts",
+      "address": "Emory University, 1700 N Decatur Rd, Atlanta, GA, 30307",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Music",
+      "url": "https://www.artsatl.org/event/christmas-with-atlanta-master-chorale-2/2026-12-12/2/",
+      "description": "Atlanta Master Chorale’s largest and most beloved concert of the year returns — and this season, it returns with an announcement that will define the city’s cultural calendar through the holiday season. Internationally acclaimed mezzo-soprano Jamie Barton is coming home to Atlanta. Barton makes her first appearance with Atlanta Master Chorale since Christmas 2013 — returning not simply as an admired regional artist, but as one of the defining mezzo-sopranos of her generation, a 2026 Grammy Award winner for Best Opera Recording, and an artist whose career has placed her on the stages of the Metropolitan Opera, the Royal Opera House Covent Garden, the Bayreuth Festival, and the world’s great c",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "693a7903bd103fe5b6fd63085f08@global-arts-culture": {
       "source": "artsatl",
       "source_id": "10051420-2026-12-12T22:00:00-05:00",
@@ -5475,6 +5509,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "0d7e2fe804a7d930598fe5f276b4@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "324828-2026-12-13T11:30:00-05:00",
+      "title": "Boeven Market: A Winter Market Under the Elms",
+      "start": "2026-12-13T11:30:00-05:00",
+      "end": "2026-12-13T18:00:00-05:00",
+      "venue": "Halfway Crooks Beer",
+      "address": "60 Georgia Avenue Southeast, Atlanta, 30312",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Arts & Culture",
+      "url": "https://www.artsatl.org/event/boeven-market-a-winter-market-under-the-elms/",
+      "description": "For one day only, Halfway Crooks transforms its Summerhill biergarten into a winter wonderland inspired by the Christmas markets of Europe. Snow covers the ground, lights glow through the elms, fire pits crackle, and warm glühwein makes the rounds. Browse handmade gifts from local Atlanta makers and vendors, take photos with Santa, and settle in by the fires. Then join the crowd for the day’s main event: animal poop bingo, where a sheep wanders a giant numbered grid and one lucky square takes the win. Inside, Halfway Crooks’ holiday pop-up, Boeven Bar, serves its full seasonal drink and food menu alongside the brewery’s German, Czech and Belgian-style lagers. It’s less a market than an exper",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "46c522f7f912c699c1203b2408ef@global-arts-culture": {
       "source": "artsatl",
       "source_id": "10043619-2026-12-13T18:00:00-05:00",
@@ -5489,6 +5540,23 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/a-fine-line/2026-12-13/",
       "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "2ac88c49ac9940f7a591692617d8@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10055049-2026-12-13T19:00:00-05:00",
+      "title": "Dear Mama’s Girls",
+      "start": "2026-12-13T19:00:00-05:00",
+      "end": "2026-12-13T22:00:00-05:00",
+      "venue": "City of South Fulton Southwest Arts Center",
+      "address": "915 New Hope Rd SW, Atlanta, 30331",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/dear-mamas-girls/2026-12-13/",
+      "description": "Celebrate the power of storytelling with the City of South Fulton’s presentation of “Dear Mama’s Girls”, a heartfelt dramatic production about family, sisterhood and the bonds between women. The performances will take place Saturday, December 12, and Sunday, December 13, at the Southwest Arts Center. Doors open at 7 p.m., with the show beginning at 8 p.m. each evening. Set in 1998 in the green room of “The Ricky Jones Show”, the play follows two estranged sisters brought face-to-face after years of silence, pride and unfinished business. What starts as a lighthearted TV appearance soon unfolds into an emotional reckoning as long-buried family truths come to light. Dear Mama’s Girls is a cele",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5999,6 +6067,23 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/a-fine-line/2026-12-19/",
       "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "50a534826cbca7b956500235dd7a@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "324842-2026-12-19T18:00:00-05:00",
+      "title": "Boeven Ball: A Krampus Masquerade",
+      "start": "2026-12-19T18:00:00-05:00",
+      "end": "2026-12-19T23:30:00-05:00",
+      "venue": "Halfway Crooks Beer",
+      "address": "60 Georgia Avenue Southeast, Atlanta, 30312",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Dance",
+      "url": "https://www.artsatl.org/event/boeven-ball-a-krampus-masquerade/",
+      "description": "On Saturday, December 19, Halfway Crooks throws a Krampus masquerade in its Summerhill brewery, with an all-inclusive buffet, drinks all night, a DJ dance party and a horned guest of honor who has been watching all year. Wear a mask. Horns are encouraged.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -6903,159 +6988,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "80d260376c01d2a5c137a1b35b09@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10045522-2026-12-30T08:30:00-05:00",
-      "title": "Puppet Camp",
-      "start": "2026-12-30T08:30:00-05:00",
-      "end": "2026-12-30T15:00:00-05:00",
-      "venue": "Center for Puppetry Arts",
-      "address": "1404 Spring Street NW, Atlanta, 30309",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-30/",
-      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "58f200dee976c51fbc11bd69a784@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10043636-2026-12-30T18:00:00-05:00",
-      "title": "A FINE LINE",
-      "start": "2026-12-30T18:00:00-05:00",
-      "end": "2026-12-30T20:00:00-05:00",
-      "venue": "Spalding Nix Fine Art",
-      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-30/",
-      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f5fe0670e31afb19d5cb597012b8@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10046049-2026-12-30T19:30:00-05:00",
-      "title": "illumine 2026",
-      "start": "2026-12-30T19:30:00-05:00",
-      "end": "2026-12-30T23:00:00-05:00",
-      "venue": "Oakland Cemetery",
-      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-30/",
-      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d667fa7f0a9d2d1774833ce69695@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10050130-2026-12-30T20:00:00-05:00",
-      "title": "“The Foreigner”, a comedy by Larry Shue",
-      "start": "2026-12-30T20:00:00-05:00",
-      "end": "2026-12-30T22:00:00-05:00",
-      "venue": "Virginia-Highlands Church",
-      "address": "743 Virginia Ave NE, Atlanta",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-30/",
-      "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "95e08b6c10de86c091f3db3a8b53@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10045523-2026-12-31T08:30:00-05:00",
-      "title": "Puppet Camp",
-      "start": "2026-12-31T08:30:00-05:00",
-      "end": "2026-12-31T15:00:00-05:00",
-      "venue": "Center for Puppetry Arts",
-      "address": "1404 Spring Street NW, Atlanta, 30309",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-31/",
-      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "15133fdb26ab21cb202d4b530708@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10043637-2026-12-31T18:00:00-05:00",
-      "title": "A FINE LINE",
-      "start": "2026-12-31T18:00:00-05:00",
-      "end": "2026-12-31T20:00:00-05:00",
-      "venue": "Spalding Nix Fine Art",
-      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-31/",
-      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f821490028b3895cfdb1a05db281@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10046050-2026-12-31T19:30:00-05:00",
-      "title": "illumine 2026",
-      "start": "2026-12-31T19:30:00-05:00",
-      "end": "2026-12-31T23:00:00-05:00",
-      "venue": "Oakland Cemetery",
-      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-31/",
-      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e36c064b58a4ca8b5e142901cd50@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10050131-2026-12-31T20:00:00-05:00",
-      "title": "“The Foreigner”, a comedy by Larry Shue",
-      "start": "2026-12-31T20:00:00-05:00",
-      "end": "2026-12-31T22:00:00-05:00",
-      "venue": "Virginia-Highlands Church",
-      "address": "743 Virginia Ave NE, Atlanta",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-31/",
-      "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6f98b69c3328ec1d6e09a439ddba@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10045524-2027-01-01T08:30:00-05:00",
-      "title": "Puppet Camp",
-      "start": "2027-01-01T08:30:00-05:00",
-      "end": "2027-01-01T15:00:00-05:00",
-      "venue": "Center for Puppetry Arts",
-      "address": "1404 Spring Street NW, Atlanta, 30309",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/puppet-camp/2027-01-01/",
-      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "b4004ee51e60a9121b226fb0de41@global-arts-culture": {
       "source": "noma",
       "source_id": "94278-2026-12-02T17:30:00-06:00",
@@ -7229,9 +7161,9 @@
     "0a5b12c3c14496187edd553b580c@global-arts-culture": {
       "source": "ica-london",
       "source_id": "https://www.ica.art/talks",
-      "title": "Loading...   examining the future of art, culture & institutions",
-      "start": "2026-12-11",
-      "end": "2026-12-14",
+      "title": "MOMOSTAR: Unbaptising   Exhibition",
+      "start": "2026-12-01",
+      "end": "2026-12-07",
       "venue": "Institute of Contemporary Arts",
       "address": "The Mall, London SW1Y 5AH",
       "city": "London",
@@ -7239,7 +7171,41 @@
       "region": "europe",
       "category": "Talks & Events",
       "url": "https://www.ica.art/talks",
-      "description": "Celebrating ICA’s history of artistic risk-taking and critical conversation,  Loading...  brings together talks, performances, readings, screenings and music to examine the future of art, culture and institutions.",
+      "description": "MOMOSTAR  marks the culmination of Maite de Orbe’s artist residency at ICA, bringing together photography, moving image, installation, performance and sound to explore unbaptising:  an act of freeing something from the cultural expectations that shape what it is, or can become.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "614c38f460fb72849b06ae75c6ea@global-arts-culture": {
+      "source": "ica-london",
+      "source_id": "https://www.ica.art/films",
+      "title": "Jean-François Stévenin: Jurassic Man",
+      "start": "2026-12-02",
+      "end": "2026-12-20",
+      "venue": "Institute of Contemporary Arts",
+      "address": "The Mall, London SW1Y 5AH",
+      "city": "London",
+      "country": "United Kingdom",
+      "region": "europe",
+      "category": "Films",
+      "url": "https://www.ica.art/films",
+      "description": "A karate-trained, motorcycle-riding, wild man from the Jura, Jean-François Stévenin was a singular presence in French cinema. This series presents the UK public premieres of Stévenin’s inimitable films alongside the American films that shaped his unique sensibility and three of his greatest performances in films by other directors.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "c515205d4cde1af70c910e6a9e79@global-arts-culture": {
+      "source": "ica-london",
+      "source_id": "https://www.ica.art/live",
+      "title": "Planningtorock",
+      "start": "2026-12-04",
+      "end": null,
+      "venue": "Institute of Contemporary Arts",
+      "address": "The Mall, London SW1Y 5AH",
+      "city": "London",
+      "country": "United Kingdom",
+      "region": "europe",
+      "category": "Live",
+      "url": "https://www.ica.art/live",
+      "description": "Planningtorock - the long-running musical project of Tallinn-based artist, producer and composer Jam Rostron -  presents a special, one-off, headline show at the ICA this December They present a special, one-off, headline show at the ICA this December which will be filmed as part of a documentary about Planningtorock directed by Vic Lentaigne and Posy Dixon and produced by LUCA and Grey Moth.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -7308,6 +7274,23 @@
       "category": "Multidisciplinary",
       "url": "https://www.mataderomadrid.org/en/schedule/moving-invisible-ecopolitical-imagination-circle",
       "description": "Pablo Zamorano leads the workshop Moving the Invisible, which invites participants to develop practices of listening, movement, and perception around the waters of the Manzanares River. The session offers exercises in creative writing, somatic listening, and bodily grounding to explore how the sensory, material, symbolic, and ecological qualities of the territory can resonate in our bodies and become material for movement, voice, and sound. The aim is to play with ways of dialogue and translation between the human body and the body-territory, seeking other ways to listen, move, breathe, name, and bring to life the lives, memories, and relationships inhabiting the space between the river, the",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a7193ab4718fc0c61f1864f7b791@global-arts-culture": {
+      "source": "matadero-madrid",
+      "source_id": "https://www.mataderomadrid.org/en/schedule/presentation-2026-film-residencies-centro-de-residencias-artisticas-cineteca-2026-12-01T20:00:00+0100",
+      "title": "Presentation of the 2026 Film Residencies (Centro de residencias artísticas / Cineteca)",
+      "start": "2026-12-01T20:00:00+0100",
+      "end": "2026-12-01T20:00:00+0100",
+      "venue": "Sala Borau",
+      "address": "Plaza de Legazpi, 8, Madrid, 28045",
+      "city": "Madrid",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Multidisciplinary",
+      "url": "https://www.mataderomadrid.org/en/schedule/presentation-2026-film-residencies-centro-de-residencias-artisticas-cineteca",
+      "description": "Programme:Drones, desiertos y simulacros (Drones, Deserts and Simulacra) (Lucía Selva) A conversation about the war on cities.Tocar las palmas o dar palmetazos, que no es lo mismo (Clapping to a Beat or Slapping Hands, Which Is Not the Same Thing) (Julián Azcutia) This session sets out to share the main findings, progress, and questions that have emerged during the development of El ruido bello (The Beautiful Noise), drawn from fieldwork with its subjects and archival audiovisual research. It will also feature an audiovisual collage piece tracing the presence of the gesture of clapping throughout the history of cinema and audiovisual media.Sueño en Elm Street (A Nightmare on Elm Street / Dre",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9878,6 +9861,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "89fa83da790c4b698e6e73d21e67@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/ctm-2027-methoding-2027-01-22T18:00:00+01:00",
+      "title": "CTM 2027: Methoding",
+      "start": "2027-01-22T18:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Kuppelhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Festival,\n                \n                    Konzert",
+      "url": "https://www.silent-green.net/programm/detail/ctm-2027-methoding?tx_news_pi1%5Bday%5D=22&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=d0aeee3899d3b58cfcb39bd4c283bdaf",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "2bac035f1e15bc4e99f79244615d@global-arts-culture": {
       "source": "silent-green",
       "source_id": "https://www.silent-green.net/programm/detail/ctm-2027-eroeffnungskonzert-2027-01-22T20:00:00+01:00",
@@ -9891,6 +9891,57 @@
       "region": "europe",
       "category": "Festival,\n                \n                    Konzert",
       "url": "https://www.silent-green.net/programm/detail/ctm-2027-eroeffnungskonzert?tx_news_pi1%5Bday%5D=22&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=d0aeee3899d3b58cfcb39bd4c283bdaf",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f15dfd11fc117754c2bf6160a046@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/ctm-2027-in-listening-2027-01-23T18:00:00+01:00",
+      "title": "CTM 2027: In Listening",
+      "start": "2027-01-23T18:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Kuppelhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Festival,\n                \n                    Konzert",
+      "url": "https://www.silent-green.net/programm/detail/ctm-2027-in-listening?tx_news_pi1%5Bday%5D=23&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=b4d67480095ddccec927e73a7369139e",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "93866cfc18806d508d000f883768@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/ctm-2027-colliding-2027-01-23T20:00:00+01:00",
+      "title": "CTM 2027: Colliding",
+      "start": "2027-01-23T20:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Betonhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Festival,\n                \n                    Konzert",
+      "url": "https://www.silent-green.net/programm/detail/ctm-2027-colliding?tx_news_pi1%5Bday%5D=23&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=b4d67480095ddccec927e73a7369139e",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a574b3f394bf7c3dc74d1f3f37af@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/ctm-2027-echoing-2027-01-24T18:00:00+01:00",
+      "title": "CTM 2027: Echoing",
+      "start": "2027-01-24T18:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Kuppelhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Festival",
+      "url": "https://www.silent-green.net/programm/detail/ctm-2027-echoing?tx_news_pi1%5Bday%5D=24&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=b7fc30b82c2a2733204b97c163440b2c",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -10524,6 +10575,210 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "58add1a7677fb288bc5ba4ad346d@global-arts-culture": {
+      "source": "gwu-arts",
+      "source_id": "54312633362741-2027-01-21T13:00:00-05:00",
+      "title": "Cannupa Hanska Luger’s REFLECT",
+      "start": "2027-01-21T13:00:00-05:00",
+      "end": "2027-01-21T17:00:00-05:00",
+      "venue": "Flagg Building",
+      "address": "500 17th Street NW, Washington DC 20006",
+      "city": "Washington, DC",
+      "country": "United States",
+      "region": "us",
+      "category": "Arts & Culture",
+      "url": "https://calendar.gwu.edu/event/cannupa-hanska-lugers-reflect",
+      "description": "REFLECT traces the evolution of artist Cannuap Hanska Luger’s Mirror Shield Project . In 2016, when the Dakota Access Pipeline threatened the waters of his ancestral homelands, Luger circulated a video demonstrating how to make “mirror shields” from inexpensive materials. Conceived during the Indigenous-led resistance at Standing Rock, North Dakota, the tutorial functioned as a call to collective action, an invitation for people across the country to stand in solidarity with the Water Protectors. Carried by Water Protectors in frontline actions and collective formations, the mirrored surfaces offered protection while redirecting the field of vision. More than a thousand mirror shields were c",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "1e0acf4dd376c94bb8dd638ee63c@global-arts-culture": {
+      "source": "gwu-arts",
+      "source_id": "54569894817945-2027-01-21T13:00:00-05:00",
+      "title": "Eric Gottesman’s NIGHT AND DAY",
+      "start": "2027-01-21T13:00:00-05:00",
+      "end": "2027-01-21T17:00:00-05:00",
+      "venue": "Flagg Building",
+      "address": "500 17th Street NW, Washington DC 20006",
+      "city": "Washington, DC",
+      "country": "United States",
+      "region": "us",
+      "category": "Arts & Culture",
+      "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
+      "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay, written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artists",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "99c81aceea53d3a617c7872d8e75@global-arts-culture": {
+      "source": "gwu-arts",
+      "source_id": "54312633362741-2027-01-22T13:00:00-05:00",
+      "title": "Cannupa Hanska Luger’s REFLECT",
+      "start": "2027-01-22T13:00:00-05:00",
+      "end": "2027-01-22T17:00:00-05:00",
+      "venue": "Flagg Building",
+      "address": "500 17th Street NW, Washington DC 20006",
+      "city": "Washington, DC",
+      "country": "United States",
+      "region": "us",
+      "category": "Arts & Culture",
+      "url": "https://calendar.gwu.edu/event/cannupa-hanska-lugers-reflect",
+      "description": "REFLECT traces the evolution of artist Cannuap Hanska Luger’s Mirror Shield Project . In 2016, when the Dakota Access Pipeline threatened the waters of his ancestral homelands, Luger circulated a video demonstrating how to make “mirror shields” from inexpensive materials. Conceived during the Indigenous-led resistance at Standing Rock, North Dakota, the tutorial functioned as a call to collective action, an invitation for people across the country to stand in solidarity with the Water Protectors. Carried by Water Protectors in frontline actions and collective formations, the mirrored surfaces offered protection while redirecting the field of vision. More than a thousand mirror shields were c",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "80d260376c01d2a5c137a1b35b09@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10045522-2026-12-30T08:30:00-05:00",
+      "title": "Puppet Camp",
+      "start": "2026-12-30T08:30:00-05:00",
+      "end": "2026-12-30T15:00:00-05:00",
+      "venue": "Center for Puppetry Arts",
+      "address": "1404 Spring Street NW, Atlanta, 30309",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-30/",
+      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "58f200dee976c51fbc11bd69a784@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10043636-2026-12-30T18:00:00-05:00",
+      "title": "A FINE LINE",
+      "start": "2026-12-30T18:00:00-05:00",
+      "end": "2026-12-30T20:00:00-05:00",
+      "venue": "Spalding Nix Fine Art",
+      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-30/",
+      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "f5fe0670e31afb19d5cb597012b8@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10046049-2026-12-30T19:30:00-05:00",
+      "title": "illumine 2026",
+      "start": "2026-12-30T19:30:00-05:00",
+      "end": "2026-12-30T23:00:00-05:00",
+      "venue": "Oakland Cemetery",
+      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-30/",
+      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "d667fa7f0a9d2d1774833ce69695@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10050130-2026-12-30T20:00:00-05:00",
+      "title": "“The Foreigner”, a comedy by Larry Shue",
+      "start": "2026-12-30T20:00:00-05:00",
+      "end": "2026-12-30T22:00:00-05:00",
+      "venue": "Virginia-Highlands Church",
+      "address": "743 Virginia Ave NE, Atlanta",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-30/",
+      "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "95e08b6c10de86c091f3db3a8b53@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10045523-2026-12-31T08:30:00-05:00",
+      "title": "Puppet Camp",
+      "start": "2026-12-31T08:30:00-05:00",
+      "end": "2026-12-31T15:00:00-05:00",
+      "venue": "Center for Puppetry Arts",
+      "address": "1404 Spring Street NW, Atlanta, 30309",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-31/",
+      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "15133fdb26ab21cb202d4b530708@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10043637-2026-12-31T18:00:00-05:00",
+      "title": "A FINE LINE",
+      "start": "2026-12-31T18:00:00-05:00",
+      "end": "2026-12-31T20:00:00-05:00",
+      "venue": "Spalding Nix Fine Art",
+      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-31/",
+      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "f821490028b3895cfdb1a05db281@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10046050-2026-12-31T19:30:00-05:00",
+      "title": "illumine 2026",
+      "start": "2026-12-31T19:30:00-05:00",
+      "end": "2026-12-31T23:00:00-05:00",
+      "venue": "Oakland Cemetery",
+      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-31/",
+      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "e36c064b58a4ca8b5e142901cd50@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10050131-2026-12-31T20:00:00-05:00",
+      "title": "“The Foreigner”, a comedy by Larry Shue",
+      "start": "2026-12-31T20:00:00-05:00",
+      "end": "2026-12-31T22:00:00-05:00",
+      "venue": "Virginia-Highlands Church",
+      "address": "743 Virginia Ave NE, Atlanta",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-31/",
+      "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "6f98b69c3328ec1d6e09a439ddba@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10045524-2027-01-01T08:30:00-05:00",
+      "title": "Puppet Camp",
+      "start": "2027-01-01T08:30:00-05:00",
+      "end": "2027-01-01T15:00:00-05:00",
+      "venue": "Center for Puppetry Arts",
+      "address": "1404 Spring Street NW, Atlanta, 30309",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/puppet-camp/2027-01-01/",
+      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "76f8467542a298e398f4acae4f1c@global-arts-culture": {
       "source": "brown-arts",
       "source_id": "338354-2026-11-29T00:00:00-05:00",
@@ -10538,8 +10793,8 @@
       "category": " Open to the Public",
       "url": "https://events.brown.edu/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh",
       "description": "In her practice, Dayanita Singh experiments with form through photography, architecture, and books to create exhibitions. Using these mediums, Singh extends an invitation to audiences to question how books, and book-making, might transform a space into an exhibition. This show takes cues from Singh’s artist-led approach to exhibitions to explore the relationship between “making” and “reading.” With Singh’s Book Building (2022) as a blueprint, this exhibition analyzes book-making as an artistic practice, material form, and conceptual process. Works in the exhibition span Singh’s career, including Book Building (2022), Blue Book (2009), File Room (2013), Museum of Chance (2014), and Sent a Let",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "f761cac4a4519e9e239ff75c3cfb@global-arts-culture": {
       "source": "harvard-film-archive",
@@ -10555,8 +10810,8 @@
       "category": "Film",
       "url": "https://harvardfilmarchive.org/calendar/walesa-man-of-hope-2026-11",
       "description": "Once There Was History ... Andrzej Wajda ... — Directed by Andrzej Wajda,                     2013",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "b136666e8eaad45850922ebf268f@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10572,8 +10827,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/Library/event/288815-centering-philippine-and-filipinx-american",
       "description": "The Bancroft Library’s collections of materials relating to the Philippines span nearly 500 years. Highlights in this exhibit include a transcript of an Inquisitorial trial from 1646, a prayer book written in the Cebuano language, and UC Berkeley Filipino student publications from 1905 to the present. The exhibit also features selections from the personal papers of acclaimed author Jessica Hagedorn, including typewritten drafts of her novels, poetry, song lyrics, and a screenplay, as well as childhood drawings and writings. Open hours may vary. Please view the The Bancroft Library hours page for the most up-to-date information.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "a48f1fd7b56bbbe46c1f89deb1f8@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10589,8 +10844,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/329954-exhibit-de-y-para-el-pueblo-for-and-by-the-people-rev",
       "description": "The exhibition, De y para el pueblo / By and for the People: Revolutionary Mexican Prints, features highlights from The Bancroft Library’s extensive collection of prints.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "1fdf62623e402b886d6d8e3626e3@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10606,8 +10861,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "bee163d246061db9b6cb11c8c2ee@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10623,8 +10878,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/Library/event/330981-exhibit-kmij-mour-ijin-our-life-is-here",
       "description": "Kōmij Mour Ijin / Our Life Is Here at Doe Library brings together reproductions of works and interpretive material from the 2023 voyage, exploring climate change, the legacy of US nuclear testing, and Marshallese knowledge and resilience.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "7b119ff982decb90a3257fcc4a7b@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10640,8 +10895,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330194-photography-installation-remembering-the-future",
       "description": "At Giannini Hall, 36 photographs selected from the recently published Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands (Radius Books, © 2026) by Mark Klett and William L. Fox extend the two men’s decades-long collaboration tracing the nuclear history of the American West and the broader Pacific sphere.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "6de187f51d389288c436aba6c49b@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10657,8 +10912,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/lhs/event/337963-thanksgiving-week-potato-party",
       "description": "Join us during Thanksgiving Week as we show our appreciation for the humble potato!",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "4b7510dde925270775c72ad51e2a@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10674,8 +10929,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330905-exhibit-time-capsules-exploring-the-permanent",
       "description": "In celebrating 15 years at UC Berkeley, Time Capsules revisits ten out of the over thirty exhibitions presented since the Magnes opened the doors of its new academic home to the public.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "56144ea8c904f29dc83d8a24c315@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10691,8 +10946,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330841-nancy-lee-katz-a-private-pantheon-part-1",
       "description": "Nancy Lee Katz: A Private Pantheon explores the artist’s decades-long effort to photograph artists, writers, musicians, and thinkers she admired, including Justice Ruth Bader Ginsburg, Stephen Sondheim, Philip Glass, Elie Wiesel, and Seiji Ozawa. Part 1 on view through Dec 17, 2026.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "6bf4726004d80639848a1a24f8be@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10708,8 +10963,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/csas/event/326762-bampfa-exhibition-private-frontiers-media-legacies",
       "description": "On display from Sep 9 - Dec 13, 2026 | 11 am - 7 p.m. Bookended by the end of World War II in 1945 and the fall of the Berlin Wall in 1989, the Cold War was a transformative period in global history, marking both the end of the twentieth century and the waning of modernism. Though earlier historians defined the Cold War as the noncombative contest between the capitalist United States and the communist Soviet Union, recent interventions by scholars, artists, and writers have stressed that this period was also defined by the struggles for decolonization and national liberation movements across Asia and globally. Undeniable to the history of the Cold War is the crucial role that culture played ",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c7cbed032e4338f41c53b96e2385@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10725,8 +10980,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330967-exhibit-an-archive-of-archives-roman-vishniacs",
       "description": "An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72 shares some of Vishniac’s iconic images documenting Jewish life in Central and Eastern Europe between 1930 and 1940. The exhibition closes Dec 17, 2026.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "8f90884814de242d06532886ef61@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10742,8 +10997,8 @@
       "category": "Films",
       "url": "https://events.berkeley.edu/BAMPFA/event/331169-film-screening-white-nights",
       "description": "This adaptation of Fyodor Dostoyevsky’s tale about displaced, disconnected people drifting along crossing, doubling paths was shot in moody black-and-white on a soundstage simulacrum of Livorno, Italy. With it Luchino Visconti veered away from verisimilitude and toward an emphatically subjective style—from neorealism to neoromanticism. As a quiet man who accidentally befriends a troubled, lonely young woman (Maria Schell) and finds himself playing understudy for the absent object of her affections (Jean Marais), Marcello Mastroianni mingles subtly passionate yearnings with a characteristic note of annoyance. His character is both distrustful of and seduced by the romantic dreams that preoccu",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "306536ccb5e15a7bdab8d5f64ff6@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10759,8 +11014,8 @@
       "category": "Performing Arts",
       "url": "https://events.berkeley.edu/live/events/323989-cirque-kalabante-wow-world-of-words",
       "description": "Cirque Kalabanté brings traditional African movement and music into the Montreal circus arts tradition with WOW (World of Words) , a new production exploring the transmission of knowledge, the meeting of cultures, and the magic of shared respect. The troupe is led by Yamoussa Bangoura, a multidisciplinary artist of Guinean origin who realized his dream by founding a school of circus arts and directing a company specializing in African arts.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c8eaa6c5a692f375478671bb095a@global-arts-culture": {
       "source": "berkeley-arts",
@@ -10776,8 +11031,8 @@
       "category": "Films",
       "url": "https://events.berkeley.edu/BAMPFA/event/331170-film-screening-goodfellas",
       "description": "Working with trusted accomplices, including editor Thelma Schoonmaker, cinematographer Michael Ballhaus, actors Robert De Niro and Joe Pesci, and brilliant first-time collaborators Ray Liotta and Lorraine Bracco, Martin Scorsese combines varied cinematic styles, camera techniques, and a precisely executed collage of popular music, adapting Nicholas Pileggi’s chronicle of real-life Mafia associate Henry Hill. Hurtling through some twenty-five years of “family” life, the riveting Liotta gives voice to Hill’s chilling and funny first-person account. As focused on quotidian details as on dramatic moments, Scorsese wanted the movie to have a documentary feel, “as if you had 16mm cameras with thes",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "2865518434da3ee6111ab69fcd84@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -10793,8 +11048,8 @@
       "category": "Film",
       "url": "https://nwfilmforum.org/films/tokyo-story/",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "5e266791c50e3b6db5b3ec3f2123@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -10810,8 +11065,8 @@
       "category": "Film",
       "url": "https://nwfilmforum.org/films/late-autumn/",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "26da68380c79e3da3f1467384d6e@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -10827,8 +11082,8 @@
       "category": "Film",
       "url": "https://nwfilmforum.org/films/tokyo-story/",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "0e6335052e388c8f8a96c16963f5@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -10844,8 +11099,8 @@
       "category": "Film",
       "url": "https://nwfilmforum.org/films/late-autumn/",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c88b2f03210049904cf52dc1be8c@global-arts-culture": {
       "source": "artsatl",
@@ -10861,8 +11116,8 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/a-fine-line/2026-11-29/",
       "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "e72402be0d37a6744aa7ed207414@global-arts-culture": {
       "source": "artsatl",
@@ -10878,8 +11133,8 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/illumine-2026/2026-11-29/",
       "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "974e4eb300a6c2b320e64c575a99@global-arts-culture": {
       "source": "artsatl",
@@ -10895,8 +11150,8 @@
       "category": "Theater",
       "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-11-29/",
       "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "8fffe4099fd03f8cbd4688e9dbb0@global-arts-culture": {
       "source": "noma",
@@ -10912,25 +11167,8 @@
       "category": "Member Events",
       "url": "https://noma.org/event/museum-store-sunday/",
       "description": "Celebrate Museum Store Sunday with special deals in the NOMA Museum Shop! On Sunday, November 29 , customers can receive 10% off all regular-priced purchases made in the NOMA Museum Shop. Plus, members can receive 20% off all regular-priced purchases made this day. Can’t make it to the shop this day? You can still access Museum Store Sunday deals on shop.noma.org . Please note: the sale excludes discounted and clearance items. About Museum Store Sunday Launched in 2017, Museum Store Sunday is a global advocacy campaign that communicates the value and importance of museum stores directly to the general public. Happening annually on the Sunday of the Thanksgiving holiday weekend, Museum Store ",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "c515205d4cde1af70c910e6a9e79@global-arts-culture": {
-      "source": "ica-london",
-      "source_id": "https://www.ica.art/live",
-      "title": "Jack Wyllie",
-      "start": "2026-11-29",
-      "end": null,
-      "venue": "Institute of Contemporary Arts",
-      "address": "The Mall, London SW1Y 5AH",
-      "city": "London",
-      "country": "United Kingdom",
-      "region": "europe",
-      "category": "Live",
-      "url": "https://www.ica.art/live",
-      "description": "Portico Quartet co-founder Jack Wyllie presents the first project under his own name and introduces a new band featuring Hinako Omori on keyboards, Milo Fitzpatrick (Portico Quartet/Vega Trails) on bass, and drummer Jesse Barrett (Mammal Hands). Support set from Dobrawa Czocher.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d9521527ddbecf1642178c0f37df@global-arts-culture": {
       "source": "matadero-madrid",
@@ -10946,8 +11184,8 @@
       "category": "Multidisciplinary",
       "url": "https://www.mataderomadrid.org/en/schedule/margenes-2026",
       "description": "Rodeados por las grandiosas rocas de una playa mexicana, dos parejas de jóvenes pintores se saltan las normas morales establecidas, mientras una extraña y oscura figura los observa. Su audacia será juzgada y castigada, sellando sus destinos para siempre. El cineasta mexicano vuelve a ensanchar los límites del cine en este ataque frontal al poder, la falsa moral y a la violencia.> No recomendada para menores de 18 años.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "5c700d6ba0f6a59f593b4e9fe14d@global-arts-culture": {
       "source": "matadero-madrid",
@@ -10963,8 +11201,8 @@
       "category": "Multidisciplinary",
       "url": "https://www.mataderomadrid.org/en/schedule/margenes-2026",
       "description": "La inmortalidad también cansa. En un futuro distópico donde la vida eterna ya es una realidad, Claire, una reconocida artista convertida en joyera de lujo, decide poner fin a una existencia consumida por el aburrimiento justo antes de cumplir 250 años. Decidida a convertir su despedida en una última reivindicación artística, su deseo choca con quienes no están preparados para dejarla marchar. Con Rebecca Hall, Gael García Bernal y Noomi Rapace al frente del reparto, esta ópera prima combina humor, terror y ciencia ficción para explorar la obsesión por la eterna juventud.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "4c14dff3d31ac6dd7329a7c81c66@global-arts-culture": {
       "source": "silent-green",
@@ -10980,8 +11218,8 @@
       "category": "Music & Arts",
       "url": "https://www.silent-green.net/programm/detail/historische-fuehrung-40?tx_news_pi1%5Bday%5D=29&tx_news_pi1%5Bmonth%5D=11&tx_news_pi1%5Byear%5D=2026&cHash=1203761fae9b115476cc183425bc79ed",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "8956c06b0fc69bf3ab724f34b9a5@global-arts-culture": {
       "source": "silent-green",
@@ -10997,8 +11235,8 @@
       "category": "Konzert",
       "url": "https://www.silent-green.net/programm/detail/kantine-musik-7?tx_news_pi1%5Bday%5D=29&tx_news_pi1%5Bmonth%5D=11&tx_news_pi1%5Byear%5D=2026&cHash=1203761fae9b115476cc183425bc79ed",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "ea3ac1f3dccaca461c0b7c9f81f1@global-arts-culture": {
       "source": "berkeley-arts",
@@ -11015,7 +11253,7 @@
       "url": "https://events.berkeley.edu/BAMPFA/event/331170-film-screening-goodfellas",
       "description": "Working with trusted accomplices, including editor Thelma Schoonmaker, cinematographer Michael Ballhaus, actors Robert De Niro and Joe Pesci, and brilliant first-time collaborators Ray Liotta and Lorraine Bracco, Martin Scorsese combines varied cinematic styles, camera techniques, and a precisely executed collage of popular music, adapting Nicholas Pileggi’s chronicle of real-life Mafia associate Henry Hill. Hurtling through some twenty-five years of “family” life, the riveting Liotta gives voice to Hill’s chilling and funny first-person account. As focused on quotidian details as on dramatic moments, Scorsese wanted the movie to have a documentary feel, “as if you had 16mm cameras with thes",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "e6dfe38224b7b28f160a189b87a1@global-arts-culture": {
       "source": "cccb",
@@ -11032,7 +11270,7 @@
       "url": "https://www.cccb.org/en/w/activities/installation-send-me-colors-mechanical-gestures-to-preserve-flowers",
       "description": "Xcèntric’s 25th Anniversary Programme",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "962231c6866cd1a2b95251e69a45@global-arts-culture": {
       "source": "cccb",
@@ -11049,7 +11287,7 @@
       "url": "https://www.cccb.org/en/w/activities/masterclass-beyond-obsolescence-a-reconstruction-of-colour",
       "description": "Xcèntric’s 25th Anniversary Programme",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "0d6340e43db18637acbd08cc6992@global-arts-culture": {
       "source": "cccb",
@@ -11066,7 +11304,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-light",
       "description": "Xcèntric’s 25th Anniversary Programme",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "fae4dc357cecb74dc9d913d93a4f@global-arts-culture": {
       "source": "berkeley-arts",
@@ -11083,7 +11321,7 @@
       "url": "https://events.berkeley.edu/BAMPFA/event/331169-film-screening-white-nights",
       "description": "This adaptation of Fyodor Dostoyevsky’s tale about displaced, disconnected people drifting along crossing, doubling paths was shot in moody black-and-white on a soundstage simulacrum of Livorno, Italy. With it Luchino Visconti veered away from verisimilitude and toward an emphatically subjective style—from neorealism to neoromanticism. As a quiet man who accidentally befriends a troubled, lonely young woman (Maria Schell) and finds himself playing understudy for the absent object of her affections (Jean Marais), Marcello Mastroianni mingles subtly passionate yearnings with a characteristic note of annoyance. His character is both distrustful of and seduced by the romantic dreams that preoccu",
       "status": "CANCELLED",
-      "missing_runs": 3
+      "missing_runs": 4
     },
     "4f51422901aeb22c48cd8420e7d5@global-arts-culture": {
       "source": "cccb",
@@ -11100,7 +11338,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "afe81d21ae160c704979a623e0cc@global-arts-culture": {
       "source": "cccb",
@@ -11117,7 +11355,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "b8e28f583172a9f84bcbc44d65e7@global-arts-culture": {
       "source": "cccb",
@@ -11134,7 +11372,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "800e63082e89007abb5ec5a9f9ad@global-arts-culture": {
       "source": "cccb",
@@ -11151,7 +11389,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "078d666aaa461eba4866208c9149@global-arts-culture": {
       "source": "cccb",
@@ -11168,7 +11406,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "43435911140bcf3784b45e62d86e@global-arts-culture": {
       "source": "cccb",
@@ -11185,7 +11423,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "6f7c17c23ed59ba4198c0635dfc9@global-arts-culture": {
       "source": "cccb",
@@ -11202,7 +11440,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "0c33a8809d7356dc7318c16e86de@global-arts-culture": {
       "source": "cccb",
@@ -11219,7 +11457,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "784242771d6c23ee176c39aa6aed@global-arts-culture": {
       "source": "cccb",
@@ -11236,7 +11474,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "834a7855f3b0de46f17164e9eeec@global-arts-culture": {
       "source": "cccb",
@@ -11253,7 +11491,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "521e12338726d81926106c6efcaa@global-arts-culture": {
       "source": "cccb",
@@ -11270,7 +11508,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "54e5b30c0e7379053d9d8649f0fa@global-arts-culture": {
       "source": "cccb",
@@ -11287,7 +11525,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "8d6ace1be5ad8e839e9565fab51c@global-arts-culture": {
       "source": "cccb",
@@ -11304,7 +11542,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "c2896f098901dd3b520b318b7f37@global-arts-culture": {
       "source": "cccb",
@@ -11321,7 +11559,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "d5a88546d87f86685046dd79c19e@global-arts-culture": {
       "source": "cccb",
@@ -11338,7 +11576,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "0c81d7fa4dd66beac27315665b92@global-arts-culture": {
       "source": "cccb",
@@ -11355,7 +11593,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "329403099703b974079ec2f0dc11@global-arts-culture": {
       "source": "cccb",
@@ -11372,7 +11610,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "b16f573073ed23cc45947b41052b@global-arts-culture": {
       "source": "cccb",
@@ -11389,7 +11627,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "8a42d076b613024cd4ac85492884@global-arts-culture": {
       "source": "cccb",
@@ -11406,7 +11644,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "d373b71884e9df2780ae1ffd9695@global-arts-culture": {
       "source": "cccb",
@@ -11423,7 +11661,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "45d49be8eca8b1b9d21525d058fc@global-arts-culture": {
       "source": "cccb",
@@ -11440,7 +11678,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "4fb839a5c5ea88872757e5bfd022@global-arts-culture": {
       "source": "cccb",
@@ -11457,7 +11695,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "a81b3e7c6cfc403506385ffdff7b@global-arts-culture": {
       "source": "cccb",
@@ -11474,7 +11712,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "6d4ecd85c7486abaf27070d41623@global-arts-culture": {
       "source": "cccb",
@@ -11491,7 +11729,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "1c266b88f0a8a62372fe75d1cf7e@global-arts-culture": {
       "source": "cccb",
@@ -11508,7 +11746,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "d1873ac040425eca71fee05218f9@global-arts-culture": {
       "source": "cccb",
@@ -11525,7 +11763,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "0b71da706fb37a516ae91fc18b99@global-arts-culture": {
       "source": "cccb",
@@ -11542,7 +11780,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "46d57f302fbc121d0a9e690bab87@global-arts-culture": {
       "source": "cccb",
@@ -11559,7 +11797,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "be9f5489f9bdc1b8057a8c5ec267@global-arts-culture": {
       "source": "cccb",
@@ -11576,7 +11814,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "0d0a7a13be071e869a2f6a028aba@global-arts-culture": {
       "source": "cccb",
@@ -11593,7 +11831,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "1ff5651567b14355fa62467f95c5@global-arts-culture": {
       "source": "cccb",
@@ -11610,7 +11848,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "61ccf52ffee49708af21b92734c1@global-arts-culture": {
       "source": "cccb",
@@ -11627,7 +11865,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "bd5b88fe2e306cbe922a4cd28fca@global-arts-culture": {
       "source": "cccb",
@@ -11644,7 +11882,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "91642f012b2d26cbd1da2e203e4d@global-arts-culture": {
       "source": "cccb",
@@ -11661,7 +11899,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "8272ad8bcec91198081573865b19@global-arts-culture": {
       "source": "cccb",
@@ -11678,7 +11916,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "c02f42cfa60638eb0b8001af7204@global-arts-culture": {
       "source": "cccb",
@@ -11695,7 +11933,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "e6342778b23c2cb7072badb2e9d5@global-arts-culture": {
       "source": "cccb",
@@ -11712,7 +11950,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "2389d90afac22714910fa0713e05@global-arts-culture": {
       "source": "cccb",
@@ -11729,7 +11967,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "35ae5c39b6f9674a5e40d2228934@global-arts-culture": {
       "source": "cccb",
@@ -11746,7 +11984,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "358e007f8551ac59a9aa6db2c923@global-arts-culture": {
       "source": "cccb",
@@ -11763,7 +12001,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "9bbc1cb1b9af73708fa28287476a@global-arts-culture": {
       "source": "cccb",
@@ -11780,7 +12018,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "cd746fc62164e3fe72b64070cba0@global-arts-culture": {
       "source": "cccb",
@@ -11797,7 +12035,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "7c8eed0556e3be11a44c873f0e2f@global-arts-culture": {
       "source": "cccb",
@@ -11814,7 +12052,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "9a16d4f133058dc0f2656e88269e@global-arts-culture": {
       "source": "cccb",
@@ -11831,7 +12069,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "e5737ed8845b6f32b47aee55f419@global-arts-culture": {
       "source": "cccb",
@@ -11848,7 +12086,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "790d30fccd7715f112f9f7997327@global-arts-culture": {
       "source": "cccb",
@@ -11865,7 +12103,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "235cbdce9515a092865de6bcd59b@global-arts-culture": {
       "source": "cccb",
@@ -11882,7 +12120,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "42cd1ac6b88002bcb27477d65328@global-arts-culture": {
       "source": "cccb",
@@ -11899,7 +12137,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "f0b0b37039289794c8ed101ff3d9@global-arts-culture": {
       "source": "cccb",
@@ -11916,7 +12154,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "25cf2e432c7ff4b9371a2ded414e@global-arts-culture": {
       "source": "cccb",
@@ -11933,7 +12171,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "6c865835a332194a567b2806670b@global-arts-culture": {
       "source": "cccb",
@@ -11950,7 +12188,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "0021e7f73c10881d11e5c6bf67eb@global-arts-culture": {
       "source": "cccb",
@@ -11967,7 +12205,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "b11e9dd14c1ca2e8589e724edf19@global-arts-culture": {
       "source": "cccb",
@@ -11984,7 +12222,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "f402e8d49c0990408e2bbae4e9ed@global-arts-culture": {
       "source": "cccb",
@@ -12001,7 +12239,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "d80cbbb01c158f6bd35232204f45@global-arts-culture": {
       "source": "cccb",
@@ -12018,7 +12256,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "ff4cf4b46bd1e1d2170948443853@global-arts-culture": {
       "source": "cccb",
@@ -12035,7 +12273,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "3ecfcd9206ce72729a1f1bb7cae8@global-arts-culture": {
       "source": "cccb",
@@ -12052,7 +12290,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "029e6baf3c70ddc21bb4a201da5a@global-arts-culture": {
       "source": "cccb",
@@ -12069,7 +12307,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "a58821a8cb917723ab0133ab8daa@global-arts-culture": {
       "source": "cccb",
@@ -12086,7 +12324,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "54d54c550bd0ea7d729c48144d73@global-arts-culture": {
       "source": "cccb",
@@ -12103,7 +12341,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "ab8eda0a1d412afc8bf7a1b99e88@global-arts-culture": {
       "source": "cccb",
@@ -12120,7 +12358,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "63cbb168042410c51280e4f775c6@global-arts-culture": {
       "source": "cccb",
@@ -12137,7 +12375,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "b31ec51c6c5d969ac6d8dcb36e16@global-arts-culture": {
       "source": "cccb",
@@ -12154,7 +12392,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "e1305ed76f1944c6aa22a58f3973@global-arts-culture": {
       "source": "cccb",
@@ -12171,7 +12409,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "35f98f07f292d5ff4b3fd2aad895@global-arts-culture": {
       "source": "cccb",
@@ -12188,7 +12426,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "46322c4f90979c281aacf8abcc06@global-arts-culture": {
       "source": "cccb",
@@ -12205,7 +12443,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "02c95df5ab07eafde851f97bb08c@global-arts-culture": {
       "source": "cccb",
@@ -12222,7 +12460,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "e0894788209adf451405cd937f2d@global-arts-culture": {
       "source": "cccb",
@@ -12239,7 +12477,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "477a46bf97f66675daf6b28f1e8c@global-arts-culture": {
       "source": "cccb",
@@ -12256,7 +12494,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "f227bc635bb6b9320af8df0bd116@global-arts-culture": {
       "source": "cccb",
@@ -12273,7 +12511,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "f51145c919b4ff7e06eaa6b5923d@global-arts-culture": {
       "source": "cccb",
@@ -12290,7 +12528,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "59f39c3ff388c3a0e20b7a41a668@global-arts-culture": {
       "source": "cccb",
@@ -12307,7 +12545,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "b0fef1dd5c08ded5c8d4e95522f6@global-arts-culture": {
       "source": "cccb",
@@ -12324,7 +12562,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "c2ef9a855b97abe74f8a241646c0@global-arts-culture": {
       "source": "cccb",
@@ -12341,7 +12579,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "647258e02bcf3083f7a171de5c8e@global-arts-culture": {
       "source": "cccb",
@@ -12358,7 +12596,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "3b6eec86df81d70eca92b8fa173d@global-arts-culture": {
       "source": "cccb",
@@ -12375,7 +12613,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "b24c03111fa8f9efff2318b6360d@global-arts-culture": {
       "source": "cccb",
@@ -12392,7 +12630,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "623a869e2d087cbd67b36e89f7b2@global-arts-culture": {
       "source": "cccb",
@@ -12409,7 +12647,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "931c89fcaea21707e3cd6f418ab3@global-arts-culture": {
       "source": "cccb",
@@ -12426,7 +12664,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "863c0d2fd14ad0f2cbbae861e6f9@global-arts-culture": {
       "source": "cccb",
@@ -12443,7 +12681,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "3a97ce2bec99cb0a774a78bf22e7@global-arts-culture": {
       "source": "cccb",
@@ -12460,7 +12698,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "65abb0bfe573cc36f078e1802038@global-arts-culture": {
       "source": "cccb",
@@ -12477,7 +12715,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "5212e695a52d573d01e249834c24@global-arts-culture": {
       "source": "cccb",
@@ -12494,7 +12732,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "38442f98cb1dd7e02b7dc2b7ff95@global-arts-culture": {
       "source": "cccb",
@@ -12511,7 +12749,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "e0ca35535d301e23552e3f55aa41@global-arts-culture": {
       "source": "cccb",
@@ -12528,7 +12766,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "b3355889d353ff67aac37fa55ed9@global-arts-culture": {
       "source": "cccb",
@@ -12545,7 +12783,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "017ed61a89366eaa0c0dbc4b573b@global-arts-culture": {
       "source": "cccb",
@@ -12562,7 +12800,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "31e2220ae0c4476ed5fb075c67e4@global-arts-culture": {
       "source": "cccb",
@@ -12579,7 +12817,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "b9cab4e0dd598b278d1c964f814f@global-arts-culture": {
       "source": "cccb",
@@ -12596,7 +12834,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "b7f19d3bb1eb972107b73ff86529@global-arts-culture": {
       "source": "cccb",
@@ -12613,7 +12851,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "0e1f7d4cacab54e0712affcd81f8@global-arts-culture": {
       "source": "cccb",
@@ -12630,7 +12868,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "e153a34de8914f5218c760bbcd8c@global-arts-culture": {
       "source": "cccb",
@@ -12647,7 +12885,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "ea42718883fd70af632643bafb29@global-arts-culture": {
       "source": "cccb",
@@ -12664,7 +12902,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "9037c58154d7b2b2bfcb2464d24d@global-arts-culture": {
       "source": "cccb",
@@ -12681,7 +12919,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "9f8fe15db985217d3308520d7513@global-arts-culture": {
       "source": "cccb",
@@ -12698,7 +12936,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "20519ecaea9a00fc75a9bf36bab8@global-arts-culture": {
       "source": "cccb",
@@ -12715,7 +12953,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "5644b8fb6cd66b8218cb31029041@global-arts-culture": {
       "source": "cccb",
@@ -12732,7 +12970,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "5a57c3fb9e436dcbffbc334f5ccc@global-arts-culture": {
       "source": "cccb",
@@ -12749,7 +12987,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "a26e74aadab984a2514717ca3bf4@global-arts-culture": {
       "source": "cccb",
@@ -12766,7 +13004,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "89b209ca50a71cc158ee7d0874ba@global-arts-culture": {
       "source": "cccb",
@@ -12783,7 +13021,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "0e1ba5b10618f541a30898e0b194@global-arts-culture": {
       "source": "cccb",
@@ -12800,7 +13038,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "a87fab4da9de742693491314bd7c@global-arts-culture": {
       "source": "cccb",
@@ -12817,7 +13055,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "6238c26dbee6c8a99c75750a06a8@global-arts-culture": {
       "source": "cccb",
@@ -12834,7 +13072,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "1654551d65e9f51b7012d998d43f@global-arts-culture": {
       "source": "cccb",
@@ -12851,7 +13089,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "076a6fcff8a11b7e2491e12e8ca3@global-arts-culture": {
       "source": "cccb",
@@ -12868,7 +13106,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "62fd38b1b6fed17ec33a6fb066f6@global-arts-culture": {
       "source": "cccb",
@@ -12885,7 +13123,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "1dbb76a929ae768f571ad69564c9@global-arts-culture": {
       "source": "gwu-arts",
@@ -12902,7 +13140,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "f4c7b02d51c16a61a48fa01b69e4@global-arts-culture": {
       "source": "gwu-arts",
@@ -12919,7 +13157,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "be63bdf31021fe1dbba255ab3cc0@global-arts-culture": {
       "source": "gwu-arts",
@@ -12936,7 +13174,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "10713e008a0b96322c7733e9de9a@global-arts-culture": {
       "source": "gwu-arts",
@@ -12953,7 +13191,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "d04c06b824b2ae1d7c392fc41006@global-arts-culture": {
       "source": "gwu-arts",
@@ -12970,7 +13208,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "e2d6ba0ec164acc9437c05234f0d@global-arts-culture": {
       "source": "gwu-arts",
@@ -12987,7 +13225,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "f1bf01928648391a5468dde4ee94@global-arts-culture": {
       "source": "gwu-arts",
@@ -13004,7 +13242,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "173715c194eee471ef6b70986374@global-arts-culture": {
       "source": "gwu-arts",
@@ -13021,7 +13259,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "bf8d414fb0a57edd71cc62d95912@global-arts-culture": {
       "source": "gwu-arts",
@@ -13038,7 +13276,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "57f7e8445796d95a9a856d790406@global-arts-culture": {
       "source": "gwu-arts",
@@ -13055,7 +13293,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "e3f544a0da040407602cba198963@global-arts-culture": {
       "source": "gwu-arts",
@@ -13072,7 +13310,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "88171e0c3cee041df5aefdc978b3@global-arts-culture": {
       "source": "gwu-arts",
@@ -13089,7 +13327,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 19
+      "missing_runs": 20
     },
     "9ca547f21a9933a7a5919c5cd35f@global-arts-culture": {
       "source": "gwu-arts",
@@ -13106,7 +13344,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 20
+      "missing_runs": 21
     },
     "4f213a0de3a991f8f6065d553ceb@global-arts-culture": {
       "source": "gwu-arts",
@@ -13123,7 +13361,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 20
+      "missing_runs": 21
     },
     "56f073d2bbb68e9164c06a049ce3@global-arts-culture": {
       "source": "gwu-arts",
@@ -13140,7 +13378,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 20
+      "missing_runs": 21
     },
     "cd69d731c8ec25c25aa531b94fd2@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -13157,7 +13395,7 @@
       "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 23
+      "missing_runs": 24
     },
     "55290c37f0c752c7d455a49fd3db@global-arts-culture": {
       "source": "noma",
@@ -13174,7 +13412,7 @@
       "url": "https://noma.org/event/gallery-talk-for-teens-second-nature-japanese-rinpa-paintings-from-the-gitter-yelen-collection/2027-01-19/",
       "description": "On November 17 and January 19, New Orleans Museum of Art is hosting a Gallery Talk for Teens. The programs will take place in the museum’s first floor Ella West Freeman Gallery, where the exhibition Second Nature: Japanese Rinpa Paintings from the Gitter-Yelen Collection is currently on view . This program will include an interactive gallery activity and a question-and-answer session to encourage peer discussion. To register for November 17’s program, please RSVP by October 30, 2026. To register for January 19’s program, please RSVP by December 10, 2026. To RSVP or for questions, contact Michelle Haysley, NOMA’s Education Programs Manager, at mhaysley@noma.org . Second Nature: Japanese Rinpa",
       "status": "CANCELLED",
-      "missing_runs": 27
+      "missing_runs": 28
     },
     "971861d67b111a1096594152beaa@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -13191,7 +13429,7 @@
       "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 36
+      "missing_runs": 37
     },
     "557b65341c093ba5bbf566d2f841@global-arts-culture": {
       "source": "cccb",
@@ -13208,7 +13446,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 53
+      "missing_runs": 54
     },
     "26d4e08834337934bf64d3d48940@global-arts-culture": {
       "source": "cccb",
@@ -13225,7 +13463,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 53
+      "missing_runs": 54
     },
     "81cced99fd60708935ed41eb100d@global-arts-culture": {
       "source": "cccb",
@@ -13242,7 +13480,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 53
+      "missing_runs": 54
     },
     "5f90f3650e431585d075beb95ce8@global-arts-culture": {
       "source": "cccb",
@@ -13259,7 +13497,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 53
+      "missing_runs": 54
     },
     "7319a709ed610df1b5d67ecab640@global-arts-culture": {
       "source": "cccb",
@@ -13276,7 +13514,7 @@
       "url": "https://www.cccb.org/en/w/activities/installation-send-me-colors-mechanical-gestures-to-preserve-flowers",
       "description": "Xcèntric’s 25th Anniversary Programme",
       "status": "CANCELLED",
-      "missing_runs": 119
+      "missing_runs": 120
     }
   }
 }
