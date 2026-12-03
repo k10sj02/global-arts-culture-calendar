@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-01T21:44:48.060422-05:00",
-  "count": 663,
-  "cancelled": 134,
+  "generated": "2026-12-03T02:32:55.776870-05:00",
+  "count": 646,
+  "cancelled": 129,
   "regions": {
-    "us": 462,
-    "europe": 201,
+    "us": 449,
+    "europe": 197,
     "mexico": 0
   },
   "sources": {
-    "poetry-project": 4,
-    "brown-arts": 14,
+    "poetry-project": 3,
+    "brown-arts": 15,
     "harvard-film-archive": 6,
-    "gwu-arts": 98,
+    "gwu-arts": 100,
+    "fringearts": 1,
     "redcat": 18,
-    "berkeley-arts": 17,
-    "northwest-film-forum": 86,
-    "artsatl": 178,
-    "noma": 7,
+    "berkeley-arts": 6,
+    "northwest-film-forum": 83,
+    "artsatl": 177,
+    "noma": 6,
     "cac-new-orleans": 4,
     "ica-london": 4,
     "matadero-madrid": 4,
-    "cccb": 131,
-    "silent-green": 57
+    "cccb": 128,
+    "silent-green": 56
   },
   "errors": {
     "chicago-humanities": "No current Chicago Humanities events found",
-    "fringearts": "No current FringeArts events found",
     "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   }
 }
