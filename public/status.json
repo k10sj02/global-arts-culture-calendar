@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-06T15:36:34.451375-05:00",
-  "count": 668,
-  "cancelled": 169,
+  "generated": "2026-12-07T03:21:40.508969-05:00",
+  "count": 693,
+  "cancelled": 122,
   "regions": {
-    "us": 459,
+    "us": 484,
     "europe": 209,
     "mexico": 0
   },
   "sources": {
     "poetry-project": 2,
-    "brown-arts": 21,
+    "brown-arts": 15,
     "chicago-humanities": 2,
     "harvard-film-archive": 6,
-    "gwu-arts": 101,
+    "gwu-arts": 105,
     "fringearts": 2,
-    "redcat": 17,
-    "berkeley-arts": 28,
-    "northwest-film-forum": 80,
-    "artsatl": 191,
+    "redcat": 16,
+    "berkeley-arts": 21,
+    "northwest-film-forum": 76,
+    "artsatl": 199,
     "noma": 6,
     "cac-new-orleans": 4,
-    "ica-london": 3,
+    "ica-london": 2,
     "matadero-madrid": 26,
     "cccb": 130,
-    "silent-green": 52
+    "silent-green": 50
   },
   "errors": {
-    "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    "inbal": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
   }
 }
