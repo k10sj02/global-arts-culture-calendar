@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-07T21:07:44.882121-05:00",
-  "count": 669,
-  "cancelled": 155,
+  "generated": "2026-12-08T13:36:43.160420-05:00",
+  "count": 696,
+  "cancelled": 120,
   "regions": {
-    "us": 458,
-    "europe": 211,
+    "us": 481,
+    "europe": 215,
     "mexico": 0
   },
   "sources": {
     "poetry-project": 2,
-    "brown-arts": 15,
+    "brown-arts": 12,
     "chicago-humanities": 2,
-    "harvard-film-archive": 6,
-    "gwu-arts": 105,
-    "fringearts": 2,
-    "redcat": 16,
-    "berkeley-arts": 21,
-    "northwest-film-forum": 76,
-    "artsatl": 199,
+    "harvard-film-archive": 5,
+    "gwu-arts": 104,
+    "fringearts": 1,
+    "redcat": 15,
+    "berkeley-arts": 27,
+    "northwest-film-forum": 74,
+    "artsatl": 200,
     "noma": 7,
     "cac-new-orleans": 4,
     "ica-london": 5,
     "matadero-madrid": 26,
     "cccb": 130,
-    "silent-green": 52
+    "silent-green": 56
   },
   "errors": {
     "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
