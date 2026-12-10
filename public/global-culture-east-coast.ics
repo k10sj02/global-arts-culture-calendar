@@ -6,236 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:Global Culture — East Coast
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-SUMMARY:Crafting the Past: Student Work in Experimental Archaeology — Pr
- ovidence
-DTSTART;TZID="UTC-05:00":20261208T000000
-DTSTAMP:20261210T031142Z
-UID:f275c78ac27c6e5b7f52fa2da81b@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:Join us for a showcase of the student work in ARCH0295: Crafts
-  and Production in the Ancient World: Making Material Culture from Tuesday
- \, December 8th to Wednesday\, December 9th in the 1st Floor Atrium of Rho
- de Island Hall. An exhibit reception will take place on Tuesday\, December
-  8th from 5:30 to 6:30pm.\nCategory:  Open to the Public\nOriginal listing
- : https://events.brown.edu/joukowsky-archaeology/event/342820-crafting-the
- -past-student-work-in-experimental
-LOCATION:Rhode Island Hall\, Rhode Island Hall
-STATUS:CANCELLED
-URL:https://events.brown.edu/joukowsky-archaeology/event/342820-crafting-t
- he-past-student-work-in-experimental
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exhibition on View | Building Books with Dayanita Singh — Provid
- ence
-DTSTART;TZID="UTC-05:00":20261208T000000
-DTSTAMP:20261210T031142Z
-UID:278d1360c2763f1258a251dec8c5@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:In her practice\, Dayanita Singh experiments with form through
-  photography\, architecture\, and books to create exhibitions. Using these
-  mediums\, Singh extends an invitation to audiences to question how books
- \, and book-making\, might transform a space into an exhibition. This show
-  takes cues from Singh’s artist-led approach to exhibitions to explore t
- he relationship between “making” and “reading.” With Singh’s Boo
- k Building (2022) as a blueprint\, this exhibition analyzes book-making as
-  an artistic practice\, material form\, and conceptual process. Works in t
- he exhibition span Singh’s career\, including Book Building (2022)\, Blu
- e Book (2009)\, File Room (2013)\, Museum of Chance (2014)\, and Sent a Le
- t\nCategory:  Open to the Public\nOriginal listing: https://events.brown.e
- du/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh
-LOCATION:Granoff Center for the Creative Arts\, Granoff Center for the Cre
- ative Arts
-STATUS:CANCELLED
-URL:https://events.brown.edu/bai/event/338354-exhibition-on-view-building-
- books-with-dayanita-singh
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
- ce
-DTSTART;TZID="UTC-05:00":20261208T090000
-DTEND;TZID="UTC-05:00":20261208T170000
-DTSTAMP:20261210T031142Z
-UID:cd089fde6ee2a9da30ec4bb05bee@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition. The exhibi
- t celebrates the centennial of Fernando Birri (1925–2017)\, the pioneeri
- ng Argentine filmmaker\, artist\, and theorist of the New Latin American C
- inema.\nCategory:  Open to the Public\nOriginal listing: https://events.br
- own.edu/library/event/341435-a-pictorial-dragon-the-art-of-fernando-birri
-LOCATION:John Hay Library\, John Hay Library
-STATUS:CANCELLED
-URL:https://events.brown.edu/library/event/341435-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
- ns of the John Carter Brown Library — Providence
-DTSTART;TZID="UTC-05:00":20261208T100000
-DTEND;TZID="UTC-05:00":20261208T124500
-DTSTAMP:20261210T031142Z
-UID:a2e94bba91dc6ef4e81a26e089f4@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
- ng exhibition titled “1776 Across the Americas: A Hemispheric History fr
- om the Collections of the John Carter Brown Library.” The exhibition is 
- now on display in the Bromsen Room at the Library and is open to the publi
- c during regular Reading Room hours. The John Carter Brown Library’s Rea
- ding Room is open Monday through Thursday from 10 a.m. to 12:45 p.m. and f
- rom 2 p.m. to 4:45 p.m.\, and Friday from 10 a.m. to 12:45 p.m. Curated by
-  Beatrice and Julio Mario Santo Domingo Director and Librarian Karin Wulf 
- and JCB 2026 Postdoc Program Coordinator Kathleen Telling \, the exhibitio
- n is part of the initiative 2026 and Beyond at the JCB\nCategory:  Open to
-  the Public\nOriginal listing: https://events.brown.edu/john-carter-brown-
- library/event/326708-1776-across-the-americas-a-hemispheric-history
-LOCATION:94 George Street\, 94 George Street
-STATUS:CANCELLED
-URL:https://events.brown.edu/john-carter-brown-library/event/326708-1776-a
- cross-the-americas-a-hemispheric-history
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
- ns of the John Carter Brown Library — Providence
-DTSTART;TZID="UTC-05:00":20261208T140000
-DTEND;TZID="UTC-05:00":20261208T164500
-DTSTAMP:20261210T031142Z
-UID:cb5b8751ca36d4deb3380cdbe2cf@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
- ng exhibition titled “1776 Across the Americas: A Hemispheric History fr
- om the Collections of the John Carter Brown Library.” The exhibition is 
- now on display in the Bromsen Room at the Library and is open to the publi
- c during regular Reading Room hours. The John Carter Brown Library’s Rea
- ding Room is open Monday through Thursday from 10 a.m. to 12:45 p.m. and f
- rom 2 p.m. to 4:45 p.m.\, and Friday from 10 a.m. to 12:45 p.m. Curated by
-  Beatrice and Julio Mario Santo Domingo Director and Librarian Karin Wulf 
- and JCB 2026 Postdoc Program Coordinator Kathleen Telling \, the exhibitio
- n is part of the initiative 2026 and Beyond at the JCB\nCategory:  Open to
-  the Public\nOriginal listing: https://events.brown.edu/john-carter-brown-
- library/event/326902-1776-across-the-americas-a-hemispheric-history
-LOCATION:94 George Street\, 94 George Street
-STATUS:CANCELLED
-URL:https://events.brown.edu/john-carter-brown-library/event/326902-1776-a
- cross-the-americas-a-hemispheric-history
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Center for Digital Scholarship Happy Hour: All Are Welcome! — Pr
- ovidence
-DTSTART;TZID="UTC-05:00":20261208T163000
-DTEND;TZID="UTC-05:00":20261208T173000
-DTSTAMP:20261210T031142Z
-UID:f020713f207f02eb66415c9ffb24@global-arts-culture
-CATEGORIES:Arts & Culture\,Awards\, Receptions and Celebrations\,Providenc
- e\,United States
-DESCRIPTION:Interested in digital humanities or digital scholarship and fr
- ee food? Come join us for happy hour! All are welcome.\nCategory: Awards\,
-  Receptions and Celebrations\nOriginal listing: https://events.brown.edu/l
- ibrary/event/343493-center-for-digital-scholarship-happy-hour-all-are-wel
-LOCATION:Faculty Club\, Faculty Club
-STATUS:CANCELLED
-URL:https://events.brown.edu/library/event/343493-center-for-digital-schol
- arship-happy-hour-all-are-wel
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Compositions — Washington\, DC
-DTSTART;TZID="UTC-05:00":20261208T180000
-DTEND;TZID="UTC-05:00":20261208T203000
-DTSTAMP:20261210T031142Z
-UID:abfd72e48d9ad4d12ed4e9ba42f8@global-arts-culture
-CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
-DESCRIPTION:Join us for the opening reception of Corcoran students show\, 
- Compositions \, which celebrates the power of creative collaborations. Com
- positions celebrates the power of creative collaborations and questioning 
- through the making process. It represents the work of over forty students
- \, as well as staff\, visiting artists\, and several community members—h
- olding a moment in time and process\, marking the end of one semester and 
- potential of the next. This collective energy provokes reflection on the d
- uality of what we hear and unhear\, see and unsee\, and honor or ignore. R
- E:REDACTED RE:REDACTED presents collaborative and individual works by the 
- class “Call & Response: Building the World We Want.” Thro\nCategory: A
- rts & Culture\nOriginal listing: https://calendar.gwu.edu/event/compositio
- ns
-LOCATION:Flagg Building\, 500 17th Street NW\, Washington DC 20006
-STATUS:CANCELLED
-URL:https://calendar.gwu.edu/event/compositions
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:gwu-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Piano & Chamber Music - Fall 2026 Camerata — Washington\, DC
-DTSTART;TZID="UTC-05:00":20261208T180000
-DTEND;TZID="UTC-05:00":20261208T210000
-DTSTAMP:20261210T031142Z
-UID:c3a4f6521d5011134d15a07744c1@global-arts-culture
-CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
-DESCRIPTION:A Corcoran Program of Music Fall 2026 Camerata--Piano & Chambe
- r Music take center stage! Join the Program of Music celebrating the glory
-  of Piano and Chamber Music! Come see what we've been up to this semester 
- under the direction of Professor Ning Yu. Piano at 6 pm\, then Chamber at 
- 7:30!\nCategory: Arts & Culture\nOriginal listing: https://calendar.gwu.ed
- u/event/piano-chamber-music-fall-2026-camerata
-LOCATION:Flagg Building\, 500 17th Street NW\, Washington DC 20006
-STATUS:CANCELLED
-URL:https://calendar.gwu.edu/event/piano-chamber-music-fall-2026-camerata
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:gwu-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PATCHWERK V.13 // New Performances from Students of Music 1210 Rea
- l-Time Systems — Providence
-DTSTART;TZID="UTC-05:00":20261208T190000
-DTSTAMP:20261210T031142Z
-UID:5239722dbece9bb2f35eb3216b01@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:An evening of interactive sound and video\, featuring custom-m
- ade software and performance systems by students in “Music 1210 - Introd
- uction to Real-Time Systems.” Performances will feature responsive real-
- time environments that include digital signal processing\, networked colla
- boration\, algorithmic generation\, and the use of alternate controllers a
- nd interfaces. Music 1210 - Introduction to Real-Time Systems is taught by
-  Professor Butch Rovan and teaching assitant Johan Sorensen.\nCategory:  O
- pen to the Public\nOriginal listing: https://events.brown.edu/music/event/
- 344416-patchwerk-v13
-LOCATION:Grant Recital Hall\, Grant Recital Hall
-STATUS:CANCELLED
-URL:https://events.brown.edu/music/event/344416-patchwerk-v13
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pizza Night at the Rock — Providence
-DTSTART;TZID="UTC-05:00":20261208T210000
-DTEND;TZID="UTC-05:00":20261208T230000
-DTSTAMP:20261210T031142Z
-UID:a6ddff0c5ef715f41165eb3cc481@global-arts-culture
-CATEGORIES:Arts & Culture\,Free Food\,Providence\,United States
-DESCRIPTION:Your Brown University Library is here for you during reading p
- eriod!\nCategory: Free Food\nOriginal listing: https://events.brown.edu/li
- brary/event/343893-pizza-night-at-the-rock
-LOCATION:Rockefeller Library\, Rockefeller Library
-STATUS:CANCELLED
-URL:https://events.brown.edu/library/event/343893-pizza-night-at-the-rock
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8b217f907f4181558a522c77aa40@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -251,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Crafting the Past: Student Work in Experimental Archaeology — Pr
  ovidence
 DTSTART;TZID="UTC-05:00":20261209T000000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:25a0429e51573bca0085331893b6@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:Join us for a showcase of the student work in ARCH0295: Crafts
@@ -272,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:Exhibition on View | Building Books with Dayanita Singh — Provid
  ence
 DTSTART;TZID="UTC-05:00":20261209T000000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:cdc2ef52e676e3855a3e293f4009@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:In her practice\, Dayanita Singh experiments with form through
@@ -300,7 +74,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261209T090000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:55f78578cb721a9b544653f04afa@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -322,7 +96,7 @@ SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
  ns of the John Carter Brown Library — Providence
 DTSTART;TZID="UTC-05:00":20261209T100000
 DTEND;TZID="UTC-05:00":20261209T124500
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7f46df31253e367950e099e33f0e@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
@@ -348,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T130000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a068f6d303515767a3bcf110eeee@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -373,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T130000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5b2774d2ea708ec15d464ed6db07@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -400,7 +174,7 @@ SUMMARY:Cracks & Reforms: The 1920s Through the GW Collection — Washingt
  on\, DC
 DTSTART;TZID="UTC-05:00":20261209T130000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a04fcfff25639df626c594d40d3d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The 1920s emerged as a decade suspended between collapse and r
@@ -426,7 +200,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T130000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8de960395f794d1719e2ef50c561@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -451,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T130000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d04c06b824b2ae1d7c392fc41006@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -476,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:Unfossilizing African Art — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T130000
 DTEND;TZID="UTC-05:00":20261209T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6792104eb0de99df14a971e10199@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Presented after extensive research\, this exhibition recontext
@@ -502,7 +276,7 @@ SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
  ns of the John Carter Brown Library — Providence
 DTSTART;TZID="UTC-05:00":20261209T140000
 DTEND;TZID="UTC-05:00":20261209T164500
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:54cc5512222282d72b5dbda3baef@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
@@ -528,7 +302,7 @@ BEGIN:VEVENT
 SUMMARY:Craft\, Music\, Storytelling: Allan Madahbee (Ojibway)\, Native Am
  erican flute maker and performer — Providence
 DTSTART;TZID="UTC-05:00":20261209T160000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:168d74ae5214603baa026484006d@global-arts-culture
 CATEGORIES:Arts & Culture\,Free Food\,Providence\,United States
 DESCRIPTION:Please join us in the John Hay Library (3rd floor gallery) on 
@@ -554,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:Performance & Exhibit Night (PEN) — Providence
 DTSTART;TZID="UTC-05:00":20261209T170000
 DTEND;TZID="UTC-05:00":20261209T183000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a1d837d279d93a24446a1263c6b0@global-arts-culture
 CATEGORIES:Arts & Culture\,Performances\, Concerts and Exhibitions\,Provid
  ence\,United States
@@ -578,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:BLACK & GOLD Showcase! — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T180000
 DTEND;TZID="UTC-05:00":20261209T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:cf0b75734de0a302e5b3d1f0c89d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The GW Corcoran Program of Music BLACK & GOLD Ensemble present
@@ -597,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fall 2026 Workshop Reading — New York
 DTSTART;TZID="UTC-05:00":20261209T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3745504ff007f9f1a286497f2afe@global-arts-culture
 CATEGORIES:Arts & Culture\,Reading\,New York\,United States
 DESCRIPTION:Category: Reading\nOriginal listing: https://www.poetryproject
@@ -611,7 +385,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ghanaian Drumming and Dancing Concert — Providence
 DTSTART;TZID="UTC-05:00":20261209T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c34324f62694bd09ddb5d20b019c@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The Brown University Ghanaian Drumming and Dancing Ensemble pe
@@ -631,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:BLACK & GOLD Showcase! — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T190000
 DTEND;TZID="UTC-05:00":20261209T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:bdad3cc1ff03126326542ba1f44a@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The GW Corcoran Program of Music BLACK & GOLD Ensemble present
@@ -651,7 +425,7 @@ BEGIN:VEVENT
 SUMMARY:Fall 2026 Jazz Showcase! — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T190000
 DTEND;TZID="UTC-05:00":20261209T203000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ceeafcb992938806a02aa13a58e3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The GW Corcoran Program of Music Jazz Ensembles featuring The 
@@ -669,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Fall 2026 Jazz Showcase! — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261209T200000
 DTEND;TZID="UTC-05:00":20261209T213000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:211ce369fe6993ee2e5355c8f8b5@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The GW Corcoran Program of Music Jazz Ensembles featuring The 
@@ -687,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:Exhibition on View | Building Books with Dayanita Singh — Provid
  ence
 DTSTART;TZID="UTC-05:00":20261210T000000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:63bcfc2cbca1d7952fdfe76104da@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:In her practice\, Dayanita Singh experiments with form through
@@ -714,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:2nd Annual Food and Agriculture Policy Summit — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T000000
 DTEND;TZID="UTC-05:00":20261210T000000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:78b47abe211ed641e5d3d5ff075e@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -741,7 +515,7 @@ BEGIN:VEVENT
 SUMMARY:LCC: Annual Membership Retreat - 2026 — Providence
 DTSTART;TZID="UTC-05:00":20261210T080000
 DTEND;TZID="UTC-05:00":20261210T130000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:fcaaa1983c34d12ae7926cd314c0@global-arts-culture
 CATEGORIES:Arts & Culture\,Conferences and Colloquia\,Providence\,United S
  tates
@@ -764,7 +538,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261210T090000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:693f392a4690c2d815ff5c01c3be@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -786,7 +560,7 @@ SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
  ns of the John Carter Brown Library — Providence
 DTSTART;TZID="UTC-05:00":20261210T100000
 DTEND;TZID="UTC-05:00":20261210T124500
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ab49dffa19be00226665286a64ee@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
@@ -809,10 +583,37 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:brown-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Call for Participants: Humanities Data Visualization — Providenc
+ e
+DTSTART;TZID="UTC-05:00":20261210T130000
+DTEND;TZID="UTC-05:00":20261210T143000
+DTSTAMP:20261210T225358Z
+UID:0e167886453ec96f0caab880cefd@global-arts-culture
+CATEGORIES:Arts & Culture\,Free Food\,Providence\,United States
+DESCRIPTION:Calling all humanities faculty and graduate students: Are you 
+ interested in using network diagrams\, maps\, timelines\, or other data vi
+ sualizations in your research? Come help beta test a digital humanities to
+ ol that is designed to help you do just that! Thank you all who participat
+ ed in the first Beta Test! Whether you have already participated or are ne
+ w to Peridot\, we invite everyone to join us for the second Beta Test. Per
+ idot is a digital humanities tool that is designed to help researchers exp
+ lore and visualize their data. It is actively being developed by Haley Pri
+ ce\, a PhD Candidate in History and a student in the Digital Humanities ce
+ rtificate program. Please join us in exploring how \nCategory: Free Food\n
+ Original listing: https://events.brown.edu/library/event/342336-call-for-p
+ articipants-humanities-data-visualization
+LOCATION:Rockefeller Library\, Rockefeller Library
+STATUS:CONFIRMED
+URL:https://events.brown.edu/library/event/342336-call-for-participants-hu
+ manities-data-visualization
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T130000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0e33c1b390c1ac8955cee47bf917@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -837,7 +638,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T130000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2309b1e92ee0b79be4d6431c893b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -864,7 +665,7 @@ SUMMARY:Cracks & Reforms: The 1920s Through the GW Collection — Washingt
  on\, DC
 DTSTART;TZID="UTC-05:00":20261210T130000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:086b041d57c60801e631c43b3726@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The 1920s emerged as a decade suspended between collapse and r
@@ -890,7 +691,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T130000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3e8501dd67e233398a6671231fe2@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -915,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T130000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e2d6ba0ec164acc9437c05234f0d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -940,7 +741,7 @@ BEGIN:VEVENT
 SUMMARY:Unfossilizing African Art — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T130000
 DTEND;TZID="UTC-05:00":20261210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:49426cc3e467235191ba062127c9@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Presented after extensive research\, this exhibition recontext
@@ -962,10 +763,141 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
+ ns of the John Carter Brown Library — Providence
+DTSTART;TZID="UTC-05:00":20261210T140000
+DTEND;TZID="UTC-05:00":20261210T164500
+DTSTAMP:20261210T225358Z
+UID:8b8235a7dd3f5e40119a3f682dd3@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
+ ng exhibition titled “1776 Across the Americas: A Hemispheric History fr
+ om the Collections of the John Carter Brown Library.” The exhibition is 
+ now on display in the Bromsen Room at the Library and is open to the publi
+ c during regular Reading Room hours. The John Carter Brown Library’s Rea
+ ding Room is open Monday through Thursday from 10 a.m. to 12:45 p.m. and f
+ rom 2 p.m. to 4:45 p.m.\, and Friday from 10 a.m. to 12:45 p.m. Curated by
+  Beatrice and Julio Mario Santo Domingo Director and Librarian Karin Wulf 
+ and JCB 2026 Postdoc Program Coordinator Kathleen Telling \, the exhibitio
+ n is part of the initiative 2026 and Beyond at the JCB\nCategory:  Open to
+  the Public\nOriginal listing: https://events.brown.edu/john-carter-brown-
+ library/event/326903-1776-across-the-americas-a-hemispheric-history
+LOCATION:94 George Street\, 94 George Street
+STATUS:CONFIRMED
+URL:https://events.brown.edu/john-carter-brown-library/event/326903-1776-a
+ cross-the-americas-a-hemispheric-history
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brown Ballroom Snow Ball — Providence
+DTSTART;TZID="UTC-05:00":20261210T190000
+DTSTAMP:20261210T225358Z
+UID:7d079445fcbb81edad56c6810914@global-arts-culture
+CATEGORIES:Arts & Culture\,Performances\, Concerts and Exhibitions\,Provid
+ ence\,United States
+DESCRIPTION:Join us for student performances\, a beginner ballroom lesson
+ \, and it’s time for SNOW BALL! ퟿�� Want to learn how to dance? We
+ ’ll teach you!! This is the perfect time to learn some simple ballroom m
+ oves at our beginner lesson. To start the night off\, we will be having so
+ me dazzling performances by our amazing ballroom team! ⭐️� And hopef
+ ully that inspires you to get on the dance floor with us! We all started a
+ s beginners\, so don’t be shy to try something new :) We’ll walk you t
+ hrough each step! Performances will start at 7pm\, followed by a beginner 
+ lesson at 8pm\, and social dancing at 9pm! Admission is free for everyone!
+  Please register with the link below\nCategory: Performances\, Concerts an
+ d Exhibitions\nOriginal listing: https://events.brown.edu/general/event/34
+ 5177-brown-ballroom-snow-ball
+LOCATION:Alumnae Hall\, Alumnae Hall
+STATUS:CONFIRMED
+URL:https://events.brown.edu/general/event/345177-brown-ballroom-snow-ball
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brown Madrigal Singers Winter Concert 🎶✨�🐌 — Providenc
+ e
+DTSTART;TZID="UTC-05:00":20261210T190000
+DTSTAMP:20261210T225358Z
+UID:291577432cff3ca4e7ef15cc7024@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:‘Tis the season… for joyful music with wonderful company 
+ 🎶✨� We’re delighted to invite you to the MADRIGALS WINTER CONCERT
+  on December 10\, 2026 at 7pm in St. Stephen’s Church. Don’t miss our 
+ final performance of the semester\, with works ranging from Renaissance mo
+ tets to American folk music to contemporary choral celebrations of winter
+ ’s beauty. Finals getting you down? Come to commiserate with tragic madr
+ igals and laments of yore \;) Tickets are free and available to all\, rese
+ rve them by scanning the QR code or at the link in our bio. We can’t wai
+ t to perform for you! Date: Thursday\, December 10\, 2026 Time: 7pm (doors
+  open 6:30pm) Location: St. Stephen’s Church (114 George St.\, Providenc
+ e\, R\nCategory:  Open to the Public\nOriginal listing: https://events.bro
+ wn.edu/general/event/345127-brown-madrigal-singers-winter-concert
+LOCATION:St. Stephen’s Church\, St. Stephen’s Church
+STATUS:CONFIRMED
+URL:https://events.brown.edu/general/event/345127-brown-madrigal-singers-w
+ inter-concert
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber Music and AMP Strings Recital — Providence
+DTSTART;TZID="UTC-05:00":20261210T190000
+DTSTAMP:20261210T225358Z
+UID:cb186ee828a186980ef0364cdc5e@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:An end-of-semester recital featuring students and groups from 
+ the Chamber Music Performance and Applied Music Program Strings courses. T
+ his event takes place in Grant Recital Hall. Admission is free and open to
+  the public. Program Antonín Dvořák: Cello Concerto in B minor\, Op. 10
+ 4 \, I: Allegro Marika Solomon Marcy\, cello Joseph Klettner\, piano Josep
+ h Dall’Abaco: Caprice No. 2 in G minor Neil Stringer\, cello Rebecca Cla
+ rke: Morpheus Talia Tirschwell\, viola Carmel Lowenthal\, piano Joaquín T
+ urina: Piano Trio No. 2 in B minor Op. 76 \, I. Lento – Allegro molto mo
+ derato Micaela Schillinger-Hyman\, violin Baurice Kovatchev\, cello Lex Ab
+ abon\, piano Bedrich Smetana: Piano Trio in G Minor\, Op. 15 \, I. \nCateg
+ ory:  Open to the Public\nOriginal listing: https://events.brown.edu/music
+ /event/343372-chamber-music-and-amp-strings-recital
+LOCATION:Grant Recital Hall\, Grant Recital Hall
+STATUS:CONFIRMED
+URL:https://events.brown.edu/music/event/343372-chamber-music-and-amp-stri
+ ngs-recital
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter Concert: Brown University Chamber Orchestra (BUCO) — Prov
+ idence
+DTSTART;TZID="UTC-05:00":20261210T190000
+DTSTAMP:20261210T225358Z
+UID:ea775dcdd19c9208f3c2704ea441@global-arts-culture
+CATEGORIES:Arts & Culture\,Performances\, Concerts and Exhibitions\,Provid
+ ence\,United States
+DESCRIPTION:Interested in a free orchestral performance? The Brown Univers
+ ity Chamber Orchestra (aka BUCO) is performing in Sayles Hall Auditorium f
+ or its winter concert\, open to the Brown and Providence communities! Enjo
+ y live music conducted and performed by Brown and RISD students on Thursda
+ y\, December 10\, at 7pm\, featuring selections from Beethoven\, Greig\, T
+ he Avengers\, Laufey\, and more! There will be plenty of open seating and 
+ free\, non-ticketed admission\, but guests who do not have a Brown ID will
+  need to come as a guest of someone who does have one. Doors open at 6:30p
+ m\, and the program is about an hour long. [BUCO is a casual group of stud
+ ent musicians that rehearses weekly on Sundays. There are\nCategory: Perfo
+ rmances\, Concerts and Exhibitions\nOriginal listing: https://events.brown
+ .edu/general/event/344120-winter-concert-brown-university-chamber-orchestr
+ a
+LOCATION:Sayles Hall\, Sayles Hall
+STATUS:CONFIRMED
+URL:https://events.brown.edu/general/event/344120-winter-concert-brown-uni
+ versity-chamber-orchestra
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:2026 Hip Hop Showcase! — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261210T190000
 DTEND;TZID="UTC-05:00":20261210T203000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:bbba97e0c78deba8ac4f9e53a8cc@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The GW Corcoran Program of Music presents Hip Hop! The Fall Sh
@@ -982,10 +914,144 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SDA December 13th Remembrance and Reflection — Providence
+DTSTART;TZID="UTC-05:00":20261210T200000
+DTSTAMP:20261210T225358Z
+UID:d21a3a614d8b4f16e13b2443dab0@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:Students Demand Action\, a non-partisan anti-gun violence orga
+ nization\, is hosting a night for all community members to come together i
+ n remembrance and reflection for the anniversary of December 13th. The eve
+ nt will be held at the Underground on Thursday\, December 10th at 8 PM. We
+  will be providing clay stones to be painted that will later be displayed 
+ as a memorial by the Möbius strip outside of Barus and Holley. Additional
+ ly\, we will be accepting submissions for poetry readings and music perfor
+ mances for the event\, available here: https://forms.gle/SSbYvsz17p9YHU6i7
+ . Pizza\, soda\, and art supplies will be provided!\nCategory:  Open to th
+ e Public\nOriginal listing: https://events.brown.edu/general/event/345115-
+ sda-december-13th-remembrance-and-reflection
+LOCATION:The Underground\, The Underground
+STATUS:CONFIRMED
+URL:https://events.brown.edu/general/event/345115-sda-december-13th-rememb
+ rance-and-reflection
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pizza Night at the SciLi — Providence
+DTSTART;TZID="UTC-05:00":20261210T210000
+DTSTAMP:20261210T225358Z
+UID:fa2cf57e3d9ebea50979995e4b6e@global-arts-culture
+CATEGORIES:Arts & Culture\,Free Food\,Providence\,United States
+DESCRIPTION:Your Brown University Library is here for you during reading p
+ eriod!\nCategory: Free Food\nOriginal listing: https://events.brown.edu/li
+ brary/event/343894-pizza-night-at-the-scili
+LOCATION:Sciences Library\, Sciences Library
+STATUS:CONFIRMED
+URL:https://events.brown.edu/library/event/343894-pizza-night-at-the-scili
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exhibition on View | Building Books with Dayanita Singh — Provid
+ ence
+DTSTART;TZID="UTC-05:00":20261211T000000
+DTSTAMP:20261210T225358Z
+UID:17e0d1a77dce424d7b965b4e8c45@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:In her practice\, Dayanita Singh experiments with form through
+  photography\, architecture\, and books to create exhibitions. Using these
+  mediums\, Singh extends an invitation to audiences to question how books
+ \, and book-making\, might transform a space into an exhibition. This show
+  takes cues from Singh’s artist-led approach to exhibitions to explore t
+ he relationship between “making” and “reading.” With Singh’s Boo
+ k Building (2022) as a blueprint\, this exhibition analyzes book-making as
+  an artistic practice\, material form\, and conceptual process. Works in t
+ he exhibition span Singh’s career\, including Book Building (2022)\, Blu
+ e Book (2009)\, File Room (2013)\, Museum of Chance (2014)\, and Sent a Le
+ t\nCategory:  Open to the Public\nOriginal listing: https://events.brown.e
+ du/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh
+LOCATION:Granoff Center for the Creative Arts\, Granoff Center for the Cre
+ ative Arts
+STATUS:CONFIRMED
+URL:https://events.brown.edu/bai/event/338354-exhibition-on-view-building-
+ books-with-dayanita-singh
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
+ ce
+DTSTART;TZID="UTC-05:00":20261211T090000
+DTEND;TZID="UTC-05:00":20261211T170000
+DTSTAMP:20261210T225358Z
+UID:39f7b39403b7e3635dae220190ea@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition. The exhibi
+ t celebrates the centennial of Fernando Birri (1925–2017)\, the pioneeri
+ ng Argentine filmmaker\, artist\, and theorist of the New Latin American C
+ inema.\nCategory:  Open to the Public\nOriginal listing: https://events.br
+ own.edu/library/event/341438-a-pictorial-dragon-the-art-of-fernando-birri
+LOCATION:John Hay Library\, John Hay Library
+STATUS:CONFIRMED
+URL:https://events.brown.edu/library/event/341438-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sustainable Venture Competition — Providence
+DTSTART;TZID="UTC-05:00":20261211T090000
+DTSTAMP:20261210T225358Z
+UID:78fd73113612ba0b5179fa833210@global-arts-culture
+CATEGORIES:Arts & Culture\,Awards\, Receptions and Celebrations\,Providenc
+ e\,United States
+DESCRIPTION:Pitch competition by the Sustainable Business Society. Support
+  three teams as they compete for $1\,000 in prize money!\nCategory: Awards
+ \, Receptions and Celebrations\nOriginal listing: https://events.brown.edu
+ /nelson-entrepreneurship/event/345152-sustainable-venture-competition
+LOCATION:Nelson Center for Entrepreneurship\, 1 Euclid Ave\, Providence\, 
+ Nelson Center for Entrepreneurship\, 1 Euclid Ave\, Providence
+STATUS:CONFIRMED
+URL:https://events.brown.edu/nelson-entrepreneurship/event/345152-sustaina
+ ble-venture-competition
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:1776 Across the Americas: A Hemispheric History from the Collectio
+ ns of the John Carter Brown Library — Providence
+DTSTART;TZID="UTC-05:00":20261211T100000
+DTEND;TZID="UTC-05:00":20261211T124500
+DTSTAMP:20261210T225358Z
+UID:765cd06fd19d6eb8c11b25a4138b@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:The John Carter Brown Library is pleased to announce a year-lo
+ ng exhibition titled “1776 Across the Americas: A Hemispheric History fr
+ om the Collections of the John Carter Brown Library.” The exhibition is 
+ now on display in the Bromsen Room at the Library and is open to the publi
+ c during regular Reading Room hours. The John Carter Brown Library’s Rea
+ ding Room is open Monday through Thursday from 10 a.m. to 12:45 p.m. and f
+ rom 2 p.m. to 4:45 p.m.\, and Friday from 10 a.m. to 12:45 p.m. Curated by
+  Beatrice and Julio Mario Santo Domingo Director and Librarian Karin Wulf 
+ and JCB 2026 Postdoc Program Coordinator Kathleen Telling \, the exhibitio
+ n is part of the initiative 2026 and Beyond at the JCB\nCategory:  Open to
+  the Public\nOriginal listing: https://events.brown.edu/john-carter-brown-
+ library/event/326711-1776-across-the-americas-a-hemispheric-history
+LOCATION:94 George Street\, 94 George Street
+STATUS:CONFIRMED
+URL:https://events.brown.edu/john-carter-brown-library/event/326711-1776-a
+ cross-the-americas-a-hemispheric-history
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Are You For Sale? LIVE! with Miguel Gutierrez and Jane Raleigh —
   Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ff142e4ff5f89ad79a92934efa81@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Join us for a live taping of Season 2\, episode 2 of multi-dis
@@ -1012,7 +1078,7 @@ SUMMARY:Brady Art Gallery Tour: Unfossilizing African Art and Cracks & Ref
  orms — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T140000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:45cbc49edf1a1663f11a75f92c87@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Take a student-led tour of the exhibitions currently on view a
@@ -1038,7 +1104,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:060259ba1a34e320009ab5e3127e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1063,7 +1129,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:dddf8acb1fbddd20d7381c0422fb@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -1090,7 +1156,7 @@ SUMMARY:Cracks & Reforms: The 1920s Through the GW Collection — Washingt
  on\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:250392a63e8e70e6aecd836d37d0@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The 1920s emerged as a decade suspended between collapse and r
@@ -1116,7 +1182,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:77932894acf227c8fb8d828c69d5@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1141,7 +1207,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f1bf01928648391a5468dde4ee94@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1166,7 +1232,7 @@ BEGIN:VEVENT
 SUMMARY:Unfossilizing African Art — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261211T130000
 DTEND;TZID="UTC-05:00":20261211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:54198301f440bc9f1d63e5f24a09@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Presented after extensive research\, this exhibition recontext
@@ -1190,7 +1256,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Without Anesthesia\, aka Rough Treatment — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20261211T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c27d527c8d660021685a785149a7@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:Once There Was History ... Andrzej Wajda ... — Directed by A
@@ -1207,7 +1273,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atticus D'Alessandro & Sage Kushner — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T120000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5bd7ab01bea596aa8dd9c7b066b4@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Join us for a double microcital! Featuring Sage Kushner and At
@@ -1225,7 +1291,7 @@ SUMMARY:Brady Art Gallery Tour: Unfossilizing African Art and Cracks & Ref
  orms — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T140000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:365e06e6d4b641f10c7a74fdece1@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Take a student-led tour of the exhibitions currently on view a
@@ -1251,7 +1317,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:da4df62e0e5f86518f5b8efaba79@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1276,7 +1342,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:aa1361f616b3373a82517c5d654c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -1303,7 +1369,7 @@ SUMMARY:Cracks & Reforms: The 1920s Through the GW Collection — Washingt
  on\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d20b21b00b5ac5b3509e0d4b3771@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:The 1920s emerged as a decade suspended between collapse and r
@@ -1329,7 +1395,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:99fedef329e59c703f7233991c9a@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1354,7 +1420,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:173715c194eee471ef6b70986374@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1379,7 +1445,7 @@ BEGIN:VEVENT
 SUMMARY:Unfossilizing African Art — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T130000
 DTEND;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b7d1a366c57c3c976f598a35e85c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Presented after extensive research\, this exhibition recontext
@@ -1403,7 +1469,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fanny and Alexander — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20261212T140000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:70431b95f04053095432abb54ea7@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:Nostalgia\, A Harvard Undergraduate Cinematheque ... — Direc
@@ -1419,7 +1485,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Lifetime in Melody - Mairead Debrabander — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:92bee8298e917f485fafaca94b54@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:A Senior Capstone Event! Join Mairead Debrahander for A LIFETI
@@ -1435,7 +1501,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Ashes — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20261212T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:474b659e4677c73ed9a1c454c7ff@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:Once There Was History ... Andrzej Wajda ... — Directed by A
@@ -1450,7 +1516,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pan Tadeusz\, aka The Last Days — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20261213T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ada1d0c94b012c65826f34e8504c@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:Once There Was History ... Andrzej Wajda ... — Directed by A
@@ -1469,7 +1535,7 @@ SUMMARY:Flooding the Zone: A Year of Government Procurement Action … and
   Inaction — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261214T120000
 DTEND;TZID="UTC-05:00":20261214T133000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:732db5a3fd835620c525276ef853@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -1493,7 +1559,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ashes and Diamonds — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20261214T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6236141e21a7981fb2106ae6ff47@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:Once There Was History ... Andrzej Wajda ... — Directed by A
@@ -1509,7 +1575,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261216T130000
 DTEND;TZID="UTC-05:00":20261216T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9cc770c9126542a8dedc1acc32a2@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1534,7 +1600,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261216T130000
 DTEND;TZID="UTC-05:00":20261216T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e3196f3dab4e5bdbdd7ec4fd0eaa@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -1560,7 +1626,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261216T130000
 DTEND;TZID="UTC-05:00":20261216T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ea6e1e169d48be8ed61a41739b26@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1585,7 +1651,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261216T130000
 DTEND;TZID="UTC-05:00":20261216T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:bf8d414fb0a57edd71cc62d95912@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1609,7 +1675,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:National Symphony Orchestra: Handel's Messiah — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261216T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c4f14b8cb8c6d6f7ef269852c853@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Hallelujah! You know the chorus\, but there is a universe to d
@@ -1634,7 +1700,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261217T130000
 DTEND;TZID="UTC-05:00":20261217T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7ad9abd62837b0f5cf606d5266d7@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1659,7 +1725,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261217T130000
 DTEND;TZID="UTC-05:00":20261217T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9ba68bb9fea7ab102f9102f5ee10@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -1685,7 +1751,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261217T130000
 DTEND;TZID="UTC-05:00":20261217T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:191e568c26b622269e7f6876d09e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1710,7 +1776,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261217T130000
 DTEND;TZID="UTC-05:00":20261217T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:57f7e8445796d95a9a856d790406@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1734,7 +1800,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:National Symphony Orchestra: Handel's Messiah — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261217T190000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d976cb282b498994af4522575276@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Hallelujah! You know the chorus\, but there is a universe to d
@@ -1759,7 +1825,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261218T130000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a597ab844c9713818dbe42929310@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1784,7 +1850,7 @@ BEGIN:VEVENT
 SUMMARY:Collective Dissonance — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261218T130000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:af41d11dc08376299bbc0b865ee6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Collective Dissonance brings together six artists whose practi
@@ -1810,7 +1876,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261218T130000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:300bd509e92bc15aa10ad8fcfde7@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1835,7 +1901,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261218T130000
 DTEND;TZID="UTC-05:00":20261218T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e3f544a0da040407602cba198963@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1859,7 +1925,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Candlelight Christmas — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261218T193000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:56d5a508605bb2147d36cee12a85@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Join The Washington Chorus for one of the DC region’s most b
@@ -1882,7 +1948,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CANCELLED: A Candlelight Christmas — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261219T110000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f89db0d0364f656412e91acca0c0@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:THIS EVENT HAS BEEN CANCELLED.  ANOTHER PERFORMANCE WILL STIL
@@ -1905,7 +1971,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261219T130000
 DTEND;TZID="UTC-05:00":20261219T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:71f5cc76eba39484eda8e0d1cc27@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1930,7 +1996,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261219T130000
 DTEND;TZID="UTC-05:00":20261219T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2933eb40c0faa74919a1690af91e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1955,7 +2021,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261219T130000
 DTEND;TZID="UTC-05:00":20261219T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:88171e0c3cee041df5aefdc978b3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1979,7 +2045,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Candlelight Christmas — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261219T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5298027e63d31b8b78aaf4c93ee6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Join The Washington Chorus for one of the DC region’s most b
@@ -2003,7 +2069,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7aab10ead82679eb9c0419cadd88@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2028,7 +2094,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:684bd0f499d65acc12b9895e0541@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2053,7 +2119,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9ca547f21a9933a7a5919c5cd35f@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2077,7 +2143,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The 53rd Annual New Year's Day Marathon — New York
 DTSTART;TZID="UTC-05:00":20270101T130000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:33c94d9e47cd0465326bc54d59f8@global-arts-culture
 CATEGORIES:Arts & Culture\,Reading\,New York\,United States
 DESCRIPTION:Category: Reading\nOriginal listing: https://www.poetryproject
@@ -2093,7 +2159,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270102T130000
 DTEND;TZID="UTC-05:00":20270102T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9d264d2513a06f024613c2052109@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2118,7 +2184,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270102T130000
 DTEND;TZID="UTC-05:00":20270102T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:41ba145f51a0f7f2185f81af0abd@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2143,7 +2209,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270102T130000
 DTEND;TZID="UTC-05:00":20270102T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4f213a0de3a991f8f6065d553ceb@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2168,7 +2234,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270106T130000
 DTEND;TZID="UTC-05:00":20270106T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a11e67422244f0c50f4ef6e1c5da@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2193,7 +2259,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270106T130000
 DTEND;TZID="UTC-05:00":20270106T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1ac1ad60f574f211c01861afb96f@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2218,7 +2284,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270106T130000
 DTEND;TZID="UTC-05:00":20270106T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:56f073d2bbb68e9164c06a049ce3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2243,7 +2309,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270107T130000
 DTEND;TZID="UTC-05:00":20270107T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ce3464f8761acadf3f283c52207b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2268,7 +2334,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270107T130000
 DTEND;TZID="UTC-05:00":20270107T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7c7d337378fec185de967c661ad9@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2293,7 +2359,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270108T130000
 DTEND;TZID="UTC-05:00":20270108T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:845ecd1de7a6daa1b42f90148cc6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2318,7 +2384,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270108T130000
 DTEND;TZID="UTC-05:00":20270108T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:91b675130d4a8013cf273e0806b5@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2343,7 +2409,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270109T130000
 DTEND;TZID="UTC-05:00":20270109T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:fd5a7c4c3e7c0d5692029f185bb6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2368,7 +2434,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270109T130000
 DTEND;TZID="UTC-05:00":20270109T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a102bb00ba61cbe460398b16ddad@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2393,7 +2459,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270113T130000
 DTEND;TZID="UTC-05:00":20270113T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4bd603d60cc7e6971402c7ed0fe3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2418,7 +2484,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270113T130000
 DTEND;TZID="UTC-05:00":20270113T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:148a818f0f3ecd95294d6b4e2f42@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2443,7 +2509,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270114T130000
 DTEND;TZID="UTC-05:00":20270114T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:cad3ffc3efb122c6d67d74e5624f@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2468,7 +2534,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270114T130000
 DTEND;TZID="UTC-05:00":20270114T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f5df2c58a31b0505ace849f136a6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2493,7 +2559,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270115T130000
 DTEND;TZID="UTC-05:00":20270115T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:dfae87a9423e8a54c1252458f3b3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2518,7 +2584,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270115T130000
 DTEND;TZID="UTC-05:00":20270115T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e73a7a4adc681c58af1070ac9ac1@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2540,10 +2606,24 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270116
+DTSTAMP:20261210T225358Z
+UID:1f00f3c0ac09266482c1a6712d51@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/peoples-assembly-2076/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/peoples-assembly-2076/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270116T130000
 DTEND;TZID="UTC-05:00":20270116T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:29a4ba64d8409460a0cd242f1736@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2568,7 +2648,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270116T130000
 DTEND;TZID="UTC-05:00":20270116T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:75b925a31fdcf82759a2f787e5ff@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2593,7 +2673,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270120T130000
 DTEND;TZID="UTC-05:00":20270120T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:cafdadc8d01ef57e85fa1bedac67@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2618,7 +2698,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270120T130000
 DTEND;TZID="UTC-05:00":20270120T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:276fab7c27f83592e71cd0eda9e3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2643,7 +2723,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270121T130000
 DTEND;TZID="UTC-05:00":20270121T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:58add1a7677fb288bc5ba4ad346d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2668,7 +2748,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270121T130000
 DTEND;TZID="UTC-05:00":20270121T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1e0acf4dd376c94bb8dd638ee63c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2693,7 +2773,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270122T130000
 DTEND;TZID="UTC-05:00":20270122T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:99c81aceea53d3a617c7872d8e75@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2718,7 +2798,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270122T130000
 DTEND;TZID="UTC-05:00":20270122T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d1c20bda3e10e3d6f78ef1cdc127@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2743,7 +2823,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270123T130000
 DTEND;TZID="UTC-05:00":20270123T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:51ef1f5cbd3f6fc733a80edfed6c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2768,7 +2848,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270123T130000
 DTEND;TZID="UTC-05:00":20270123T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:01a3d94a6826c8929b8f9e8ea588@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2790,10 +2870,24 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270126
+DTSTAMP:20261210T225358Z
+UID:d9b8a3e77bd76a36548031561275@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/jack-tucker-comedy-standup-hour/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/jack-tucker-comedy-standup-hour/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270127T130000
 DTEND;TZID="UTC-05:00":20270127T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:799e82c79389e64698183ba6d5d8@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2818,7 +2912,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270127T130000
 DTEND;TZID="UTC-05:00":20270127T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e955ad0c5270e99eaade27839d5c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2843,7 +2937,7 @@ BEGIN:VEVENT
 SUMMARY:The International Family Law Year-in-Review — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270128T110000
 DTEND;TZID="UTC-05:00":20270128T123000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c8b4b4c56d20a34d7c2f164f2310@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -2865,7 +2959,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270128T130000
 DTEND;TZID="UTC-05:00":20270128T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:feb3ed689a6085fc2e79d8a4ecb8@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2890,7 +2984,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270128T130000
 DTEND;TZID="UTC-05:00":20270128T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:aacd222e834263865fb5d4ce8112@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2915,7 +3009,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270129T130000
 DTEND;TZID="UTC-05:00":20270129T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1dc98143e7a5a3d802b498f77b4e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2940,7 +3034,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270129T130000
 DTEND;TZID="UTC-05:00":20270129T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:637e3c4f77df5e817c87aee70b6d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2965,7 +3059,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270130T130000
 DTEND;TZID="UTC-05:00":20270130T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b5368bc87b29eba24f35be3afaff@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2990,7 +3084,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270130T130000
 DTEND;TZID="UTC-05:00":20270130T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:970510829510a375c4df5910c2b8@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3015,7 +3109,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270203T130000
 DTEND;TZID="UTC-05:00":20270203T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1f6a460e0a4168175dc2b0dedf1c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3040,7 +3134,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270203T130000
 DTEND;TZID="UTC-05:00":20270203T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d7158b0f4a7921d343745b60af96@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3065,7 +3159,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270204T130000
 DTEND;TZID="UTC-05:00":20270204T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5e107c6efedff1144360ab18244d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3090,7 +3184,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270204T130000
 DTEND;TZID="UTC-05:00":20270204T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:13fa5a2dccb2a225316f26883a51@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3115,7 +3209,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270205T130000
 DTEND;TZID="UTC-05:00":20270205T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2103db3449e2a31e8bf4e0d95f74@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3140,7 +3234,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270205T130000
 DTEND;TZID="UTC-05:00":20270205T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a1a5d9376ad0a70108910dffe63e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3165,7 +3259,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270206T130000
 DTEND;TZID="UTC-05:00":20270206T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ff31c5a04f94a18aa78f48662887@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3190,7 +3284,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270206T130000
 DTEND;TZID="UTC-05:00":20270206T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c09e2a7e6bef8013d20d436db2c6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3212,10 +3306,24 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270207
+DTSTAMP:20261210T225358Z
+UID:668a8403286c26570e27c8a76d2b@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/leiomyoma/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/leiomyoma/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270210T130000
 DTEND;TZID="UTC-05:00":20270210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:47f8e1a144df75abb698cb5633de@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3240,7 +3348,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270210T130000
 DTEND;TZID="UTC-05:00":20270210T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:87c4ad46ffcbcb3f3daaf9571292@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3265,7 +3373,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270211T130000
 DTEND;TZID="UTC-05:00":20270211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8aaed21b016c3897b0b9eaa72c23@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3290,7 +3398,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270211T130000
 DTEND;TZID="UTC-05:00":20270211T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6c5f7f067b073ea96d9758de667b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3315,7 +3423,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270212T130000
 DTEND;TZID="UTC-05:00":20270212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9c791eb6fd647ad9eca266f2df94@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3340,7 +3448,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270212T130000
 DTEND;TZID="UTC-05:00":20270212T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2010816743cd728c1024477aa25c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3365,7 +3473,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270213T130000
 DTEND;TZID="UTC-05:00":20270213T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4fd4763432a21374c133b1713594@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3390,7 +3498,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270213T130000
 DTEND;TZID="UTC-05:00":20270213T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4643b6924d3194e5c12136453b97@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3412,10 +3520,37 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bernard Center Speaker Series: Kat Geddes on Copyright’s Process
+  Fetish for AI-Assisted Work — Washington\, DC
+DTSTART;TZID="UTC-05:00":20270217T120000
+DTEND;TZID="UTC-05:00":20270217T130000
+DTSTAMP:20261210T225358Z
+UID:4fbc681aaffea840a3ce0511c8ee@global-arts-culture
+CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
+ ates
+DESCRIPTION:Join Prof. Katrina Geddes (Ohio State Moritz College of Law) a
+ s she presents on "Copyright’s Process Fetish." Prof. Geddes argues that
+  the Copyright Office’s approach to evaluating the copyrightability of A
+ I-assisted works effectively converts a substantive eligibility condition 
+ for copyright protection (human authorship) into a procedural formality. W
+ hether AI users have followed specific procedures determines the outcome\,
+  rather than by whether they have engaged in genuinely creative and origin
+ al acts. Part of the Spring 2027 Bernard Center Speaker Series. Lunch serv
+ ed. Register for the Event Here\nCategory: Lectures & Speakers\nOriginal l
+ isting: https://calendar.gwu.edu/event/bernard-center-speaker-series-kat-g
+ eddes-on-copyrights-process-fetish-for-ai-assisted-work
+LOCATION:Law School\, 2000 H St NW\, Washington DC 20052
+STATUS:CONFIRMED
+URL:https://calendar.gwu.edu/event/bernard-center-speaker-series-kat-gedde
+ s-on-copyrights-process-fetish-for-ai-assisted-work
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:gwu-arts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270217T130000
 DTEND;TZID="UTC-05:00":20270217T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6a1aa4edc6b69dc0668c11898e61@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3440,7 +3575,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270217T130000
 DTEND;TZID="UTC-05:00":20270217T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:29793b8ca66865a878f7c1eafb0c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3465,7 +3600,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270218T130000
 DTEND;TZID="UTC-05:00":20270218T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3e92781cc6bbbb0b112c5572b99b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -3490,7 +3625,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270218T130000
 DTEND;TZID="UTC-05:00":20270218T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:103baa4caf92935c73203db78103@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -3514,7 +3649,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Three Minute Thesis Showdown — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270218T140000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b17f42dceb16d564ae948e6eafaa@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Step into the spotlight and compete for cash prizes\, campus p
@@ -3538,15 +3673,90 @@ X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+DTSTAMP:20261210T225358Z
+UID:48f607ce0bcbf372fde88e9aca00@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/clap-and-slap/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/clap-and-slap/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+DTSTAMP:20261210T225358Z
+UID:0107fe9fd0ea374cb3c30f61a562@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/helpful-hints-busy-people/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/helpful-hints-busy-people/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+DTSTAMP:20261210T225358Z
+UID:77e3881db8ada7354e3632a56e6f@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/the-groundhog/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/the-groundhog/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270503
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c13adc678a2d68870085da51416b@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
  s.com/event/scratch-nights/
 LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
-STATUS:CANCELLED
+STATUS:CONFIRMED
 URL:https://fringearts.com/event/scratch-nights/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+DTSTAMP:20261210T225358Z
+UID:9c0a56946c8169a5360ebb147065@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/non-aligned-newsreels-fragments-from-the-debris/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/non-aligned-newsreels-fragments-from-the-
+ debris/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:fringearts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Search — Philadelphia
+DTSTART;VALUE=DATE:20270626
+DTSTAMP:20261210T225358Z
+UID:d9119130ede3e8984c6e8c579e26@global-arts-culture
+CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
+DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
+ s.com/event/this-situation/
+LOCATION:FringeArts\, 140 N Columbus Blvd\, Philadelphia\, PA 19106
+STATUS:CONFIRMED
+URL:https://fringearts.com/event/this-situation/
 X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:fringearts
 END:VEVENT

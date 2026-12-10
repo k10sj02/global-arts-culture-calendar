@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:Great Scott! The Life/Work of Carol Scott — New Orleans
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9391f1c4ad10d5e09d96fa6bbfa1@global-arts-culture
 CATEGORIES:Arts & Culture\,Retrospective\,New Orleans\,United States
 DESCRIPTION:A landmark solo exhibition\, “Great Scott\,” will showcase
@@ -31,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:Nic[o] Brierre Aziz: Sweet Surrender — New Orleans
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0d98b77a6200c5a72c9c485178d5@global-arts-culture
 CATEGORIES:Arts & Culture\,Solo Exhibition\,New Orleans\,United States
 DESCRIPTION:Nic[o] Brierre Aziz: "Sweet Surrender" is the Haitian-New Orle
@@ -51,158 +51,9 @@ X-GLOBAL-CULTURE-SOURCE:cac-new-orleans
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
-DTSTART;TZID="UTC-05:00":20261208T083000
-DTEND;TZID="UTC-05:00":20261208T150000
-DTSTAMP:20261210T031142Z
-UID:78495b16211872c83ccfe8aaa42e@global-arts-culture
-CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
-DESCRIPTION:Come spend the summer with us and bring your imagination to li
- fe! The Center for Puppetry Arts Puppet Camp values curiosity\, creativity
- \, and imagination. We invite your young artist\, performer\, doodler\, si
- nger\, engineer\, computer designer\, and everyone in between to embark on
-  a week (or two!) of creative confidence-building. At Puppet Camp\, we wil
- l embark on an adventure in a program completely unique to Atlanta’s Cen
- ter for Puppetry Arts. There will be puppet parties\, parades\, shows\, an
- d showcases.\nCategory: Theater\nOriginal listing: https://www.artsatl.org
- /event/puppet-camp/2026-12-08/
-LOCATION:Center for Puppetry Arts\, 1404 Spring Street NW\, Atlanta\, 3030
- 9
-STATUS:CANCELLED
-URL:https://www.artsatl.org/event/puppet-camp/2026-12-08/
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:artsatl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holiday Open House & Auction Preview — Atlanta
-DTSTART;TZID="UTC-05:00":20261208T160000
-DTEND;TZID="UTC-05:00":20261208T200000
-DTSTAMP:20261210T031142Z
-UID:3047cf2152ad96e523bdb3e54904@global-arts-culture
-CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
-DESCRIPTION:Celebrate the holiday season with an evening of live music\, c
- atered food + a signature cocktail\, and an opportunity to preview our upc
- oming Fine Jewelry & Modernism Auction. ✦ No RSVP Required ✦ Holiday G
- iveaway: Guests will have the chance to win a pair of Baccarat “Harmonie
- ” Double Old Fashioned Tumblers– Raffle drawing at 7:30 PM. Must be pr
- esent to win.\nCategory: Art + Design\nOriginal listing: https://www.artsa
- tl.org/event/holiday-open-house-auction-preview/
-LOCATION:Ahlers &amp\; Ogletree Auction Gallery\, 1788 Ellsworth Industria
- l Blvd.\, Atlanta\, GA\, 30318
-STATUS:CANCELLED
-URL:https://www.artsatl.org/event/holiday-open-house-auction-preview/
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:artsatl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A FINE LINE — Atlanta
-DTSTART;TZID="UTC-05:00":20261208T180000
-DTEND;TZID="UTC-05:00":20261208T200000
-DTSTAMP:20261210T031142Z
-UID:b791ba83f82d3a9d3b6b2aa73456@global-arts-culture
-CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
-DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
- resentation of four shows by Kate Hooray Osmond\, Nancy Talero\, Shannon D
- avis and Laura Dargan on view January 24 – March 20. Charleston-based in
- terdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her
-  evolving relationship with the shifting landscape of America through vibr
- ant and expressive genre scene paintings. Atlanta-based Artist Nancy Taler
- o’s “Super Nature” is a series of geometric modular paintings explor
- ing the merging and blurred boundaries of the natural and supernatural wor
- lds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations i
- n Motion” is a series of photographic digital compositions explorin\nCat
- egory: Art + Design\nOriginal listing: https://www.artsatl.org/event/a-fin
- e-line/2026-12-08/
-LOCATION:Spalding Nix Fine Art\, 425 Peachtree Hills Ave NE Suite 30A\, At
- lanta\, GA\, 30305
-STATUS:CANCELLED
-URL:https://www.artsatl.org/event/a-fine-line/2026-12-08/
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:artsatl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Shows in Homes: Status Encore hosted by HVTN\, BLACC\, and Out of 
- Hand Theater — Atlanta
-DTSTART;TZID="UTC-05:00":20261208T180000
-DTEND;TZID="UTC-05:00":20261208T200000
-DTSTAMP:20261210T031142Z
-UID:d4fe005098c09b32b5b2a6dbba73@global-arts-culture
-CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
-DESCRIPTION:Join us for a special ENCORE performance of the world premiere
-  of STATUS. Dinner will be provided and a post-show dialogue. Status follo
- ws members of an HIV/AIDS support group who rally around a newly diagnosed
-  man struggling to reconcile his diagnosis with the life he has built. The
-  intimate production shines a light on HIV in Atlanta\, where approximatel
- y one in 51 people is living with HIV\, which is nearly twice the national
-  average\, and where Black\, Hispanic\, and LGBTQ+ communities are disprop
- ortionately affected. Status is produced in partnership with the AIDS Heal
- thcare Foundation and the Black Leadership AIDS Crisis Coalition (BLACC). 
- This performance is presented through support from \nCategory: Theater\nOr
- iginal listing: https://www.artsatl.org/event/shows-in-homes-status-encore
- -hosted-by-hvtn-blacc-and-out-of-hand-theater/
-LOCATION:Fulton County Central Library\, One Margaret Mitchell Square\, At
- lanta\, 30303
-STATUS:CANCELLED
-URL:https://www.artsatl.org/event/shows-in-homes-status-encore-hosted-by-h
- vtn-blacc-and-out-of-hand-theater/
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:artsatl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:illumine 2026 — Atlanta
-DTSTART;TZID="UTC-05:00":20261208T193000
-DTEND;TZID="UTC-05:00":20261208T230000
-DTSTAMP:20261210T031142Z
-UID:b9ec5658cdb288586fcf9c5a781f@global-arts-culture
-CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
-DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
- orful lighting and art installations by some of Atlanta’s most innovativ
- e artists\, illumine 2026 will light up the shadows of the night. We’re 
- excited to once again partner with Atlanta gallery and studio Cat Eye Crea
- tive to curate artists\, and join us in creating an elevated Oakland after
-  dark experience against the inspiring backdrop of Atlanta’s glittering 
- skyline. In addition to exploring parts of the Cemetery after the sun sets
- \, illumine attendees will also enjoy live entertainment\, multiple bars\,
-  and an Oakland pop-up shop. This year\, we are excited to offer new ways 
- to experience illumine—including Premium Tickets\, Artist Sp\nCategory: 
- Art + Design\nOriginal listing: https://www.artsatl.org/event/illumine-202
- 6/2026-12-08/
-LOCATION:Oakland Cemetery\, 248 Oakland Ave SE\, Atlanta\, GA\, 30312
-STATUS:CANCELLED
-URL:https://www.artsatl.org/event/illumine-2026/2026-12-08/
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:artsatl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
-DTSTART;TZID="UTC-05:00":20261208T200000
-DTEND;TZID="UTC-05:00":20261208T220000
-DTSTAMP:20261210T031142Z
-UID:13d8ca1f6a01f1dce5677f4e7c39@global-arts-culture
-CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
-DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
- r”\, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTC
- theforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE\, At
- lanta There is free parking available across the street at Virginia Highla
- nd Elementary School. There is limited parking onsite at the church. Pleas
- e plan to take public transportation\, a ride share or arrive early to fin
- d street parking. We will begin shows promptly\, so please plan ahead to b
- e on time. PERFORMANCE DATES • Wednesday\, July 15th\, 2026 • 8PM • 
- Thursday\, July 16th\, 2026 • 8PM • Friday\, July 17th\, 2026 • 8PM 
- • Saturday\, July 18th\, 2026 • 2PM & 8PM COST OF ADMISSION We offer a
- dmiss\nCategory: Theater\nOriginal listing: https://www.artsatl.org/event/
- the-foreigner-a-comedy-by-larry-shue/2026-12-08/
-LOCATION:Virginia-Highlands Church\, 743 Virginia Ave NE\, Atlanta
-STATUS:CANCELLED
-URL:https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/202
- 6-12-08/
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:artsatl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261209T083000
 DTEND;TZID="UTC-05:00":20261209T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:567e05fb41ad4d0fe5ec1f83200a@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -225,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Talk: Curator Brian Piper on Confluence — New Orleans
 DTSTART;TZID="UTC-06:00":20261209T123000
 DTEND;TZID="UTC-06:00":20261209T130000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:eada5f3162f543030d4f588ebf4d@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks &amp\; Tours\,New Orleans\,United States
 DESCRIPTION:Join us for weekly gallery talks every Wednesday\, featuring c
@@ -250,7 +101,7 @@ SUMMARY:Elders Sacred Talk Series with the Congo Square Preservation Socie
  ty: Dr. Raphael Cassimere and Mr. Don Hubbard — New Orleans
 DTSTART;TZID="UTC-06:00":20261209T173000
 DTEND;TZID="UTC-06:00":20261209T191500
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3ef00aebac5808caf17a9f92b17c@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks &amp\; Tours\,New Orleans\,United States
 DESCRIPTION:In 2023\, NOMA and the Congo Square Preservation Society began
@@ -278,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261209T180000
 DTEND;TZID="UTC-05:00":20261209T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:66026b6c23e6286b478af71adf48@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -304,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:The Emory Cinematheque Presents: BLACKKKLANSMAN (2018) — Atlanta
 DTSTART;TZID="UTC-05:00":20261209T193000
 DTEND;TZID="UTC-05:00":20261209T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:675157a9cbfee304beb785c842e6@global-arts-culture
 CATEGORIES:Arts & Culture\,Film + TV\,Atlanta\,United States
 DESCRIPTION:2002 | 135 min. | 35mm Directed by Spike Lee Dr. Mark Cunningh
@@ -330,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261209T193000
 DTEND;TZID="UTC-05:00":20261209T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e2fdd4fd770f68d0bec64175d444@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -355,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261209T200000
 DTEND;TZID="UTC-05:00":20261209T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b9549eb4d08c1724bf84fdea665c@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -381,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:Artist and Curator Conversation — New Orleans
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:80a51b8bfb37c8cceb534cfc71f6@global-arts-culture
 CATEGORIES:Arts & Culture\,Exhibition Talkack\,New Orleans\,United States
 DESCRIPTION:In conjunction with Nic[o] Brierre Aziz: Sweet Surrender\, Azi
@@ -399,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261210T083000
 DTEND;TZID="UTC-05:00":20261210T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1fd1700485adff3d3d2e2318be55@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -422,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:UDHR Day sponsored by The Home Depot Foundation — Atlanta
 DTSTART;TZID="UTC-05:00":20261210T100000
 DTEND;TZID="UTC-05:00":20261210T160000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8772e8e6b07a61e45049ffdb88eb@global-arts-culture
 CATEGORIES:Arts & Culture\,Books\,Atlanta\,United States
 DESCRIPTION:Join us for UDHR Day at the National Center for Civil and Huma
@@ -446,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261210T180000
 DTEND;TZID="UTC-05:00":20261210T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:bf90b99cb9dab24aa6c7fea031b8@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -472,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:Cam Kirk Studios: Night School Final Exam — Atlanta
 DTSTART;TZID="UTC-05:00":20261210T193000
 DTEND;TZID="UTC-05:00":20261210T213000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:cf9a8ae9950d7cec0819b7d29b99@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Cam Kirk Studios presents Night School Final Exam\, a live pho
@@ -497,7 +348,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261210T193000
 DTEND;TZID="UTC-05:00":20261210T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:15fe80290005965d0b51174a3be4@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -522,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261210T200000
 DTEND;TZID="UTC-05:00":20261210T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:57e49ac6131b71565a95c8a72c94@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -548,7 +399,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T083000
 DTEND;TZID="UTC-05:00":20261211T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e87d58488f6b53656abf398b956a@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -572,7 +423,7 @@ SUMMARY:Design Book Club: The Notebook: A History of Thinking on Paper by
  Roland Allen — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T120000
 DTEND;TZID="UTC-05:00":20261211T130000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7c8a5291aefee10fffda3852fba2@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Join MODA at the Peachtree Branch Library at 12 p.m. on the se
@@ -598,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T180000
 DTEND;TZID="UTC-05:00":20261211T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ff6ee03ceef0d445471ac4b55e2b@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -624,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:NOMA at Night: Winter Wellness — New Orleans
 DTSTART;TZID="UTC-06:00":20261211T180000
 DTEND;TZID="UTC-06:00":20261211T210000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a00ebccb70294a31608f2afe4adc@global-arts-culture
 CATEGORIES:Arts & Culture\,NOMA at Night\,New Orleans\,United States
 DESCRIPTION:Get creative and explore the museum after hours! Featuring liv
@@ -650,7 +501,7 @@ BEGIN:VEVENT
 SUMMARY:Fernbank After Dark: Ugly Knits & Festive Sips — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T190000
 DTEND;TZID="UTC-05:00":20261211T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4733f7107a9270566046f45afae0@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Atlanta\,United States
 DESCRIPTION:Sip seasonal specialty drinks\, get hands-on with science\, ex
@@ -671,7 +522,7 @@ SUMMARY:Live Jazz February Friday’s: Wine\, Live Music & Sangria Special
  s — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T190000
 DTEND;TZID="UTC-05:00":20261211T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ca976e62c3c08b70c1e27789db84@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Ease into the weekend with smooth jazz and self-service wine. 
@@ -698,7 +549,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T193000
 DTEND;TZID="UTC-05:00":20261211T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9f4ff0fb12a764e8d06427c8430d@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -723,7 +574,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with Atlanta Master Chorale — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T200000
 DTEND;TZID="UTC-05:00":20261211T213000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:393d3d728e73f01ffef1c0c42c58@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Atlanta Master Chorale’s largest and most beloved concert of
@@ -750,7 +601,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T200000
 DTEND;TZID="UTC-05:00":20261211T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f39d9238293c725fdf4e758154f9@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -775,7 +626,7 @@ BEGIN:VEVENT
 SUMMARY:The Classic Improv Show — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T200000
 DTEND;TZID="UTC-05:00":20261211T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7fee0ca0a13bd2c40e7c1a95c51e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Whole World Improv Theatre Presents: The Award-Winning Classic
@@ -800,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T200000
 DTEND;TZID="UTC-05:00":20261211T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:713932418017884dbaaf7120187d@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -826,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:CELEBRATING HISPANIC HERITAGE — Atlanta
 DTSTART;TZID="UTC-05:00":20261211T220000
 DTEND;TZID="UTC-05:00":20261211T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:34c7a75859e6196d2b319e7bbd4f@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate Hispanic Heritage Month with Atlanta’s original al
@@ -852,7 +703,7 @@ BEGIN:VEVENT
 SUMMARY:Little Learners: Puppet Party — New Orleans
 DTSTART;TZID="UTC-06:00":20261212T093000
 DTEND;TZID="UTC-06:00":20261212T101500
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:91a752c0b8f58041b270653405f1@global-arts-culture
 CATEGORIES:Arts & Culture\,Kids &amp\; Families\,New Orleans\,United State
  s
@@ -879,7 +730,7 @@ BEGIN:VEVENT
 SUMMARY:Studio KIDS!: Puppet Party — New Orleans
 DTSTART;TZID="UTC-06:00":20261212T103000
 DTEND;TZID="UTC-06:00":20261212T120000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3f2a783875fd5397d4cad2cb0415@global-arts-culture
 CATEGORIES:Arts & Culture\,Kids &amp\; Families\,New Orleans\,United State
  s
@@ -906,7 +757,7 @@ BEGIN:VEVENT
 SUMMARY:A Winter in London — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T160000
 DTEND;TZID="UTC-05:00":20261212T180000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ddc95e13a4bc1fd0927481993bf6@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:A WINTER IN LONDON | PLACE & BELONGING Where do we belong? A p
@@ -932,7 +783,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with Atlanta Master Chorale — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T160000
 DTEND;TZID="UTC-05:00":20261212T173000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:91cd2bec9a96e11574c4e771f269@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Atlanta Master Chorale’s largest and most beloved concert of
@@ -959,7 +810,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T180000
 DTEND;TZID="UTC-05:00":20261212T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b1a8a59f33965e3f012299268440@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -985,7 +836,7 @@ BEGIN:VEVENT
 SUMMARY:Dear Mama’s Girls — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T190000
 DTEND;TZID="UTC-05:00":20261212T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e176e782ee640d2047ce6090c170@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate the power of storytelling with the City of South Ful
@@ -1011,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T193000
 DTEND;TZID="UTC-05:00":20261212T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7a173b9774071fee839d9f1507df@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -1036,7 +887,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with Atlanta Master Chorale — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T200000
 DTEND;TZID="UTC-05:00":20261212T213000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2b485ac1287ac7b9b76f50ae9279@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Atlanta Master Chorale’s largest and most beloved concert of
@@ -1063,7 +914,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T200000
 DTEND;TZID="UTC-05:00":20261212T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1902f0a588da82dbfdcb6a45c931@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -1088,7 +939,7 @@ BEGIN:VEVENT
 SUMMARY:The Classic Improv Show — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T200000
 DTEND;TZID="UTC-05:00":20261212T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:65e30d2089da9b61d5bb01c274cc@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Whole World Improv Theatre Presents: The Award-Winning Classic
@@ -1113,7 +964,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T200000
 DTEND;TZID="UTC-05:00":20261212T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0bce38cc8f729a46e9c1eb43640b@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -1139,7 +990,7 @@ BEGIN:VEVENT
 SUMMARY:Home Solo: The Trilogy — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T220000
 DTEND;TZID="UTC-05:00":20261212T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6c0d9839e08178dfce47ba386c6e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Looking for a hilarious holiday improv show in Atlanta? This t
@@ -1164,7 +1015,7 @@ BEGIN:VEVENT
 SUMMARY:The Dynamic! – Funny scenes\, songs and games! — Atlanta
 DTSTART;TZID="UTC-05:00":20261212T220000
 DTEND;TZID="UTC-05:00":20261212T233000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:693a7903bd103fe5b6fd63085f08@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:The Dynamic! is an improv show that thrives on chaos\, quick t
@@ -1190,7 +1041,7 @@ BEGIN:VEVENT
 SUMMARY:Artful Tea Presented by First Horizon Bank — New Orleans
 DTSTART;TZID="UTC-06:00":20261213T103000
 DTEND;TZID="UTC-06:00":20261213T160000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e21eca370fd4bb0a101a76ebe8d8@global-arts-culture
 CATEGORIES:Arts & Culture\,Visual Art\,New Orleans\,United States
 DESCRIPTION:Event Chairs Millie Kohn and Blanca Rosa Maldonado\, M.D. NOMA
@@ -1216,7 +1067,7 @@ BEGIN:VEVENT
 SUMMARY:Boeven Market: A Winter Market Under the Elms — Atlanta
 DTSTART;TZID="UTC-05:00":20261213T113000
 DTEND;TZID="UTC-05:00":20261213T180000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0d7e2fe804a7d930598fe5f276b4@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Atlanta\,United States
 DESCRIPTION:For one day only\, Halfway Crooks transforms its Summerhill bi
@@ -1243,7 +1094,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261213T180000
 DTEND;TZID="UTC-05:00":20261213T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:46c522f7f912c699c1203b2408ef@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -1269,7 +1120,7 @@ BEGIN:VEVENT
 SUMMARY:Dear Mama’s Girls — Atlanta
 DTSTART;TZID="UTC-05:00":20261213T190000
 DTEND;TZID="UTC-05:00":20261213T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2ac88c49ac9940f7a591692617d8@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate the power of storytelling with the City of South Ful
@@ -1295,7 +1146,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261213T193000
 DTEND;TZID="UTC-05:00":20261213T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:13b55c981fec653a1e97ed86fa3c@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -1320,7 +1171,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261213T200000
 DTEND;TZID="UTC-05:00":20261213T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a75dafa7cfad960dfb9348d5df82@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -1346,7 +1197,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261214T083000
 DTEND;TZID="UTC-05:00":20261214T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a59d1839902087e506004f39f0dc@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -1369,7 +1220,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261214T180000
 DTEND;TZID="UTC-05:00":20261214T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4ce614a3a69824a3c2236a93d3b5@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -1395,7 +1246,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261214T193000
 DTEND;TZID="UTC-05:00":20261214T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:338955414ed7b1bcec3e56507673@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -1420,7 +1271,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261214T200000
 DTEND;TZID="UTC-05:00":20261214T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b554f7faf3b32b9da3e0f068921d@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -1446,7 +1297,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261215T083000
 DTEND;TZID="UTC-05:00":20261215T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:048dae114efae0da0d606d7a64c4@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -1469,7 +1320,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:41f04f1225963643362db1816023@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -1495,7 +1346,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261215T193000
 DTEND;TZID="UTC-05:00":20261215T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:142c5d01e8a6c3fa7e498b8c69a6@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -1520,7 +1371,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261215T200000
 DTEND;TZID="UTC-05:00":20261215T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ec727130306f7f72dfec96c6ddcb@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -1547,7 +1398,7 @@ SUMMARY:Frank Gehry & Robert Tannen: Art\, Architecture & Ideas — New Or
  leans
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:56a7107d0132db431cad379a2a06@global-arts-culture
 CATEGORIES:Arts & Culture\,Conversation · Book Signing\,New Orleans\,Unit
  ed States
@@ -1568,7 +1419,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261216T083000
 DTEND;TZID="UTC-05:00":20261216T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4ba62e2bc8e1def28e0e3f22c69e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -1591,7 +1442,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Talk: Richard Cranford on Second Nature — New Orleans
 DTSTART;TZID="UTC-06:00":20261216T123000
 DTEND;TZID="UTC-06:00":20261216T130000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:65db9395803c5235ae36dba2be49@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks &amp\; Tours\,New Orleans\,United States
 DESCRIPTION:Join us for weekly gallery talks every Wednesday\, featuring c
@@ -1618,7 +1469,7 @@ SUMMARY:Gallery Tours and Panel Discussion: “Art\, Evangelization\, and
  the Early Modern Globalization of Visual Culture” — New Orleans
 DTSTART;TZID="UTC-06:00":20261216T173000
 DTEND;TZID="UTC-06:00":20261216T193000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:59ea6c840e6be7c7eb520be9008a@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks &amp\; Tours\,New Orleans\,United States
 DESCRIPTION:In celebration of the reinstalled Art of the Americas gallerie
@@ -1646,7 +1497,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261216T180000
 DTEND;TZID="UTC-05:00":20261216T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f5a834c7da3a9ddcd303efcbcd60@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -1672,7 +1523,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Talk: Richard Cranford on Second Nature — New Orleans
 DTSTART;TZID="UTC-06:00":20261216T180000
 DTEND;TZID="UTC-06:00":20261216T183000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:dbd07abaede5e69ff69b4444d957@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks &amp\; Tours\,New Orleans\,United States
 DESCRIPTION:Join us for weekly gallery talks every Wednesday\, featuring c
@@ -1698,7 +1549,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261216T193000
 DTEND;TZID="UTC-05:00":20261216T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2bdc6e5d75902cf69c6e669b0d42@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -1723,7 +1574,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261216T200000
 DTEND;TZID="UTC-05:00":20261216T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a8d3c8713b74bfbec26273e61b0d@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -1749,7 +1600,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261217T083000
 DTEND;TZID="UTC-05:00":20261217T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:65822a047be77ce78f43ea57a976@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -1772,7 +1623,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:bc17e13159c5cee4587b29942cac@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -1799,7 +1650,7 @@ SUMMARY:Holiday Pottery Workshop at San Francisco Coffee Roasting Company
  ATL — Atlanta
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:44bd9540e118ed51b1b6abc8845b@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Unplug\, unwind\, and learn to make handmade holiday gifts or 
@@ -1826,7 +1677,7 @@ BEGIN:VEVENT
 SUMMARY:Steel Magnolias: A Tribute to Dolly Parton — Atlanta
 DTSTART;TZID="UTC-05:00":20261217T190000
 DTEND;TZID="UTC-05:00":20261217T203000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:35486d04e25f9d116e2b4b062039@global-arts-culture
 CATEGORIES:Arts & Culture\,Film + TV\,Atlanta\,United States
 DESCRIPTION:Join us as we celebrate the legacy of Dolly Parton with a spec
@@ -1852,7 +1703,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261217T193000
 DTEND;TZID="UTC-05:00":20261217T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f9be39f5a7a8b9efd03c68c4fb74@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -1877,7 +1728,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261217T200000
 DTEND;TZID="UTC-05:00":20261217T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5ccb2870ea3272613836e3316d59@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -1903,7 +1754,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T083000
 DTEND;TZID="UTC-05:00":20261218T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6a2edd2d7751b10d99d2d8b635a9@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -1926,7 +1777,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6a7f44902bc8d1b9777362e348a5@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -1952,7 +1803,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with the Georgia Boy Choir — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T190000
 DTEND;TZID="UTC-05:00":20261218T210000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3c242926c7078b7796f1a6d69f8c@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Celebrate the season with Christmas with the Georgia Boy Choir
@@ -1980,7 +1831,7 @@ SUMMARY:Live Jazz February Friday’s: Wine\, Live Music & Sangria Special
  s — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T190000
 DTEND;TZID="UTC-05:00":20261218T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7abe4773c8d21aa446a260f26e37@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Ease into the weekend with smooth jazz and self-service wine. 
@@ -2007,7 +1858,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T193000
 DTEND;TZID="UTC-05:00":20261218T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2c9590d36a6db35250de4a5ef3f4@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2032,7 +1883,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T200000
 DTEND;TZID="UTC-05:00":20261218T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b52afd16e61e38432f150183251b@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -2057,7 +1908,7 @@ BEGIN:VEVENT
 SUMMARY:The Classic Improv Show — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T200000
 DTEND;TZID="UTC-05:00":20261218T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e2bbf3bf9662ae7c91e4f40af7af@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Whole World Improv Theatre Presents: The Award-Winning Classic
@@ -2082,7 +1933,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T200000
 DTEND;TZID="UTC-05:00":20261218T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f778765bf4e5ab6731a1f7eeca7e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2108,7 +1959,7 @@ BEGIN:VEVENT
 SUMMARY:CELEBRATING HISPANIC HERITAGE — Atlanta
 DTSTART;TZID="UTC-05:00":20261218T220000
 DTEND;TZID="UTC-05:00":20261218T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b408ba1ca39b6bcf1001d9e5de93@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate Hispanic Heritage Month with Atlanta’s original al
@@ -2134,7 +1985,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T180000
 DTEND;TZID="UTC-05:00":20261219T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c5d0726b1d19954f6314927c4702@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2160,7 +2011,7 @@ BEGIN:VEVENT
 SUMMARY:Boeven Ball: A Krampus Masquerade — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T180000
 DTEND;TZID="UTC-05:00":20261219T233000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:50a534826cbca7b956500235dd7a@global-arts-culture
 CATEGORIES:Arts & Culture\,Dance\,Atlanta\,United States
 DESCRIPTION:On Saturday\, December 19\, Halfway Crooks throws a Krampus ma
@@ -2180,7 +2031,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas with the Georgia Boy Choir — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T190000
 DTEND;TZID="UTC-05:00":20261219T210000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:934bddf62cddc624d5672a2773b0@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Celebrate the season with Christmas with the Georgia Boy Choir
@@ -2207,7 +2058,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Passport — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T190000
 DTEND;TZID="UTC-05:00":20261219T210000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:df4f349ba23dc05abce9e16d560e@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Atlanta Freedom Bands’ 34th season begins with a globe-trott
@@ -2232,7 +2083,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T193000
 DTEND;TZID="UTC-05:00":20261219T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:812bfe8c1df2accf313d40b7e5dc@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2257,7 +2108,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T200000
 DTEND;TZID="UTC-05:00":20261219T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:76eabd955f8fe616e35fb04adacc@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -2282,7 +2133,7 @@ BEGIN:VEVENT
 SUMMARY:The Classic Improv Show — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T200000
 DTEND;TZID="UTC-05:00":20261219T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:30d805f6ae8b3e05c619d362bf00@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Whole World Improv Theatre Presents: The Award-Winning Classic
@@ -2307,7 +2158,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T200000
 DTEND;TZID="UTC-05:00":20261219T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:20cdbcb689064061090c09e9b9ef@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2333,7 +2184,7 @@ BEGIN:VEVENT
 SUMMARY:Home Solo: The Trilogy — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T220000
 DTEND;TZID="UTC-05:00":20261219T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e57dafed8582c711c4a417a5e92f@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Looking for a hilarious holiday improv show in Atlanta? This t
@@ -2358,7 +2209,7 @@ BEGIN:VEVENT
 SUMMARY:The Dynamic! – Funny scenes\, songs and games! — Atlanta
 DTSTART;TZID="UTC-05:00":20261219T220000
 DTEND;TZID="UTC-05:00":20261219T233000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8ee82ba274daba761f9cd9762ec0@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:The Dynamic! is an improv show that thrives on chaos\, quick t
@@ -2384,7 +2235,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261220T180000
 DTEND;TZID="UTC-05:00":20261220T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d630398dd9f1e4aeb6c0f1050909@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2410,7 +2261,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261220T193000
 DTEND;TZID="UTC-05:00":20261220T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d3d1774bf72f3da03604ec404414@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2435,7 +2286,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261220T200000
 DTEND;TZID="UTC-05:00":20261220T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d6a0e09121896605514e068ac575@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2461,7 +2312,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261221T083000
 DTEND;TZID="UTC-05:00":20261221T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:fdf88cf3d2a05db725c6be5e0629@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -2484,7 +2335,7 @@ BEGIN:VEVENT
 SUMMARY:ImPossible Film Screening – Atlanta — Atlanta
 DTSTART;TZID="UTC-05:00":20261221T170000
 DTEND;TZID="UTC-05:00":20261221T203000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:11bcfce4efd1f92766d90667145b@global-arts-culture
 CATEGORIES:Arts & Culture\,Film + TV\,Atlanta\,United States
 DESCRIPTION:To Win\, He Has to Lose – join us and discover one man’s j
@@ -2510,7 +2361,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261221T180000
 DTEND;TZID="UTC-05:00":20261221T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b11d08b75fda0333ef6565d96f7e@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2536,7 +2387,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261221T193000
 DTEND;TZID="UTC-05:00":20261221T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:249be18149f30c861eeab6659828@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2561,7 +2412,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261221T200000
 DTEND;TZID="UTC-05:00":20261221T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4e1ea00f09fe56883ffe26b698af@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2587,7 +2438,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261222T083000
 DTEND;TZID="UTC-05:00":20261222T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c5f3ce5fb2a6f6a68f99dbac7ebb@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -2610,7 +2461,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261222T180000
 DTEND;TZID="UTC-05:00":20261222T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0ed27d66c996353f67c17d2b1e7a@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2636,7 +2487,7 @@ BEGIN:VEVENT
 SUMMARY:Dom We Now Our Gay Apparel — Atlanta
 DTSTART;TZID="UTC-05:00":20261222T193000
 DTEND;TZID="UTC-05:00":20261222T203000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0e4500028e742f5b1f2d290f3ec6@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Dominick Pupa\, nightclub sensation and cohost of the hit podc
@@ -2656,7 +2507,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261222T193000
 DTEND;TZID="UTC-05:00":20261222T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:35bdc81d99a3c26eb424110a2868@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2681,7 +2532,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261222T200000
 DTEND;TZID="UTC-05:00":20261222T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b105efec857a68eea82e0eda4689@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2707,7 +2558,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261223T083000
 DTEND;TZID="UTC-05:00":20261223T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:fe2ac492ab39f13553e70956309b@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -2731,7 +2582,7 @@ SUMMARY:AMERICA’S LARGEST NUTCRACKER TOUR RETURNS — NUTCRACKER! MAGICA
  L CHRISTMAS BALLET ON SALE NOW — Atlanta
 DTSTART;TZID="UTC-05:00":20261223T150000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6898b570930e592e4962ba48bd97@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate the season with NUTCRACKER! Magical Christmas Ballet
@@ -2757,7 +2608,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261223T180000
 DTEND;TZID="UTC-05:00":20261223T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:142003a49bd0416aef3788946f07@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2783,7 +2634,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261223T193000
 DTEND;TZID="UTC-05:00":20261223T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:beef5e23aba765a8c2a6380d8533@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2808,7 +2659,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261223T200000
 DTEND;TZID="UTC-05:00":20261223T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2d7aeb7a3d00d654b9e90034a7ec@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2834,7 +2685,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261224T083000
 DTEND;TZID="UTC-05:00":20261224T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5e3749efc5851fc3ae8883fed5a1@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -2857,7 +2708,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261224T180000
 DTEND;TZID="UTC-05:00":20261224T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a300e3f680f5de90e14395dd9e7d@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2883,7 +2734,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261224T193000
 DTEND;TZID="UTC-05:00":20261224T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6ddac2e33b38d6f1c2d17085db4c@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -2908,7 +2759,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261224T200000
 DTEND;TZID="UTC-05:00":20261224T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:47d6238461511d0d7dc5cf54982a@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -2934,7 +2785,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T083000
 DTEND;TZID="UTC-05:00":20261225T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:402ca2fe5b1664c143205a2b7eeb@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -2957,7 +2808,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T180000
 DTEND;TZID="UTC-05:00":20261225T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:20a31c5e57baa068e1d2365919ae@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -2984,7 +2835,7 @@ SUMMARY:Live Jazz February Friday’s: Wine\, Live Music & Sangria Special
  s — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T190000
 DTEND;TZID="UTC-05:00":20261225T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:31d7d24e2c22c1b1bd3cf563b753@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Ease into the weekend with smooth jazz and self-service wine. 
@@ -3011,7 +2862,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T193000
 DTEND;TZID="UTC-05:00":20261225T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:41311c177bdf03ebb17d695ef76c@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3036,7 +2887,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T200000
 DTEND;TZID="UTC-05:00":20261225T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:7d0b011ef1a72c966fce5b630805@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -3061,7 +2912,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T200000
 DTEND;TZID="UTC-05:00":20261225T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8b075791cf86d11f33c0ab7e496c@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3087,7 +2938,7 @@ BEGIN:VEVENT
 SUMMARY:CELEBRATING HISPANIC HERITAGE — Atlanta
 DTSTART;TZID="UTC-05:00":20261225T220000
 DTEND;TZID="UTC-05:00":20261225T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4ee819c14db47463afbba359a406@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate Hispanic Heritage Month with Atlanta’s original al
@@ -3113,7 +2964,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T180000
 DTEND;TZID="UTC-05:00":20261226T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9ad1615088a8cbd1f7ba8976b906@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3139,7 +2990,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T193000
 DTEND;TZID="UTC-05:00":20261226T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:450552fc7ad40d00d18da63bc53e@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3164,7 +3015,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T200000
 DTEND;TZID="UTC-05:00":20261226T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:137569734dd812850c6e53210eef@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -3189,7 +3040,7 @@ BEGIN:VEVENT
 SUMMARY:The Classic Improv Show — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T200000
 DTEND;TZID="UTC-05:00":20261226T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4df535ca11952839fbb31ac8df9c@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Whole World Improv Theatre Presents: The Award-Winning Classic
@@ -3214,7 +3065,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T200000
 DTEND;TZID="UTC-05:00":20261226T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6d3639791c321f2dfc2087737601@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3240,7 +3091,7 @@ BEGIN:VEVENT
 SUMMARY:Home Solo: The Trilogy — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T220000
 DTEND;TZID="UTC-05:00":20261226T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:387f6f56d8620bf7c51c6c3b1b5e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Looking for a hilarious holiday improv show in Atlanta? This t
@@ -3265,7 +3116,7 @@ BEGIN:VEVENT
 SUMMARY:The Dynamic! – Funny scenes\, songs and games! — Atlanta
 DTSTART;TZID="UTC-05:00":20261226T220000
 DTEND;TZID="UTC-05:00":20261226T233000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3f470693333c0a160919da19ee58@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:The Dynamic! is an improv show that thrives on chaos\, quick t
@@ -3291,7 +3142,7 @@ BEGIN:VEVENT
 SUMMARY:R&B BRUNCH: THE BRUNCH AFTER CHRISTMAS — Atlanta
 DTSTART;TZID="UTC-05:00":20261227T113000
 DTEND;TZID="UTC-05:00":20261227T143000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:0d3fbeea949b803d96e7eae58d91@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:R&B Brunch: The Brunch After Christmas keeps the holiday celeb
@@ -3316,7 +3167,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261227T180000
 DTEND;TZID="UTC-05:00":20261227T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:581883f956b1026d60f80fb47b15@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3342,7 +3193,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261227T193000
 DTEND;TZID="UTC-05:00":20261227T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:82a51d5a8d1321f2bdf3eada3ad0@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3367,7 +3218,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261227T200000
 DTEND;TZID="UTC-05:00":20261227T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:538b4af7d2e968173c0b7179c925@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3393,7 +3244,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261228T083000
 DTEND;TZID="UTC-05:00":20261228T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:da8150c562f697e575560ce9b8bd@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -3416,7 +3267,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261228T180000
 DTEND;TZID="UTC-05:00":20261228T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b566485deb9b9e4e6db6d3d0d0c3@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3442,7 +3293,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261228T193000
 DTEND;TZID="UTC-05:00":20261228T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:56125a17413dd840591cd61e0bb0@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3467,7 +3318,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261228T200000
 DTEND;TZID="UTC-05:00":20261228T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:eddf11b65ff45a9bdaf7ab912e16@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3493,7 +3344,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261229T083000
 DTEND;TZID="UTC-05:00":20261229T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:64341756d4b5950c978e42f7d337@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -3516,7 +3367,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261229T180000
 DTEND;TZID="UTC-05:00":20261229T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:11a14d8f4e4570f6668ac534147f@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3542,7 +3393,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261229T193000
 DTEND;TZID="UTC-05:00":20261229T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:997c06f4ad6e29513d50fc1aa12a@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3567,7 +3418,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261229T200000
 DTEND;TZID="UTC-05:00":20261229T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a07849d9f462c61a526b453aca99@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3593,7 +3444,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261230T083000
 DTEND;TZID="UTC-05:00":20261230T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:80d260376c01d2a5c137a1b35b09@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -3616,7 +3467,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261230T180000
 DTEND;TZID="UTC-05:00":20261230T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:58f200dee976c51fbc11bd69a784@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3642,7 +3493,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261230T193000
 DTEND;TZID="UTC-05:00":20261230T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f5fe0670e31afb19d5cb597012b8@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3667,7 +3518,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261230T200000
 DTEND;TZID="UTC-05:00":20261230T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:d667fa7f0a9d2d1774833ce69695@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3693,7 +3544,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20261231T083000
 DTEND;TZID="UTC-05:00":20261231T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:95e08b6c10de86c091f3db3a8b53@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -3716,7 +3567,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20261231T180000
 DTEND;TZID="UTC-05:00":20261231T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:15133fdb26ab21cb202d4b530708@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3742,7 +3593,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20261231T193000
 DTEND;TZID="UTC-05:00":20261231T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f821490028b3895cfdb1a05db281@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3767,7 +3618,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20261231T200000
 DTEND;TZID="UTC-05:00":20261231T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e36c064b58a4ca8b5e142901cd50@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3793,7 +3644,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T083000
 DTEND;TZID="UTC-05:00":20270101T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6f98b69c3328ec1d6e09a439ddba@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -3816,7 +3667,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T180000
 DTEND;TZID="UTC-05:00":20270101T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5a93745f027da8df4db50a0f1738@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3843,7 +3694,7 @@ SUMMARY:Live Jazz February Friday’s: Wine\, Live Music & Sangria Special
  s — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T190000
 DTEND;TZID="UTC-05:00":20270101T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:860a2704c35ff2bc19f6202a5708@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Ease into the weekend with smooth jazz and self-service wine. 
@@ -3870,7 +3721,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T193000
 DTEND;TZID="UTC-05:00":20270101T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:313a6ad168745c7f2a9b523d6220@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -3895,7 +3746,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T200000
 DTEND;TZID="UTC-05:00":20270101T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ec9f6b1930a50d6699e5f87c8e7c@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -3920,7 +3771,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T200000
 DTEND;TZID="UTC-05:00":20270101T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4083180c107ab204f2da05e5e3ba@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -3946,7 +3797,7 @@ BEGIN:VEVENT
 SUMMARY:CELEBRATING HISPANIC HERITAGE — Atlanta
 DTSTART;TZID="UTC-05:00":20270101T220000
 DTEND;TZID="UTC-05:00":20270101T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a8c544bd2a37067a0b9e72bb551f@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate Hispanic Heritage Month with Atlanta’s original al
@@ -3972,7 +3823,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270102T180000
 DTEND;TZID="UTC-05:00":20270102T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c4dfa0771be72981bc98a490e6f3@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -3998,7 +3849,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270102T193000
 DTEND;TZID="UTC-05:00":20270102T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:409647b2673343f15d03e828f5bb@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4023,7 +3874,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20270102T200000
 DTEND;TZID="UTC-05:00":20270102T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6fcbb21729403da2f4335cec2c67@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -4048,7 +3899,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270102T200000
 DTEND;TZID="UTC-05:00":20270102T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:900d5ebfa89bbfade7212e7a569b@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4074,7 +3925,7 @@ BEGIN:VEVENT
 SUMMARY:Home Solo: The Trilogy — Atlanta
 DTSTART;TZID="UTC-05:00":20270102T220000
 DTEND;TZID="UTC-05:00":20270102T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6adadaffa6c792d2b67f38a5caa9@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Looking for a hilarious holiday improv show in Atlanta? This t
@@ -4099,7 +3950,7 @@ BEGIN:VEVENT
 SUMMARY:The Dynamic! – Funny scenes\, songs and games! — Atlanta
 DTSTART;TZID="UTC-05:00":20270102T220000
 DTEND;TZID="UTC-05:00":20270102T233000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:415ac568fc8fc5b5bfc8d41786b5@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:The Dynamic! is an improv show that thrives on chaos\, quick t
@@ -4125,7 +3976,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270103T180000
 DTEND;TZID="UTC-05:00":20270103T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9a76e5d7fd1a30956b9e08d0a85e@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4151,7 +4002,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270103T193000
 DTEND;TZID="UTC-05:00":20270103T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:33e09b04147ff16f40d9b6af2e8b@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4176,7 +4027,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270103T200000
 DTEND;TZID="UTC-05:00":20270103T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b380af25a87636a2030d4f04732c@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4202,7 +4053,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270104T083000
 DTEND;TZID="UTC-05:00":20270104T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:226b5f1d9ec1cf0b2216e18b55f1@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -4225,7 +4076,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270104T180000
 DTEND;TZID="UTC-05:00":20270104T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:8675d9dfd4c7581a2decc628b034@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4251,7 +4102,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270104T193000
 DTEND;TZID="UTC-05:00":20270104T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:06135887325f3ea9d74351a3ea27@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4276,7 +4127,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270104T200000
 DTEND;TZID="UTC-05:00":20270104T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:cea0e6c6d58903bdbd3c1a524f6e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4302,7 +4153,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270105T083000
 DTEND;TZID="UTC-05:00":20270105T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:30b8d2fd83ec84e3b7386bff7632@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -4325,7 +4176,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270105T180000
 DTEND;TZID="UTC-05:00":20270105T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c801f550aaa77e33c2f09a936160@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4351,7 +4202,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270105T193000
 DTEND;TZID="UTC-05:00":20270105T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1559276179891f6078026a141493@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4376,7 +4227,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270105T200000
 DTEND;TZID="UTC-05:00":20270105T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:612a78ec7d7d342b2eae45c51e05@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4402,7 +4253,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270106T083000
 DTEND;TZID="UTC-05:00":20270106T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b45fd8240e43d8e8b81e368c8e45@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -4425,7 +4276,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270106T180000
 DTEND;TZID="UTC-05:00":20270106T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f5909bcd52f42d1436e8650c72af@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4451,7 +4302,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270106T193000
 DTEND;TZID="UTC-05:00":20270106T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5d7ebf7508f27136d6716f0d7961@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4476,7 +4327,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270106T200000
 DTEND;TZID="UTC-05:00":20270106T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:fa577263418097c7cdde4c735bf4@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4502,7 +4353,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270107T083000
 DTEND;TZID="UTC-05:00":20270107T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:5dae922a6de36d4d3e696f162f19@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -4525,7 +4376,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270107T180000
 DTEND;TZID="UTC-05:00":20270107T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:086c831ee320e065d0144c6492a8@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4551,7 +4402,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270107T193000
 DTEND;TZID="UTC-05:00":20270107T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b25ad3a91ec59fcfefe3c8ff504e@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4576,7 +4427,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270107T200000
 DTEND;TZID="UTC-05:00":20270107T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ed3dcd52b0398823f5ed4c9624a6@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4602,7 +4453,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T083000
 DTEND;TZID="UTC-05:00":20270108T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:989cd25e1ff98b5ead24f8be2b5e@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -4625,7 +4476,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T180000
 DTEND;TZID="UTC-05:00":20270108T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6e2d993a17aa1d1efd166b767a55@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4652,7 +4503,7 @@ SUMMARY:Live Jazz February Friday’s: Wine\, Live Music & Sangria Special
  s — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T190000
 DTEND;TZID="UTC-05:00":20270108T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4b32b99e2f5c45654a8df7471ab0@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Ease into the weekend with smooth jazz and self-service wine. 
@@ -4679,7 +4530,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T193000
 DTEND;TZID="UTC-05:00":20270108T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:856defc27bd06a2b38b5940e61e1@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4704,7 +4555,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T200000
 DTEND;TZID="UTC-05:00":20270108T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:1bc7eb522725338ffd629754cb6a@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -4729,7 +4580,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T200000
 DTEND;TZID="UTC-05:00":20270108T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:18b9d5c4f0265b8d74bb4ac0edde@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4755,7 +4606,7 @@ BEGIN:VEVENT
 SUMMARY:CELEBRATING HISPANIC HERITAGE — Atlanta
 DTSTART;TZID="UTC-05:00":20270108T220000
 DTEND;TZID="UTC-05:00":20270108T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6754dd9e88fe9294e1a7565412d5@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Celebrate Hispanic Heritage Month with Atlanta’s original al
@@ -4781,7 +4632,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270109T180000
 DTEND;TZID="UTC-05:00":20270109T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6ed09a5725fbc46821639727ec88@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4807,7 +4658,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270109T193000
 DTEND;TZID="UTC-05:00":20270109T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e672669c1f5124b34d8e582db60a@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4832,7 +4683,7 @@ BEGIN:VEVENT
 SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
 DTSTART;TZID="UTC-05:00":20270109T200000
 DTEND;TZID="UTC-05:00":20270109T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:f3058d2ac9817baa208744e8a533@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
@@ -4857,7 +4708,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270109T200000
 DTEND;TZID="UTC-05:00":20270109T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:4fc3a2bbc5b852655d14134abda4@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -4883,7 +4734,7 @@ BEGIN:VEVENT
 SUMMARY:Home Solo: The Trilogy — Atlanta
 DTSTART;TZID="UTC-05:00":20270109T220000
 DTEND;TZID="UTC-05:00":20270109T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:e52bc79c8a5a6d58802e950a713b@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Looking for a hilarious holiday improv show in Atlanta? This t
@@ -4908,7 +4759,7 @@ BEGIN:VEVENT
 SUMMARY:The Dynamic! – Funny scenes\, songs and games! — Atlanta
 DTSTART;TZID="UTC-05:00":20270109T220000
 DTEND;TZID="UTC-05:00":20270109T233000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:6be8752fdad80a3bcfbb313584cb@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:The Dynamic! is an improv show that thrives on chaos\, quick t
@@ -4934,7 +4785,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270110T180000
 DTEND;TZID="UTC-05:00":20270110T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:a20738c2928e7fc8959f4cc07a1f@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -4960,7 +4811,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270110T193000
 DTEND;TZID="UTC-05:00":20270110T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:529c9d73a28f9c6fa8be2df1b3cd@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -4985,7 +4836,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270110T200000
 DTEND;TZID="UTC-05:00":20270110T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:715cb83762c30822f2f40642e941@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -5011,7 +4862,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270111T083000
 DTEND;TZID="UTC-05:00":20270111T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:705c7970bac467ff7c9e9fb599f4@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -5034,7 +4885,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270111T180000
 DTEND;TZID="UTC-05:00":20270111T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:bbbb9cb0d812d56843a3b8ee73be@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -5060,7 +4911,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270111T193000
 DTEND;TZID="UTC-05:00":20270111T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:9106e830e72ebf00bc831b5634a8@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -5085,7 +4936,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270111T200000
 DTEND;TZID="UTC-05:00":20270111T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:15a0f54768133b50af105bf1d7a4@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -5111,7 +4962,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270112T083000
 DTEND;TZID="UTC-05:00":20270112T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:28719ea634b9b193f2603bd34e4a@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -5134,7 +4985,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270112T180000
 DTEND;TZID="UTC-05:00":20270112T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:962a34bf948fe62c3339560c8970@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -5160,7 +5011,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270112T193000
 DTEND;TZID="UTC-05:00":20270112T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:83cc5dae58002541e7202352acd7@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -5185,7 +5036,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270112T200000
 DTEND;TZID="UTC-05:00":20270112T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:253bdab0ead358c0d176a0e09a91@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -5211,7 +5062,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270113T083000
 DTEND;TZID="UTC-05:00":20270113T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b01300b40d06c3c79046d794612b@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -5234,7 +5085,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270113T180000
 DTEND;TZID="UTC-05:00":20270113T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:3429190f013e5cfd63cc3acaaf70@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -5260,7 +5111,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270113T193000
 DTEND;TZID="UTC-05:00":20270113T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:87dd097742d37760953a50ff8b51@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -5285,7 +5136,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270113T200000
 DTEND;TZID="UTC-05:00":20270113T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:275fc69f18bcb4f99b88d7c2664a@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -5311,7 +5162,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270114T083000
 DTEND;TZID="UTC-05:00":20270114T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:ca443d086447dca85c09ece90250@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -5334,7 +5185,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270114T180000
 DTEND;TZID="UTC-05:00":20270114T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:64517e0531a59f6d42d81bb82506@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -5360,7 +5211,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270114T193000
 DTEND;TZID="UTC-05:00":20270114T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:c494d82005600e142f555389435e@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -5385,7 +5236,7 @@ BEGIN:VEVENT
 SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
 DTSTART;TZID="UTC-05:00":20270114T200000
 DTEND;TZID="UTC-05:00":20270114T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:90865ae8ae64fc540e0518e400ab@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
@@ -5411,7 +5262,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet Camp — Atlanta
 DTSTART;TZID="UTC-05:00":20270115T083000
 DTEND;TZID="UTC-05:00":20270115T150000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:b896892e900e7b405eedccca9b44@global-arts-culture
 CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
 DESCRIPTION:Come spend the summer with us and bring your imagination to li
@@ -5434,7 +5285,7 @@ BEGIN:VEVENT
 SUMMARY:A FINE LINE — Atlanta
 DTSTART;TZID="UTC-05:00":20270115T180000
 DTEND;TZID="UTC-05:00":20270115T200000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:be0ba9a098d4d0ca4025be4be7d5@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:Spalding Nix Fine Art is pleased to announce A FINE LINE\, a p
@@ -5461,7 +5312,7 @@ SUMMARY:Live Jazz February Friday’s: Wine\, Live Music & Sangria Special
  s — Atlanta
 DTSTART;TZID="UTC-05:00":20270115T190000
 DTEND;TZID="UTC-05:00":20270115T220000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:2faabbb8d38b512a23ede53e0057@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Atlanta\,United States
 DESCRIPTION:Ease into the weekend with smooth jazz and self-service wine. 
@@ -5488,7 +5339,7 @@ BEGIN:VEVENT
 SUMMARY:illumine 2026 — Atlanta
 DTSTART;TZID="UTC-05:00":20270115T193000
 DTEND;TZID="UTC-05:00":20270115T230000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:667c4201310eea5150aeaaff0000@global-arts-culture
 CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
 DESCRIPTION:As the sun sets\, Oakland Cemetery is transformed. Through col
@@ -5510,11 +5361,114 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:artsatl
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:F*CK THIS\, I’M GOING TO CHURCH — Atlanta
+DTSTART;TZID="UTC-05:00":20270115T200000
+DTEND;TZID="UTC-05:00":20270115T220000
+DTSTAMP:20261210T225358Z
+UID:6be962666a2709b4f5afc51dbbad@global-arts-culture
+CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
+DESCRIPTION:Virginia-Highland Church is proud to present an all new experi
+ mental theatre performance devised by local artists titled F*CK THIS\, I
+ ’M GOING TO CHURCH taking place at Virginia-Highland Church every weeken
+ d of March. March 06 – March 28\, 2026 Fridays at 8:00pm Saturdays at 3:
+ 00pm and 7:00pm F*CK THIS\, I’M GOING TO CHURCH is an immersive\, experi
+ mental theatre experience that reclaims the idea of church as loving commu
+ nity\, rejecting religious dogma that preaches shame\, judgment\, oppressi
+ on\, and abuse. In the midst of our tumultuous political climate and with 
+ the rise of harmful Christian nationalism\, local Atlanta theatre artists 
+ have come together to devise a performance that seeks to disman\nCategory:
+  Theater\nOriginal listing: https://www.artsatl.org/event/fck-this-im-goin
+ g-to-church/2027-01-15/
+LOCATION:Virginia-Highlands Church\, 743 Virginia Ave NE\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.artsatl.org/event/fck-this-im-going-to-church/2027-01-15/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:artsatl
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VHS Deathmatch: Cosmic Dumbassery — Atlanta
+DTSTART;TZID="UTC-05:00":20270115T200000
+DTEND;TZID="UTC-05:00":20270115T223000
+DTSTAMP:20261210T225358Z
+UID:bbdf892b8d031a4926d2fe360423@global-arts-culture
+CATEGORIES:Arts & Culture\,Art + Design\,Atlanta\,United States
+DESCRIPTION:VHS DEATHMATCH: COSMIC DUMBASSERY Atlanta’s ultimate trash-c
+ inema showdown returns with Killer Klowns From Outer Space (1988) vs. Crit
+ ters (1986)! 2027. One giant leap for trash cinema. One small step into ou
+ ter space. Two cult classics. Two alien invasions. One planet. ZERO INTELL
+ IGENT LIFE! VHS Deathmatch pits two movies against each other in a live\, 
+ interactive comedy showdown. We’ve hacked both films down to their wilde
+ st\, weirdest\, most ridiculous moments. All Killer. No Filler. Between ro
+ unds\, our hosts roast the absurdity\, debate the madness\, and battle ove
+ r which movie deserves to survive. Then it’s your turn. The audience vot
+ es. Only one movie survives. No critics. No appeals. No in\nCategory: Art 
+ + Design\nOriginal listing: https://www.artsatl.org/event/vhs-deathmatch-c
+ osmic-dumbassery/
+LOCATION:Wild Heaven West End Brewery &#038\; Gardens\, 1010 White St SW\,
+  Atlanta\, 30310
+STATUS:CONFIRMED
+URL:https://www.artsatl.org/event/vhs-deathmatch-cosmic-dumbassery/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:artsatl
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“The Foreigner”\, a comedy by Larry Shue — Atlanta
+DTSTART;TZID="UTC-05:00":20270115T200000
+DTEND;TZID="UTC-05:00":20270115T220000
+DTSTAMP:20261210T225358Z
+UID:7a49d9423175388d962469b07467@global-arts-culture
+CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
+DESCRIPTION:Renegade Theatre Company is excited to present “The Foreigne
+ r”\, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTC
+ theforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE\, At
+ lanta There is free parking available across the street at Virginia Highla
+ nd Elementary School. There is limited parking onsite at the church. Pleas
+ e plan to take public transportation\, a ride share or arrive early to fin
+ d street parking. We will begin shows promptly\, so please plan ahead to b
+ e on time. PERFORMANCE DATES • Wednesday\, July 15th\, 2026 • 8PM • 
+ Thursday\, July 16th\, 2026 • 8PM • Friday\, July 17th\, 2026 • 8PM 
+ • Saturday\, July 18th\, 2026 • 2PM & 8PM COST OF ADMISSION We offer a
+ dmiss\nCategory: Theater\nOriginal listing: https://www.artsatl.org/event/
+ the-foreigner-a-comedy-by-larry-shue/2027-01-15/
+LOCATION:Virginia-Highlands Church\, 743 Virginia Ave NE\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/202
+ 7-01-15/
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:artsatl
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CELEBRATING HISPANIC HERITAGE — Atlanta
+DTSTART;TZID="UTC-05:00":20270115T220000
+DTEND;TZID="UTC-05:00":20270115T230000
+DTSTAMP:20261210T225358Z
+UID:09e9019cc263b3ae796ce7ae2fda@global-arts-culture
+CATEGORIES:Arts & Culture\,Theater\,Atlanta\,United States
+DESCRIPTION:Celebrate Hispanic Heritage Month with Atlanta’s original al
+ l-Hispanic improv cast! Every Friday at 10 PM\, Whole World Improv Theatre
+  presents a unique\, fully improvised show celebrating Latin culture and s
+ torytelling. From spooky musical comedy to real-life stories brought to th
+ e stage\, no two Fridays are ever the same. Sept 18th – El Armando: Una 
+ historia real se convierte en una obra completamente improvisada. / A real
+  story becomes a completely improvised play. Sept 25th – Whole World Gig
+ ante: Talentos hispanos de Atlanta\, reunidos en un solo escenario. / Atla
+ nta’s Hispanic talent\, united on one stage. Oct 2nd – Caos Musical: U
+ n musical 100% improvisado. / A 100% improvised musical. Oct \nCategory: T
+ heater\nOriginal listing: https://www.artsatl.org/event/celebrating-hispan
+ ic-heritage/2027-01-15/
+LOCATION:Whole World Improv Theatre\, 1216 Spring Street\, Atlanta\, 30309
+STATUS:CONFIRMED
+URL:https://www.artsatl.org/event/celebrating-hispanic-heritage/2027-01-15
+ /
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:artsatl
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gallery Talk for Teens: Second Nature: Japanese Rinpa Paintings fr
  om the Gitter-Yelen Collection — New Orleans
 DTSTART;TZID="UTC-06:00":20270119T100000
 DTEND;TZID="UTC-06:00":20270119T113000
-DTSTAMP:20261210T031142Z
+DTSTAMP:20261210T225358Z
 UID:55290c37f0c752c7d455a49fd3db@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks &amp\; Tours\,New Orleans\,United States
 DESCRIPTION:On November 17 and January 19\, New Orleans Museum of Art is h
