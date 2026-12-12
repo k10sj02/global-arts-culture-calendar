@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-11T10:14:33.430223-05:00",
-  "count": 726,
-  "cancelled": 114,
+  "generated": "2026-12-12T04:40:23.923384-05:00",
+  "count": 826,
+  "cancelled": 113,
   "regions": {
-    "us": 503,
-    "europe": 223,
+    "us": 608,
+    "europe": 218,
     "mexico": 0
   },
   "sources": {
     "poetry-project": 1,
     "brown-arts": 11,
     "chicago-humanities": 2,
-    "harvard-film-archive": 5,
-    "gwu-arts": 95,
+    "harvard-film-archive": 35,
+    "gwu-arts": 91,
     "fringearts": 9,
-    "redcat": 16,
-    "berkeley-arts": 37,
-    "northwest-film-forum": 85,
-    "artsatl": 199,
-    "noma": 7,
+    "redcat": 108,
+    "berkeley-arts": 36,
+    "northwest-film-forum": 84,
+    "noma": 6,
     "cac-new-orleans": 3,
     "ica-london": 6,
-    "matadero-madrid": 24,
+    "matadero-madrid": 19,
     "cccb": 130,
-    "silent-green": 60
+    "silent-green": 59
   },
   "errors": {
+    "artsatl": "Client error '429 Too Many Requests' for url 'https://www.artsatl.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-12&end_date=2027-12-12'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   }
 }
