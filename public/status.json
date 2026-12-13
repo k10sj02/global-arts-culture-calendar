@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-12T04:40:23.923384-05:00",
-  "count": 826,
-  "cancelled": 113,
+  "generated": "2026-12-12T23:32:47.927264-05:00",
+  "count": 801,
+  "cancelled": 151,
   "regions": {
-    "us": 608,
-    "europe": 218,
+    "us": 589,
+    "europe": 212,
     "mexico": 0
   },
   "sources": {
@@ -17,15 +17,15 @@
     "redcat": 108,
     "berkeley-arts": 36,
     "northwest-film-forum": 84,
+    "artsatl": 201,
     "noma": 6,
     "cac-new-orleans": 3,
     "ica-london": 6,
-    "matadero-madrid": 19,
+    "matadero-madrid": 13,
     "cccb": 130,
     "silent-green": 59
   },
   "errors": {
-    "artsatl": "Client error '429 Too Many Requests' for url 'https://www.artsatl.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-12&end_date=2027-12-12'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   }
 }
