@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T08:59:37.839710-05:00",
+  "updated": "2026-12-16T03:38:35.040222-05:00",
   "events": {
+    "f9aa81575f43700e9295e550b5d1@global-arts-culture": {
+      "source": "poetry-project",
+      "source_id": "https://www.poetryproject.org/events/livestream-only-the-53rd-annual-new-year-s-day-marathon-2027-01-01T13:00:00-05:00",
+      "title": "LIVESTREAM ONLY The 53rd Annual New Year's Day Marathon",
+      "start": "2027-01-01T13:00:00-05:00",
+      "end": null,
+      "venue": "VIRTUAL",
+      "address": "131 E 10th St, New York, NY 10003",
+      "city": "New York",
+      "country": "United States",
+      "region": "us",
+      "category": "Reading",
+      "url": "https://www.poetryproject.org/events/livestream-only-the-53rd-annual-new-year-s-day-marathon",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "33c94d9e47cd0465326bc54d59f8@global-arts-culture": {
       "source": "poetry-project",
       "source_id": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon-2027-01-01T13:00:00-05:00",
@@ -15,74 +32,6 @@
       "category": "Reading",
       "url": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "5bdb54701f89062b31614a379cb8@global-arts-culture": {
-      "source": "brown-arts",
-      "source_id": "338354-2026-12-15T00:00:00-05:00",
-      "title": "Exhibition on View | Building Books with Dayanita Singh",
-      "start": "2026-12-15T00:00:00-05:00",
-      "end": null,
-      "venue": "Granoff Center for the Creative Arts",
-      "address": "Granoff Center for the Creative Arts",
-      "city": "Providence",
-      "country": "United States",
-      "region": "us",
-      "category": " Open to the Public",
-      "url": "https://events.brown.edu/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh",
-      "description": "In her practice, Dayanita Singh experiments with form through photography, architecture, and books to create exhibitions. Using these mediums, Singh extends an invitation to audiences to question how books, and book-making, might transform a space into an exhibition. This show takes cues from Singh’s artist-led approach to exhibitions to explore the relationship between “making” and “reading.” With Singh’s Book Building (2022) as a blueprint, this exhibition analyzes book-making as an artistic practice, material form, and conceptual process. Works in the exhibition span Singh’s career, including Book Building (2022), Blue Book (2009), File Room (2013), Museum of Chance (2014), and Sent a Let",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e0be8394268189aabee80f4f4e4b@global-arts-culture": {
-      "source": "brown-arts",
-      "source_id": "341440-2026-12-15T09:00:00-05:00",
-      "title": "A Pictorial Dragon: The Art of Fernando Birri Exhibit",
-      "start": "2026-12-15T09:00:00-05:00",
-      "end": "2026-12-15T17:00:00-05:00",
-      "venue": "John Hay Library",
-      "address": "John Hay Library",
-      "city": "Providence",
-      "country": "United States",
-      "region": "us",
-      "category": " Open to the Public",
-      "url": "https://events.brown.edu/library/event/341440-a-pictorial-dragon-the-art-of-fernando-birri",
-      "description": "The exhibit A Pictorial Dragon: The Art of Fernando Birri is on view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library at Brown University, and online through a digital exhibition. The exhibit celebrates the centennial of Fernando Birri (1925–2017), the pioneering Argentine filmmaker, artist, and theorist of the New Latin American Cinema.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2e1ea2483baeff3f06a53bc82896@global-arts-culture": {
-      "source": "brown-arts",
-      "source_id": "345147-2026-12-15T16:30:00-05:00",
-      "title": "Robots (re)Imagined Open Studio",
-      "start": "2026-12-15T16:30:00-05:00",
-      "end": "2026-12-15T18:00:00-05:00",
-      "venue": "The Lindemann Performing Arts Center",
-      "address": "The Lindemann Performing Arts Center",
-      "city": "Providence",
-      "country": "United States",
-      "region": "us",
-      "category": " Open to the Public",
-      "url": "https://events.brown.edu/bai/event/345147-robots-reimagined-open-studio",
-      "description": "From 4:30 - 6:00 PM on Tuesday, December 15, the final projects from ARTS1550: Robots (re)Imagined: Art, Engineering and Speculative Futures will be on view in an informal ‘open studio’ in The Lindemann’s Performance Lab. Those interested are invited to come through to experience the six works developed by the student groups, composed of student artists and engineers from Brown and RISD. This viewing is open to the public. Please note that the open studio will end promptly at 6:00 PM , as students will be holding their final critique, which is not open to visitors, following the open hours. RSVP is optional but greatly appreciated!",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "aeeaf8a2f55473f77e202855dfd9@global-arts-culture": {
-      "source": "brown-arts",
-      "source_id": "344266-2026-12-15T19:00:00-05:00",
-      "title": "Andrew Boyacigiller // Senior Capstone Recital",
-      "start": "2026-12-15T19:00:00-05:00",
-      "end": "2026-12-15T20:30:00-05:00",
-      "venue": "Grant Recital Hall",
-      "address": "Grant Recital Hall",
-      "city": "Providence",
-      "country": "United States",
-      "region": "us",
-      "category": " Open to the Public",
-      "url": "https://events.brown.edu/music/event/344266-andrew-boyacigiller",
-      "description": "Tenor Andrew Boyacigiller sings music by Samuel Coleridge-Taylor, Benjamin Britten, Reynaldo Hahn, Robert Schumann, as well as an original composition. Boyacigiller will be accompanied by pianist Luca Iallonardi. This event was originally scheduled for November 21. The concert now takes place on December 15 at 7pm in Grant Recital Hall. Admission is free and open to the public—please RSVP below.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -222,37 +171,54 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "8d1aed5d44601737f6a25027b0ea@global-arts-culture": {
-      "source": "chicago-humanities",
-      "source_id": "2593",
-      "title": "A Conversation with Alison Roman",
-      "start": "2027-04-02T19:30:00-05:00",
-      "end": "2027-04-02T21:00:00-05:00",
-      "venue": "Athenaeum Center for Thought & Culture",
-      "address": "2936 N. Southport Ave, Chicago, IL, 60657",
-      "city": "Chicago",
+    "6992d15fdc8131f80bcba8ced40e@global-arts-culture": {
+      "source": "brown-arts",
+      "source_id": "338354-2026-12-19T00:00:00-05:00",
+      "title": "Exhibition on View | Building Books with Dayanita Singh",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": null,
+      "venue": "Granoff Center for the Creative Arts",
+      "address": "Granoff Center for the Creative Arts",
+      "city": "Providence",
       "country": "United States",
       "region": "us",
-      "category": "Arts & Ideas",
-      "url": "https://www.chicagohumanities.org/events/attend/alison-roman/",
-      "description": "Food, life, and other strong opinions",
+      "category": " Open to the Public",
+      "url": "https://events.brown.edu/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh",
+      "description": "In her practice, Dayanita Singh experiments with form through photography, architecture, and books to create exhibitions. Using these mediums, Singh extends an invitation to audiences to question how books, and book-making, might transform a space into an exhibition. This show takes cues from Singh’s artist-led approach to exhibitions to explore the relationship between “making” and “reading.” With Singh’s Book Building (2022) as a blueprint, this exhibition analyzes book-making as an artistic practice, material form, and conceptual process. Works in the exhibition span Singh’s career, including Book Building (2022), Blue Book (2009), File Room (2013), Museum of Chance (2014), and Sent a Let",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "0ff3ffbd0fbb40edf73cb52cad95@global-arts-culture": {
-      "source": "chicago-humanities",
-      "source_id": "2594",
-      "title": "Percival Everett: *Serious Music*",
-      "start": "2027-03-07T17:00:00-06:00",
-      "end": "2027-03-07T18:15:00-06:00",
-      "venue": "Northwestern University",
-      "address": "600 Emerson St, Evanston, IL, 60201",
-      "city": "Chicago",
+    "41d350ac05d693a95ddff93f8289@global-arts-culture": {
+      "source": "brown-arts",
+      "source_id": "338354-2026-12-20T00:00:00-05:00",
+      "title": "Exhibition on View | Building Books with Dayanita Singh",
+      "start": "2026-12-20T00:00:00-05:00",
+      "end": null,
+      "venue": "Granoff Center for the Creative Arts",
+      "address": "Granoff Center for the Creative Arts",
+      "city": "Providence",
       "country": "United States",
       "region": "us",
-      "category": "Arts & Ideas",
-      "url": "https://www.chicagohumanities.org/events/attend/percival-everett/",
-      "description": "The Pulitzer Prize-winning author of *James* on his newest work",
+      "category": " Open to the Public",
+      "url": "https://events.brown.edu/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh",
+      "description": "In her practice, Dayanita Singh experiments with form through photography, architecture, and books to create exhibitions. Using these mediums, Singh extends an invitation to audiences to question how books, and book-making, might transform a space into an exhibition. This show takes cues from Singh’s artist-led approach to exhibitions to explore the relationship between “making” and “reading.” With Singh’s Book Building (2022) as a blueprint, this exhibition analyzes book-making as an artistic practice, material form, and conceptual process. Works in the exhibition span Singh’s career, including Book Building (2022), Blue Book (2009), File Room (2013), Museum of Chance (2014), and Sent a Let",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3a89991b8126e78dfa2ae8297820@global-arts-culture": {
+      "source": "brown-arts",
+      "source_id": "341444-2026-12-21T09:00:00-05:00",
+      "title": "A Pictorial Dragon: The Art of Fernando Birri Exhibit",
+      "start": "2026-12-21T09:00:00-05:00",
+      "end": "2026-12-21T17:00:00-05:00",
+      "venue": "John Hay Library",
+      "address": "John Hay Library",
+      "city": "Providence",
+      "country": "United States",
+      "region": "us",
+      "category": " Open to the Public",
+      "url": "https://events.brown.edu/library/event/341444-a-pictorial-dragon-the-art-of-fernando-birri",
+      "description": "The exhibit A Pictorial Dragon: The Art of Fernando Birri is on view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library at Brown University, and online through a digital exhibition. The exhibit celebrates the centennial of Fernando Birri (1925–2017), the pioneering Argentine filmmaker, artist, and theorist of the New Latin American Cinema.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1715,6 +1681,23 @@
       "category": "Arts & Culture",
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay, written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artists",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "55c860b4c02e02cb9ad30c6777ce@global-arts-culture": {
+      "source": "gwu-arts",
+      "source_id": "54790015790673-2027-02-03T17:15:00-05:00",
+      "title": "Dean's Conversation Series: Research for the Public Good",
+      "start": "2027-02-03T17:15:00-05:00",
+      "end": "2027-02-03T18:15:00-05:00",
+      "venue": "University Student Center",
+      "address": "800 21st Street NW, Washington DC 20052",
+      "city": "Washington, DC",
+      "country": "United States",
+      "region": "us",
+      "category": "Academic",
+      "url": "https://calendar.gwu.edu/event/deans-conversation-series-research-public-good",
+      "description": "CCAS Dean Paul Wahlbeck will be hosting the second in this year's series of Dean's Conversations focused on navigating today's challenges. Moderated by CCAS Dean Paul Wahlbeck, \"Research for the Public Good\" will feature a panel discussion with faculty members whose scholarship bridges academic inquiry and public impact to navigate today's challenges. Participating in the conversation are Associate Professor of Latin American and Latinx Studies Manuel Cuellar , Professor of Psychology Jody Ganiban , Associate Professor of Chemistry Jakub Kostal , and Professor of Anthropology Sarah Wagner . This event is part of a series of Dean's Conversations hosted by CCAS. The entire GW community is invi",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -4183,159 +4166,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "cae461993f872035795e2d05802d@global-arts-culture": {
-      "source": "redcat",
-      "source_id": "https://www.redcat.org/events/flesh-witness",
-      "title": "Bernice Akamine, Lani Asunción,…",
-      "start": "2027-09-12",
-      "end": "2027-12-14",
-      "venue": "REDCAT",
-      "address": "631 W 2nd St, Los Angeles, CA 90012",
-      "city": "Los Angeles",
-      "country": "United States",
-      "region": "us",
-      "category": "Art",
-      "url": "https://www.redcat.org/events/flesh-witness",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "fdab479f2dbf63ae718864abe4df@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "288815-2026-12-15T00:00:00-08:00",
-      "title": "Exhibit | Centering Philippine and Filipinx American Histories: Selections from The Bancroft Library",
-      "start": "2026-12-15T00:00:00-08:00",
-      "end": null,
-      "venue": "The Bancroft Library (corridor)",
-      "address": "The Bancroft Library (corridor)",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/Library/event/288815-centering-philippine-and-filipinx-american",
-      "description": "The Bancroft Library’s collections of materials relating to the Philippines span nearly 500 years. Highlights in this exhibit include a transcript of an Inquisitorial trial from 1646, a prayer book written in the Cebuano language, and UC Berkeley Filipino student publications from 1905 to the present. The exhibit also features selections from the personal papers of acclaimed author Jessica Hagedorn, including typewritten drafts of her novels, poetry, song lyrics, and a screenplay, as well as childhood drawings and writings. Open hours may vary. Please view the The Bancroft Library hours page for the most up-to-date information.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "71124e29a4ab7c91bbbf638db1e8@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "331665-2026-12-15T00:00:00-08:00",
-      "title": "Exhibit | De y para el pueblo / By and for the People: Revolutionary Mexican Prints",
-      "start": "2026-12-15T00:00:00-08:00",
-      "end": null,
-      "venue": "The Bancroft Library Gallery",
-      "address": "The Bancroft Library Gallery",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/329954-exhibit-de-y-para-el-pueblo-for-and-by-the-people-rev",
-      "description": "The exhibition, De y para el pueblo / By and for the People: Revolutionary Mexican Prints, features highlights from The Bancroft Library’s extensive collection of prints.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c6ad7c08a9d2749a60051860c737@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "309712-2026-12-15T00:00:00-08:00",
-      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
-      "start": "2026-12-15T00:00:00-08:00",
-      "end": null,
-      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
-      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "0bb7240125b42ee75a8a6e3b4ed1@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "330981-2026-12-15T00:00:00-08:00",
-      "title": "Exhibit | Kōmij Mour Ijin / Our Life Is Here",
-      "start": "2026-12-15T00:00:00-08:00",
-      "end": null,
-      "venue": "Bernice Layne Brown Gallery (inside Doe Library)",
-      "address": "Bernice Layne Brown Gallery (inside Doe Library)",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/Library/event/330981-exhibit-kmij-mour-ijin-our-life-is-here",
-      "description": "Kōmij Mour Ijin / Our Life Is Here at Doe Library brings together reproductions of works and interpretive material from the 2023 voyage, exploring climate change, the legacy of US nuclear testing, and Marshallese knowledge and resilience.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a6238517ae57ad7924234e5a2844@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "334141-2026-12-15T00:00:00-08:00",
-      "title": "Photography Installation: Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands",
-      "start": "2026-12-15T00:00:00-08:00",
-      "end": null,
-      "venue": "Giannini Hall",
-      "address": "Giannini Hall",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/330194-photography-installation-remembering-the-future",
-      "description": "At Giannini Hall, 36 photographs selected from the recently published Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands (Radius Books, © 2026) by Mark Klett and William L. Fox extend the two men’s decades-long collaboration tracing the nuclear history of the American West and the broader Pacific sphere.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "bb853459eb9788fdebd89fca3183@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "334215-2026-12-15T11:00:00-08:00",
-      "title": "Exhibit | An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72",
-      "start": "2026-12-15T11:00:00-08:00",
-      "end": "2026-12-15T16:00:00-08:00",
-      "venue": "2121 Allston Way, Berkeley, CA 94720",
-      "address": "2121 Allston Way, Berkeley, CA 94720",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/330974-exhibit-an-archive-of-archives-roman-vishniacs",
-      "description": "An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72 shares some of Vishniac’s iconic images documenting Jewish life in Central and Eastern Europe between 1930 and 1940. The exhibition closes Dec 17, 2026.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d39d59135dcd5be02b726cb70fd3@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "334320-2026-12-15T11:00:00-08:00",
-      "title": "Exhibit | Nancy Lee Katz: A Private Pantheon | Part 1",
-      "start": "2026-12-15T11:00:00-08:00",
-      "end": "2026-12-15T16:00:00-08:00",
-      "venue": "2121 Allston Way, Berkeley, CA 94720",
-      "address": "2121 Allston Way, Berkeley, CA 94720",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/330848-nancy-lee-katz-a-private-pantheon-part-1",
-      "description": "Nancy Lee Katz: A Private Pantheon explores the artist’s decades-long effort to photograph artists, writers, musicians, and thinkers she admired, including Justice Ruth Bader Ginsburg, Stephen Sondheim, Philip Glass, Elie Wiesel, and Seiji Ozawa. Part 1 on view through Dec 17, 2026.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "9d32b5b38002eb651c2a782e84a3@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "334272-2026-12-15T11:00:00-08:00",
-      "title": "Exhibit | Time Capsules: Exploring the Permanent Collection",
-      "start": "2026-12-15T11:00:00-08:00",
-      "end": "2026-12-15T16:00:00-08:00",
-      "venue": "2121 Allston Way, Berkeley, CA 94720",
-      "address": "2121 Allston Way, Berkeley, CA 94720",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/330912-exhibit-time-capsules-exploring-the-permanent",
-      "description": "In celebrating 15 years at UC Berkeley, Time Capsules revisits ten out of the over thirty exhibitions presented since the Magnes opened the doors of its new academic home to the public.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "e6a36e48c205751789c2bd6bc386@global-arts-culture": {
       "source": "berkeley-arts",
       "source_id": "288815-2026-12-16T00:00:00-08:00",
@@ -4588,6 +4418,159 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/Magnes/event/330868-exhibit-nancy-lee-katz-a-private-pantheon-part-1",
       "description": "Nancy Lee Katz: A Private Pantheon explores the artist’s decades-long effort to photograph artists, writers, musicians, and thinkers she admired, including Justice Ruth Bader Ginsburg, Stephen Sondheim, Philip Glass, Elie Wiesel, and Seiji Ozawa. Part 1 on view through Dec 17, 2026.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "d670aa1c91cf8bf86f204346ea02@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334170-2026-12-17T11:00:00-08:00",
+      "title": "Exhibit | An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72",
+      "start": "2026-12-17T11:00:00-08:00",
+      "end": "2026-12-17T19:00:00-08:00",
+      "venue": "2121 Allston Way, Berkeley, CA 94720",
+      "address": "2121 Allston Way, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330997-exhibit-an-archive-of-archives-roman-vishniacs",
+      "description": "An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72 shares some of Vishniac’s iconic images documenting Jewish life in Central and Eastern Europe between 1930 and 1940. The exhibition closes Dec 17, 2026.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "53c05b218cb8bc02bc29ff4224a2@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334232-2026-12-17T11:00:00-08:00",
+      "title": "Exhibit | Time Capsules: Exploring the Permanent Collection (copy)",
+      "start": "2026-12-17T11:00:00-08:00",
+      "end": "2026-12-17T19:00:00-08:00",
+      "venue": "2121 Allston Way, Berkeley, CA 94720",
+      "address": "2121 Allston Way, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330929-exhibit-time-capsules-exploring-the-permanent",
+      "description": "In celebrating 15 years at UC Berkeley, Time Capsules revisits ten out of the over thirty exhibitions presented since the Magnes opened the doors of its new academic home to the public.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f6cd8c1d118555387259e3578f18@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "338319-2026-12-17T19:00:00-08:00",
+      "title": "Film Screening: 2001: A Space Odyssey",
+      "start": "2026-12-17T19:00:00-08:00",
+      "end": null,
+      "venue": "BAMPFA",
+      "address": "BAMPFA",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Films",
+      "url": "https://events.berkeley.edu/BAMPFA/event/338319-film-screening-2001-a-space-odyssey",
+      "description": "4K Digital Restoration Stanley Kubrick’s cinematic milestone was in every sense an experimental film, harnessing its widescreen, epic format for an intensely metaphysical, ultimately very personal use. The film was conceived less as a science fiction narrative than as an experience in space and time. As a re-creation of the dimensions of outer space, taking us beyond deep focus into infinite focus, it has never been matched—neither has the grace with which Kubrick’s pristine visuals literally waltz through several millennia of evolution. The film’s most memorable character, the computer HAL, is the embodiment of evolutionary anxiety as we leave the mechanical age for the digital one. —Judy B",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "5d38f73796803ee9cb8bec06e21f@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "323616-2026-12-17T19:30:00-08:00",
+      "title": "The Hot Sardines: Holiday Stomp",
+      "start": "2026-12-17T19:30:00-08:00",
+      "end": null,
+      "venue": "101 Zellerbach Hall, Berkeley, CA 94720",
+      "address": "101 Zellerbach Hall, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Performing Arts",
+      "url": "https://events.berkeley.edu/calperfs/event/323616-the-hot-sardines-holiday-stomp",
+      "description": "Retro jazz band the Hot Sardines brings a sassy, swinging holiday show to Zellerbach Hall in a raucous yuletide extravaganza inspired by beloved holiday films like White Christmas and It’s a Wonderful Life , plus timeless jazz and popular music classics associated with Louis Armstrong, Édith Piaf, Duke Ellington, and more.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "fc61e0f60ee6e1f6b303db2a7904@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "288815-2026-12-18T00:00:00-08:00",
+      "title": "Exhibit | Centering Philippine and Filipinx American Histories: Selections from The Bancroft Library",
+      "start": "2026-12-18T00:00:00-08:00",
+      "end": null,
+      "venue": "The Bancroft Library (corridor)",
+      "address": "The Bancroft Library (corridor)",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/Library/event/288815-centering-philippine-and-filipinx-american",
+      "description": "The Bancroft Library’s collections of materials relating to the Philippines span nearly 500 years. Highlights in this exhibit include a transcript of an Inquisitorial trial from 1646, a prayer book written in the Cebuano language, and UC Berkeley Filipino student publications from 1905 to the present. The exhibit also features selections from the personal papers of acclaimed author Jessica Hagedorn, including typewritten drafts of her novels, poetry, song lyrics, and a screenplay, as well as childhood drawings and writings. Open hours may vary. Please view the The Bancroft Library hours page for the most up-to-date information.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8a0dbaf43b699b94eb0bf398be30@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "331665-2026-12-18T00:00:00-08:00",
+      "title": "Exhibit | De y para el pueblo / By and for the People: Revolutionary Mexican Prints",
+      "start": "2026-12-18T00:00:00-08:00",
+      "end": null,
+      "venue": "The Bancroft Library Gallery",
+      "address": "The Bancroft Library Gallery",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/329954-exhibit-de-y-para-el-pueblo-for-and-by-the-people-rev",
+      "description": "The exhibition, De y para el pueblo / By and for the People: Revolutionary Mexican Prints, features highlights from The Bancroft Library’s extensive collection of prints.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "7ba59cb394242d1e2ae56eb183d2@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309080-2026-12-18T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-18T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "7d9e57193a95660f4dbd8b8c1359@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "330981-2026-12-18T00:00:00-08:00",
+      "title": "Exhibit | Kōmij Mour Ijin / Our Life Is Here",
+      "start": "2026-12-18T00:00:00-08:00",
+      "end": null,
+      "venue": "Bernice Layne Brown Gallery (inside Doe Library)",
+      "address": "Bernice Layne Brown Gallery (inside Doe Library)",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/Library/event/330981-exhibit-kmij-mour-ijin-our-life-is-here",
+      "description": "Kōmij Mour Ijin / Our Life Is Here at Doe Library brings together reproductions of works and interpretive material from the 2023 voyage, exploring climate change, the legacy of US nuclear testing, and Marshallese knowledge and resilience.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6e9d6786c361ce54751946c67b5f@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334141-2026-12-18T00:00:00-08:00",
+      "title": "Photography Installation: Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands",
+      "start": "2026-12-18T00:00:00-08:00",
+      "end": null,
+      "venue": "Giannini Hall",
+      "address": "Giannini Hall",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330194-photography-installation-remembering-the-future",
+      "description": "At Giannini Hall, 36 photographs selected from the recently published Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands (Radius Books, © 2026) by Mark Klett and William L. Fox extend the two men’s decades-long collaboration tracing the nuclear history of the American West and the broader Pacific sphere.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -6002,6 +5985,40 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "88cbd0b7b538292fe4afaf683020@global-arts-culture": {
+      "source": "northwest-film-forum",
+      "source_id": "https://nwfilmforum.org/films/film-about-a-father-who/-2027-03-10T19:30:00-08:00",
+      "title": "Film About A Father Who",
+      "start": "2027-03-10T19:30:00-08:00",
+      "end": "2027-03-10T20:44:00-08:00",
+      "venue": "Northwest Film Forum",
+      "address": "1515 12th Ave, Seattle, WA 98122",
+      "city": "Seattle",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://nwfilmforum.org/films/film-about-a-father-who/",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "28499d63ab831a2ceebedd8a7ac9@global-arts-culture": {
+      "source": "northwest-film-forum",
+      "source_id": "https://nwfilmforum.org/films/every-contact-leaves-a-trace/-2027-03-11T19:00:00-08:00",
+      "title": "Every Contact Leaves a Trace",
+      "start": "2027-03-11T19:00:00-08:00",
+      "end": "2027-03-11T20:23:00-08:00",
+      "venue": "Northwest Film Forum",
+      "address": "1515 12th Ave, Seattle, WA 98122",
+      "city": "Seattle",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://nwfilmforum.org/films/every-contact-leaves-a-trace/",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "808592211bf30b77674ca365882f@global-arts-culture": {
       "source": "northwest-film-forum",
       "source_id": "https://nwfilmforum.org/films/the-fabulous-baker-boys/-2027-03-23T18:30:00-07:00",
@@ -6016,74 +6033,6 @@
       "category": "Film",
       "url": "https://nwfilmforum.org/films/the-fabulous-baker-boys/",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "048dae114efae0da0d606d7a64c4@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10045511-2026-12-15T08:30:00-05:00",
-      "title": "Puppet Camp",
-      "start": "2026-12-15T08:30:00-05:00",
-      "end": "2026-12-15T15:00:00-05:00",
-      "venue": "Center for Puppetry Arts",
-      "address": "1404 Spring Street NW, Atlanta, 30309",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-15/",
-      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "41f04f1225963643362db1816023@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10043621-2026-12-15T18:00:00-05:00",
-      "title": "A FINE LINE",
-      "start": "2026-12-15T18:00:00-05:00",
-      "end": "2026-12-15T20:00:00-05:00",
-      "venue": "Spalding Nix Fine Art",
-      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-15/",
-      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "142c5d01e8a6c3fa7e498b8c69a6@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10046034-2026-12-15T19:30:00-05:00",
-      "title": "illumine 2026",
-      "start": "2026-12-15T19:30:00-05:00",
-      "end": "2026-12-15T23:00:00-05:00",
-      "venue": "Oakland Cemetery",
-      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-15/",
-      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ec727130306f7f72dfec96c6ddcb@global-arts-culture": {
-      "source": "artsatl",
-      "source_id": "10050115-2026-12-15T20:00:00-05:00",
-      "title": "“The Foreigner”, a comedy by Larry Shue",
-      "start": "2026-12-15T20:00:00-05:00",
-      "end": "2026-12-15T22:00:00-05:00",
-      "venue": "Virginia-Highlands Church",
-      "address": "743 Virginia Ave NE, Atlanta",
-      "city": "Atlanta",
-      "country": "United States",
-      "region": "us",
-      "category": "Theater",
-      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-15/",
-      "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9453,6 +9402,125 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "b6b97a5fde615b1ed24758bcac21@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10045540-2027-01-25T08:30:00-05:00",
+      "title": "Puppet Camp",
+      "start": "2027-01-25T08:30:00-05:00",
+      "end": "2027-01-25T15:00:00-05:00",
+      "venue": "Center for Puppetry Arts",
+      "address": "1404 Spring Street NW, Atlanta, 30309",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/puppet-camp/2027-01-25/",
+      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "af457fc705bc5edb8b25d19dc0ee@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10043662-2027-01-25T18:00:00-05:00",
+      "title": "A FINE LINE",
+      "start": "2027-01-25T18:00:00-05:00",
+      "end": "2027-01-25T20:00:00-05:00",
+      "venue": "Spalding Nix Fine Art",
+      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/a-fine-line/2027-01-25/",
+      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "82a6c0528c983dcea3fa98514538@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10046075-2027-01-25T19:30:00-05:00",
+      "title": "illumine 2026",
+      "start": "2027-01-25T19:30:00-05:00",
+      "end": "2027-01-25T23:00:00-05:00",
+      "venue": "Oakland Cemetery",
+      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/illumine-2026/2027-01-25/",
+      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e02caa2d9db97d138951230f7eba@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10050156-2027-01-25T20:00:00-05:00",
+      "title": "“The Foreigner”, a comedy by Larry Shue",
+      "start": "2027-01-25T20:00:00-05:00",
+      "end": "2027-01-25T22:00:00-05:00",
+      "venue": "Virginia-Highlands Church",
+      "address": "743 Virginia Ave NE, Atlanta",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2027-01-25/",
+      "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "4605c9071240f227fda0a861d42a@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10045541-2027-01-26T08:30:00-05:00",
+      "title": "Puppet Camp",
+      "start": "2027-01-26T08:30:00-05:00",
+      "end": "2027-01-26T15:00:00-05:00",
+      "venue": "Center for Puppetry Arts",
+      "address": "1404 Spring Street NW, Atlanta, 30309",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Theater",
+      "url": "https://www.artsatl.org/event/puppet-camp/2027-01-26/",
+      "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "89611122a8b722249bd87f67836d@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10043663-2027-01-26T18:00:00-05:00",
+      "title": "A FINE LINE",
+      "start": "2027-01-26T18:00:00-05:00",
+      "end": "2027-01-26T20:00:00-05:00",
+      "venue": "Spalding Nix Fine Art",
+      "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/a-fine-line/2027-01-26/",
+      "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "78e9dac155c70ad02371c0ba11bd@global-arts-culture": {
+      "source": "artsatl",
+      "source_id": "10046076-2027-01-26T19:30:00-05:00",
+      "title": "illumine 2026",
+      "start": "2027-01-26T19:30:00-05:00",
+      "end": "2027-01-26T23:00:00-05:00",
+      "venue": "Oakland Cemetery",
+      "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
+      "city": "Atlanta",
+      "country": "United States",
+      "region": "us",
+      "category": "Art + Design",
+      "url": "https://www.artsatl.org/event/illumine-2026/2027-01-26/",
+      "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "65db9395803c5235ae36dba2be49@global-arts-culture": {
       "source": "noma",
       "source_id": "10002212-2026-12-16T12:30:00-06:00",
@@ -9501,6 +9569,312 @@
       "category": "Talks &amp; Tours",
       "url": "https://noma.org/event/gallery-talk-richard-cranford-on-second-nature/2026-12-16/2/",
       "description": "Join us for weekly gallery talks every Wednesday, featuring curators, artists, and other special guests. This week’s gallery talk will be hosted by Richard Cranford and will focus on works featured in the exhibition Second Nature in connection with ikebana floral arranging . This talk will take place in the first floor Ella West Freeman Gallery at 12:30 and 6:00 pm. You can also visit the NOMA Museum Shop for gifts in connection with the special exhibition and the practice of Ikebana flower arranging. Free with museum admission. Louisiana residents receive free admission to NOMA every Wednesday, courtesy of The Helis Foundation’s Art for All Initiative.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8de62d8e382282a26074ab02f2e6@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94629-2027-01-21T12:00:00-06:00",
+      "title": "Book Club: The Temple of the Golden Pavilion by Yukio Mishima",
+      "start": "2027-01-21T12:00:00-06:00",
+      "end": "2027-01-21T13:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-the-temple-of-the-golden-pavilion-by-yukio-mishima/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is The Temple of the Golden Pavilion by Yukio Mishima. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy of the titles. Sele",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "30e0a472a0306ff5331b030628e1@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002235-2027-02-11T13:00:00-06:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-02-11T13:00:00-06:00",
+      "end": "2027-02-11T15:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-02-11/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6a981bef4542be6d482f42a7fa60@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002236-2027-02-18T13:00:00-06:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-02-18T13:00:00-06:00",
+      "end": "2027-02-18T15:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-02-18/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "9f2298030eb35b599c9a495ef49c@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94633-2027-02-25T12:00:00-06:00",
+      "title": "Book Club: Maud Martha by Gwendolyn Brooks",
+      "start": "2027-02-25T12:00:00-06:00",
+      "end": "2027-02-25T13:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-maud-martha-by-gwendolyn-brooks/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Maud Martha by Gwendolyn Brooks. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy of the titles. Selections are also ava",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "63b9ec449d0392db1ac9e6a8dfc4@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002237-2027-02-25T13:00:00-06:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-02-25T13:00:00-06:00",
+      "end": "2027-02-25T15:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-02-25/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8ee2a92a302bf963a371e8ef9c7b@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002238-2027-03-04T13:00:00-06:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-03-04T13:00:00-06:00",
+      "end": "2027-03-04T15:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-03-04/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "68e063b804cc8d3db6b8d37be6e3@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002239-2027-03-11T13:00:00-06:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-03-11T13:00:00-06:00",
+      "end": "2027-03-11T15:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-03-11/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "59c487a5465f28512ac3af95c471@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94638-2027-03-18T12:00:00-05:00",
+      "title": "Book Club: Flashes of Briliance by Anika Burgess",
+      "start": "2027-03-18T12:00:00-05:00",
+      "end": "2027-03-18T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-flashes-of-briliance-by-anika-burgess/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Flashes of Brilliance: The Genius of Early Photography and How It Transformed Art, Science, and History by Anika Burgess. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. P",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "b36a9025c315286daa5cadb3aba4@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002240-2027-03-18T13:00:00-05:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-03-18T13:00:00-05:00",
+      "end": "2027-03-18T15:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-03-18/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "c5504f7ecfd8f91518ea4ff4daf5@global-arts-culture": {
+      "source": "noma",
+      "source_id": "10002241-2027-03-25T13:00:00-05:00",
+      "title": "Art Thrives: Expressionism Workshop",
+      "start": "2027-03-25T13:00:00-05:00",
+      "end": "2027-03-25T15:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Workshops &amp; Classes",
+      "url": "https://noma.org/event/art-thrives-expressionism-workshop/2027-03-25/",
+      "description": "Art Thrives invites participants ages 55 and above to an eight-week museum and studio workshop experience led by local artist and educator Cascille Courtney. In “Expressionism: Painting From the Inside Out,” participants will explore how artists communicate emotion through color, distortion, gesture, line, texture, composition, and abstraction. Using works from the New Orleans Museum of Art’s permanent collection as points of departure, participants will learn about early German Expressionism and American Abstract Expressionism and then translate those ideas into their own visual language. Please note: Participants are encouraged to attend all sessions, as the content will build on creating ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "4714b9a624d0b113180d3355b4be@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94644-2027-04-08T12:00:00-05:00",
+      "title": "Book Club: Willie Birch: Stories to Tell by Russell Lord",
+      "start": "2027-04-08T12:00:00-05:00",
+      "end": "2027-04-08T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-willie-birch-stories-to-tell-by-russell-lord/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Willie Birch: Stories to Tell by Russell Lord. This selection is in conjunction with the exhibition Willie Birch: Stories to Tell. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition sc",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "649c1fd40adb379293281dc29a5c@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94647-2027-05-20T12:00:00-05:00",
+      "title": "Book Club: Elizabeth Catlett by Dalila Scruggs",
+      "start": "2027-05-20T12:00:00-05:00",
+      "end": "2027-05-20T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-elizabeth-catlett-by-dalila-scruggs/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Elizabeth Catlett: A Black Revolutionary Artist and All That It Implies by Dalila Scruggs. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to pro",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "c9713b70ec7e27be37b0a1e0b051@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94651-2027-06-24T12:00:00-05:00",
+      "title": "Book Club: Whistler by Ann Patchett",
+      "start": "2027-06-24T12:00:00-05:00",
+      "end": "2027-06-24T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-whistler-by-ann-patchett/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Whistler by Ann Patchett. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy of the titles. Selections are also available ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ee38f6a9bdab8c6033678c86cb86@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94654-2027-07-22T12:00:00-05:00",
+      "title": "Book Club: Dream Count by Chimamanda Ngozi Adiciche",
+      "start": "2027-07-22T12:00:00-05:00",
+      "end": "2027-07-22T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/dream-count/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Dream Count by Chimamanda Ngozi Adiciche. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy of the titles. Selections are",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a29c9b5bcf2e82324c12e32abd9f@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94661-2027-08-19T12:00:00-05:00",
+      "title": "Book Club: Thunderclap by Laura Cumming",
+      "start": "2027-08-19T12:00:00-05:00",
+      "end": "2027-08-19T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-thunderclap-by-laura-cumming/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Thunderclap: A Memoir of Art and Life & Sudden Death by Laura Cumming. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8b0cae9061706c6407f30dc2ec61@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94671-2027-09-23T12:00:00-05:00",
+      "title": "Book Club: The Jailhouse Lawyer by Calvin Duncan and Sophie Cull",
+      "start": "2027-09-23T12:00:00-05:00",
+      "end": "2027-09-23T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-the-jailhouse-lawyer-by-calvin-duncan-and-sophie-cull/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is The Jailhouse Lawyer by Calvin Duncan and Sophie Cull. This month’s book club selection is in partnership with One Book New Orleans. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition ",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f0a92d024845bc4d4c17ab055d45@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94667-2027-10-14T12:00:00-05:00",
+      "title": "Book Club: Potosi: The Silver City That Changed the World by Kris Lane",
+      "start": "2027-10-14T12:00:00-05:00",
+      "end": "2027-10-14T13:00:00-05:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-potosi-the-silver-city-that-changed-the-world-by-kris-lane/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Potosi: The Silver City That Changed the World by Kris Lane. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy of the tit",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3c78c64db09e644b084d8e6fec1b@global-arts-culture": {
+      "source": "noma",
+      "source_id": "94676-2027-11-18T12:00:00-06:00",
+      "title": "Book Club: Marie Antoinette: The Journey by Antonia Fraser",
+      "start": "2027-11-18T12:00:00-06:00",
+      "end": "2027-11-18T13:00:00-06:00",
+      "venue": "New Orleans Museum of Art",
+      "address": "1 Collins Diboll Cir, New Orleans, LA 70124",
+      "city": "New Orleans",
+      "country": "United States",
+      "region": "us",
+      "category": "Book Club",
+      "url": "https://noma.org/event/book-club-marie-antoinette-the-journey-by-antonia-fraser/",
+      "description": "NOMA’s book club meets monthly to discuss fiction and non-fiction books related to art in the museum’s collection and exhibitions. This month’s book club selection is Marie Antoinette: The Journey by Antonia Fraser. Register Now About NOMA’s Book Club NOMA’s book club is an informal group open to anyone on a month-to-month basis. You do not have to attend every meeting or read every book to participate. In addition to monthly book discussions, the book club meets periodically for curatorial programs related to the book selections. Books are selected in advance and planned according to the museum’s exhibition schedule. Participants are expected to procure their own copy of the titles. Selecti",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9657,6 +10031,23 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "a9da008b2989d207ee77b5261ce6@global-arts-culture": {
+      "source": "matadero-madrid",
+      "source_id": "https://www.mataderomadrid.org/en/schedule/autumn-family-activities-programme-2027-01-31T00:00:00+0100",
+      "title": "Visitas dialogadas para familias",
+      "start": "2027-01-31T00:00:00+0100",
+      "end": "2027-06-30T23:59:59+0200",
+      "venue": "Matadero Madrid",
+      "address": "Plaza de Legazpi, 8, Madrid, 28045",
+      "city": "Madrid",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Multidisciplinary",
+      "url": "https://www.mataderomadrid.org/en/schedule/autumn-family-activities-programme",
+      "description": "¿Te imaginas cómo era este lugar cuando todavía era un matadero? ¿Qué historias esconden sus edificios? ¿Y cómo se ha convertido en el espacio de creación contemporánea que conocemos hoy?Os invitamos a recorrer Matadero Madrid en familia para descubrir su historia, sus espacios y las muchas vidas que han pasado por ellos.A través de una visita dialogada, pensada para compartir entre pequeños y mayores, iremos recorriendo el recinto y descubriendo cómo ha cambiado a lo largo del tiempo: desde su construcción como matadero municipal a principios del siglo XX hasta su transformación en uno de los grandes espacios culturales de Madrid.Durante el recorrido observaremos los edificios, buscaremos p",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "17a420940b267a04c047ca2aca34@global-arts-culture": {
       "source": "matadero-madrid",
       "source_id": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector-2027-01-30T00:00:00+0100",
@@ -9793,6 +10184,57 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "1d97fed856305475dd6d90abf997@global-arts-culture": {
+      "source": "matadero-madrid",
+      "source_id": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector-2027-01-30T14:00:00+0100",
+      "title": "Animales de Leyenda: La tortuga que sostenía el mundo",
+      "start": "2027-01-30T14:00:00+0100",
+      "end": "2027-01-30T14:00:00+0100",
+      "venue": "Casa del Lector",
+      "address": "Plaza de Legazpi, 8, Madrid, 28045",
+      "city": "Madrid",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Multidisciplinary",
+      "url": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector",
+      "description": "Entre historias, materiales y texturas, pequeños y mayores se convertirán en escultores de mundos diminutos, modelando una tortuga sobre cuyo caparazón crecerán montañas, árboles, ríos y sorprendentes formas de vida. ¡Una aventura en la que nuestras manos darán vida a todo un universo!Imparte: Creativiteka",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "9e9956e559305e4aceb3ee1bc903@global-arts-culture": {
+      "source": "matadero-madrid",
+      "source_id": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector-2027-02-27T14:00:00+0100",
+      "title": "Animales de Leyenda: El dragón que traía la lluvia",
+      "start": "2027-02-27T14:00:00+0100",
+      "end": "2027-02-27T14:00:00+0100",
+      "venue": "Casa del Lector",
+      "address": "Plaza de Legazpi, 8, Madrid, 28045",
+      "city": "Madrid",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Multidisciplinary",
+      "url": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector",
+      "description": "Entre historias, papeles de colores y formas sorprendentes, pequeños y mayores construirán su propio dragón articulado, experimentando con el collage, la imaginación y el movimiento. ¡Llenaremos nuestro taller de dragones capaces de bailar entre las nubes!Imparte: Creativiteka.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "350bd77a50f3b801872a2396fd7b@global-arts-culture": {
+      "source": "matadero-madrid",
+      "source_id": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector-2027-03-20T14:00:00+0100",
+      "title": "Animales de Leyenda: El secreto de las orcas",
+      "start": "2027-03-20T14:00:00+0100",
+      "end": "2027-03-20T14:00:00+0100",
+      "venue": "Casa del Lector",
+      "address": "Plaza de Legazpi, 8, Madrid, 28045",
+      "city": "Madrid",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Multidisciplinary",
+      "url": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector",
+      "description": "Inspirándonos en las manifestaciones artísticas de los pueblos de la costa del Pacífico noroccidental, experimentaremos con la estampación, las formas y los contrastes de color para crear nuestras propias composiciones. Una aventura artística entre olas, misterios y criaturas marinas.Imparte: Creativiteka",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "5124bbfdf63bf8347310f7cc6a0e@global-arts-culture": {
       "source": "matadero-madrid",
       "source_id": "https://www.mataderomadrid.org/en/schedule/copiar-copy-2026-12-26T18:00:00+0100",
@@ -9807,23 +10249,6 @@
       "category": "Multidisciplinary",
       "url": "https://www.mataderomadrid.org/en/schedule/copiar-copy",
       "description": "“IT MIGHT BE COOL TO BE SO UNORIGINAL”There are events that imitate themselves.Like Christmas.That calms us down. We recognise one another. We feel like a community. We know we belong because we copy one another.And yet, at some point we also learn that copying is bad. That we must be unique. Imitating loses its value, and we stop being together.Catalan circus company Animal Religion questions this paradox in Copiar (Copy). Quim Girón, its director, steps onto the stage and eight children aged between 8 and 10, chosen from the audience, enter with him. They have not rehearsed. They do not know what is going to happen. They only have one rule: copy. From that point on, the apprentice adults a",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "54b19fea6c4e6c6feca1fd2addd2@global-arts-culture": {
-      "source": "matadero-madrid",
-      "source_id": "https://www.mataderomadrid.org/en/schedule/fundamental-errors-errores-fundamentales-performance-2026-12-15T22:00:00+0100",
-      "title": "Fundamental Errors (Errores fundamentales) (performance)",
-      "start": "2026-12-15T22:00:00+0100",
-      "end": "2026-12-15T22:00:00+0100",
-      "venue": "Nave 16. Centro de residencias",
-      "address": "Plaza de Legazpi, 8, Madrid, 28045",
-      "city": "Madrid",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Multidisciplinary",
-      "url": "https://www.mataderomadrid.org/en/schedule/fundamental-errors-errores-fundamentales-performance",
-      "description": "Through the assembly and live staging of written texts and documents centred on the search for an Andean-Amazonian tree, the artist explores in this performance how operative fictions, omissions, and distortions continue to shape dominant ways of producing and organising knowledge.Conceived out of a reading group, Fundamental Errors combines reading, single-channel projection, and live sound, spanning five centuries of colonial history up to the present. Accounts from a Spanish countess in Lima, an English trafficker in Bolivia, and a US botanist in Ecuador intersect with the artist’s research and with contemporary testimonies from Cañaris, in Peru, where a Quechua community living in the la",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9875,57 +10300,6 @@
       "category": "Multidisciplinary",
       "url": "https://www.mataderomadrid.org/en/schedule/spotlight-director-maria-silvia-esteve",
       "description": "Programa:The Spiral (Argentina, 2022, 19')“No estoy loca, solo tengo el corazón roto” aparece en texto amarillo neón sobre una espiral arcoíris caleidoscópica. Una sinfonía caótica compuesta por imágenes hipnóticas y mensajes de voz de WhatsApp, narrada por una protagonista sin nombre al borde de un ataque de pánico relacionado con la salud, da lugar a una impactante exploración de la ansiedad, la identidad y de cómo encontramos un sentido de hogar.Mailin (Argentina-Francia-Rumanía, 2025, 89')Mientras le cuenta un cuento antes de dormir a su hija, Mailin recompone sus recuerdos. Lo que podría haber sido un cuento de hadas resulta ser la historia de una niña que sufrió abusos por parte de un ",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "951eee8848000e5ce009dbd3bfa6@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/el-segle-xviii-2026-12-15T18:30:00+01:00",
-      "title": "El segle XVIII",
-      "start": "2026-12-15T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/el-segle-xviii",
-      "description": "La tradició clàssica en la cultura occidental, 4",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e45c49e7c1eef06728c2df04daab@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/guided-tour-the-atomic-age-led-by-maria-ptqk-2026-12-15T18:30:00+01:00",
-      "title": "Guided tour: \"The Atomic Age\" led by Maria Ptqk",
-      "start": "2026-12-15T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Amics CCCB",
-      "url": "https://www.cccb.org/en/w/activities/guided-tour-the-atomic-age-led-by-maria-ptqk",
-      "description": "Exclusive activity for Amics CCCB",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "00660348e8f3fd66facd687c12b8@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/digues-que-mestimes-montserrat-roig-2026-12-15T19:00:00+01:00",
-      "title": "Digues que m'estimes, Montserrat Roig",
-      "start": "2026-12-15T19:00:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Debates + Scene",
-      "url": "https://www.cccb.org/en/w/activities/digues-que-mestimes-montserrat-roig",
-      "description": "Festival Clàssics",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -10439,23 +10813,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "ea94792bbe08c2b53ecf82a032f5@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/j-v-foix-2027-01-20T18:30:00+01:00",
-      "title": "J. V. Foix, faroner de l’Eterna Permanència",
-      "start": "2027-01-20T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/j-v-foix",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "b918098326892e80168568ff1fad@global-arts-culture": {
       "source": "cccb",
       "source_id": "https://www.cccb.org/en/w/activities/endling-de-maria-reva-2027-01-20T18:30:00+01:00",
@@ -10470,6 +10827,23 @@
       "category": "Amics CCCB",
       "url": "https://www.cccb.org/en/w/activities/endling-de-maria-reva",
       "description": "Exclusive reading club for Amics CCCB",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ea94792bbe08c2b53ecf82a032f5@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activitats/j-v-foix-2027-01-20T18:30:00+01:00",
+      "title": "J. V. Foix, faroner de l’Eterna Permanència",
+      "start": "2027-01-20T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Courses and workshops",
+      "url": "https://www.cccb.org/en/w/activitats/j-v-foix",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -11017,23 +11391,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "4141017e06ee1dd018bd030b4e70@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/j-v-foix-2027-02-17T18:30:00+01:00",
-      "title": "J. V. Foix, faroner de l’Eterna Permanència",
-      "start": "2027-02-17T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/j-v-foix",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "3b8552c7178d60416704e828fc1d@global-arts-culture": {
       "source": "cccb",
       "source_id": "https://www.cccb.org/en/w/activities/swanns-way-by-marcel-proust-2027-02-17T18:30:00+01:00",
@@ -11048,6 +11405,23 @@
       "category": "Amics CCCB",
       "url": "https://www.cccb.org/en/w/activities/swanns-way-by-marcel-proust",
       "description": "Exclusive reading club for Amics CCCB",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "4141017e06ee1dd018bd030b4e70@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activitats/j-v-foix-2027-02-17T18:30:00+01:00",
+      "title": "J. V. Foix, faroner de l’Eterna Permanència",
+      "start": "2027-02-17T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Courses and workshops",
+      "url": "https://www.cccb.org/en/w/activitats/j-v-foix",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -12088,23 +12462,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "957e62ecc16685f4c7ff5236da15@global-arts-culture": {
-      "source": "silent-green",
-      "source_id": "https://www.silent-green.net/programm/detail/mink-pres-return-to-sender-2026-12-15T20:00:00+01:00",
-      "title": "Mink pres. Return To Sender + Elsdeer",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": null,
-      "venue": "silent green — Kuppelhalle",
-      "address": "Gerichtstraße 35, 13347 Berlin",
-      "city": "Berlin",
-      "country": "Germany",
-      "region": "europe",
-      "category": "Konzert",
-      "url": "https://www.silent-green.net/programm/detail/mink-pres-return-to-sender?tx_news_pi1%5Bday%5D=15&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=8db653e4b10b0952382a075f81b0638c",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "a714abbdc832f76790ef53f7e21b@global-arts-culture": {
       "source": "silent-green",
       "source_id": "https://www.silent-green.net/programm/detail/historische-fuehrung-41-2027-01-10T12:00:00+01:00",
@@ -12186,6 +12543,40 @@
       "region": "europe",
       "category": "Lesung",
       "url": "https://www.silent-green.net/programm/detail/der-kleine-prinz-von-antoine-de-saint-exupery-eine-interaktive-lesung-mit-film-und-livemusik?tx_news_pi1%5Bday%5D=17&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=2e7b55fddd60842ee58940aa9fe98d9e",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8b9f64e1a7bf371578abe7ca6942@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/der-kleine-prinz-von-antoine-de-saint-exupery-eine-interaktive-lesung-mit-film-und-livemusik-1-2027-01-17T15:00:00+01:00",
+      "title": "Der kleine Prinz von Antoine de Saint-Exupéry – Eine interaktive Lesung mit Film und Livemusik",
+      "start": "2027-01-17T15:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Kuppelhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Lesung",
+      "url": "https://www.silent-green.net/programm/detail/der-kleine-prinz-von-antoine-de-saint-exupery-eine-interaktive-lesung-mit-film-und-livemusik-1?tx_news_pi1%5Bday%5D=17&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=2e7b55fddd60842ee58940aa9fe98d9e",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e0d03a45ab45b5093e21a9bffa49@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/der-kleine-prinz-von-antoine-de-saint-exupery-eine-interaktive-lesung-mit-film-und-livemusik-2-2027-01-17T18:00:00+01:00",
+      "title": "Der kleine Prinz von Antoine de Saint-Exupéry – Eine interaktive Lesung mit Film und Livemusik",
+      "start": "2027-01-17T18:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Kuppelhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Lesung",
+      "url": "https://www.silent-green.net/programm/detail/der-kleine-prinz-von-antoine-de-saint-exupery-eine-interaktive-lesung-mit-film-und-livemusik-2?tx_news_pi1%5Bday%5D=17&tx_news_pi1%5Bmonth%5D=1&tx_news_pi1%5Byear%5D=2027&cHash=2e7b55fddd60842ee58940aa9fe98d9e",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -13074,11 +13465,11 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "488d590905d4e1cfc13922e164b2@global-arts-culture": {
+    "5bdb54701f89062b31614a379cb8@global-arts-culture": {
       "source": "brown-arts",
-      "source_id": "338354-2026-12-14T00:00:00-05:00",
+      "source_id": "338354-2026-12-15T00:00:00-05:00",
       "title": "Exhibition on View | Building Books with Dayanita Singh",
-      "start": "2026-12-14T00:00:00-05:00",
+      "start": "2026-12-15T00:00:00-05:00",
       "end": null,
       "venue": "Granoff Center for the Creative Arts",
       "address": "Granoff Center for the Creative Arts",
@@ -13091,62 +13482,113 @@
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "607ad2f9a2e57af9e850bde423b9@global-arts-culture": {
+    "e0be8394268189aabee80f4f4e4b@global-arts-culture": {
       "source": "brown-arts",
-      "source_id": "341439-2026-12-14T09:00:00-05:00",
+      "source_id": "341440-2026-12-15T09:00:00-05:00",
       "title": "A Pictorial Dragon: The Art of Fernando Birri Exhibit",
-      "start": "2026-12-14T09:00:00-05:00",
-      "end": "2026-12-14T17:00:00-05:00",
+      "start": "2026-12-15T09:00:00-05:00",
+      "end": "2026-12-15T17:00:00-05:00",
       "venue": "John Hay Library",
       "address": "John Hay Library",
       "city": "Providence",
       "country": "United States",
       "region": "us",
       "category": " Open to the Public",
-      "url": "https://events.brown.edu/library/event/341439-a-pictorial-dragon-the-art-of-fernando-birri",
+      "url": "https://events.brown.edu/library/event/341440-a-pictorial-dragon-the-art-of-fernando-birri",
       "description": "The exhibit A Pictorial Dragon: The Art of Fernando Birri is on view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library at Brown University, and online through a digital exhibition. The exhibit celebrates the centennial of Fernando Birri (1925–2017), the pioneering Argentine filmmaker, artist, and theorist of the New Latin American Cinema.",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "6236141e21a7981fb2106ae6ff47@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/ashes-and-diamonds-2026-12-2026-12-14 19:00:00",
-      "title": "Ashes and Diamonds",
-      "start": "2026-12-14T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
+    "2e1ea2483baeff3f06a53bc82896@global-arts-culture": {
+      "source": "brown-arts",
+      "source_id": "345147-2026-12-15T16:30:00-05:00",
+      "title": "Robots (re)Imagined Open Studio",
+      "start": "2026-12-15T16:30:00-05:00",
+      "end": "2026-12-15T18:00:00-05:00",
+      "venue": "The Lindemann Performing Arts Center",
+      "address": "The Lindemann Performing Arts Center",
+      "city": "Providence",
       "country": "United States",
       "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/ashes-and-diamonds-2026-12",
-      "description": "Once There Was History ... Andrzej Wajda ... — Directed by Andrzej Wajda,                     1958",
+      "category": " Open to the Public",
+      "url": "https://events.brown.edu/bai/event/345147-robots-reimagined-open-studio",
+      "description": "From 4:30 - 6:00 PM on Tuesday, December 15, the final projects from ARTS1550: Robots (re)Imagined: Art, Engineering and Speculative Futures will be on view in an informal ‘open studio’ in The Lindemann’s Performance Lab. Those interested are invited to come through to experience the six works developed by the student groups, composed of student artists and engineers from Brown and RISD. This viewing is open to the public. Please note that the open studio will end promptly at 6:00 PM , as students will be holding their final critique, which is not open to visitors, following the open hours. RSVP is optional but greatly appreciated!",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "732db5a3fd835620c525276ef853@global-arts-culture": {
-      "source": "gwu-arts",
-      "source_id": "54718153888245-2026-12-14T12:00:00-05:00",
-      "title": "Flooding the Zone: A Year of Government Procurement Action … and Inaction",
-      "start": "2026-12-14T12:00:00-05:00",
-      "end": "2026-12-14T13:30:00-05:00",
-      "venue": "George Washington University",
-      "address": "Washington, DC",
-      "city": "Washington, DC",
+    "aeeaf8a2f55473f77e202855dfd9@global-arts-culture": {
+      "source": "brown-arts",
+      "source_id": "344266-2026-12-15T19:00:00-05:00",
+      "title": "Andrew Boyacigiller // Senior Capstone Recital",
+      "start": "2026-12-15T19:00:00-05:00",
+      "end": "2026-12-15T20:30:00-05:00",
+      "venue": "Grant Recital Hall",
+      "address": "Grant Recital Hall",
+      "city": "Providence",
       "country": "United States",
       "region": "us",
-      "category": "Lectures & Speakers",
-      "url": "https://calendar.gwu.edu/event/flooding-the-zone-a-year-of-government-procurement-action-and-inaction",
-      "description": "Join GW Law government procurement faculty, Steve Schooner, Jessica Tillipman, Christopher Yukins, and Sope Williams, for a wide-ranging discussion of a remarkable year in public procurement. Together, they will examine the major changes to the federal acquisition system, enduring challenges to competition and procurement integrity, the growing impact of artificial intelligence, and developments in procurement reform at the state, local, and international levels. Register for the Event Here",
+      "category": " Open to the Public",
+      "url": "https://events.brown.edu/music/event/344266-andrew-boyacigiller",
+      "description": "Tenor Andrew Boyacigiller sings music by Samuel Coleridge-Taylor, Benjamin Britten, Reynaldo Hahn, Robert Schumann, as well as an original composition. Boyacigiller will be accompanied by pianist Luca Iallonardi. This event was originally scheduled for November 21. The concert now takes place on December 15 at 7pm in Grant Recital Hall. Admission is free and open to the public—please RSVP below.",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "d54f2a36fc81d6f4a10cac5793ec@global-arts-culture": {
+    "8d1aed5d44601737f6a25027b0ea@global-arts-culture": {
+      "source": "chicago-humanities",
+      "source_id": "2593",
+      "title": "A Conversation with Alison Roman",
+      "start": "2027-04-02T19:30:00-05:00",
+      "end": "2027-04-02T21:00:00-05:00",
+      "venue": "Athenaeum Center for Thought & Culture",
+      "address": "2936 N. Southport Ave, Chicago, IL, 60657",
+      "city": "Chicago",
+      "country": "United States",
+      "region": "us",
+      "category": "Arts & Ideas",
+      "url": "https://www.chicagohumanities.org/events/attend/alison-roman/",
+      "description": "Food, life, and other strong opinions",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "0ff3ffbd0fbb40edf73cb52cad95@global-arts-culture": {
+      "source": "chicago-humanities",
+      "source_id": "2594",
+      "title": "Percival Everett: *Serious Music*",
+      "start": "2027-03-07T17:00:00-06:00",
+      "end": "2027-03-07T18:15:00-06:00",
+      "venue": "Northwestern University",
+      "address": "600 Emerson St, Evanston, IL, 60201",
+      "city": "Chicago",
+      "country": "United States",
+      "region": "us",
+      "category": "Arts & Ideas",
+      "url": "https://www.chicagohumanities.org/events/attend/percival-everett/",
+      "description": "The Pulitzer Prize-winning author of *James* on his newest work",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cae461993f872035795e2d05802d@global-arts-culture": {
+      "source": "redcat",
+      "source_id": "https://www.redcat.org/events/flesh-witness",
+      "title": "Bernice Akamine, Lani Asunción,…",
+      "start": "2027-09-12",
+      "end": "2027-12-14",
+      "venue": "REDCAT",
+      "address": "631 W 2nd St, Los Angeles, CA 90012",
+      "city": "Los Angeles",
+      "country": "United States",
+      "region": "us",
+      "category": "Art",
+      "url": "https://www.redcat.org/events/flesh-witness",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "fdab479f2dbf63ae718864abe4df@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "288815-2026-12-14T00:00:00-08:00",
+      "source_id": "288815-2026-12-15T00:00:00-08:00",
       "title": "Exhibit | Centering Philippine and Filipinx American Histories: Selections from The Bancroft Library",
-      "start": "2026-12-14T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "venue": "The Bancroft Library (corridor)",
       "address": "The Bancroft Library (corridor)",
@@ -13159,11 +13601,11 @@
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "3d74dfca31a74b5c0fb9f4a4de0b@global-arts-culture": {
+    "71124e29a4ab7c91bbbf638db1e8@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "331665-2026-12-14T00:00:00-08:00",
+      "source_id": "331665-2026-12-15T00:00:00-08:00",
       "title": "Exhibit | De y para el pueblo / By and for the People: Revolutionary Mexican Prints",
-      "start": "2026-12-14T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "venue": "The Bancroft Library Gallery",
       "address": "The Bancroft Library Gallery",
@@ -13176,11 +13618,11 @@
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "a6421c84d98dc608fe41d5dbe246@global-arts-culture": {
+    "c6ad7c08a9d2749a60051860c737@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "309712-2026-12-14T00:00:00-08:00",
+      "source_id": "309712-2026-12-15T00:00:00-08:00",
       "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
-      "start": "2026-12-14T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
       "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
@@ -13193,11 +13635,11 @@
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "6349a4598749a8846a381e2fb574@global-arts-culture": {
+    "0bb7240125b42ee75a8a6e3b4ed1@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "330981-2026-12-14T00:00:00-08:00",
+      "source_id": "330981-2026-12-15T00:00:00-08:00",
       "title": "Exhibit | Kōmij Mour Ijin / Our Life Is Here",
-      "start": "2026-12-14T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "venue": "Bernice Layne Brown Gallery (inside Doe Library)",
       "address": "Bernice Layne Brown Gallery (inside Doe Library)",
@@ -13210,11 +13652,11 @@
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "321f9a796ccd389aae49b9ee73c9@global-arts-culture": {
+    "a6238517ae57ad7924234e5a2844@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "334141-2026-12-14T00:00:00-08:00",
+      "source_id": "334141-2026-12-15T00:00:00-08:00",
       "title": "Photography Installation: Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands",
-      "start": "2026-12-14T00:00:00-08:00",
+      "start": "2026-12-15T00:00:00-08:00",
       "end": null,
       "venue": "Giannini Hall",
       "address": "Giannini Hall",
@@ -13227,130 +13669,147 @@
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "a59d1839902087e506004f39f0dc@global-arts-culture": {
+    "bb853459eb9788fdebd89fca3183@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334215-2026-12-15T11:00:00-08:00",
+      "title": "Exhibit | An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72",
+      "start": "2026-12-15T11:00:00-08:00",
+      "end": "2026-12-15T16:00:00-08:00",
+      "venue": "2121 Allston Way, Berkeley, CA 94720",
+      "address": "2121 Allston Way, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330974-exhibit-an-archive-of-archives-roman-vishniacs",
+      "description": "An Archive of Archives: Roman Vishniac’s Exhibition History | New York, 1971-72 shares some of Vishniac’s iconic images documenting Jewish life in Central and Eastern Europe between 1930 and 1940. The exhibition closes Dec 17, 2026.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "d39d59135dcd5be02b726cb70fd3@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334320-2026-12-15T11:00:00-08:00",
+      "title": "Exhibit | Nancy Lee Katz: A Private Pantheon | Part 1",
+      "start": "2026-12-15T11:00:00-08:00",
+      "end": "2026-12-15T16:00:00-08:00",
+      "venue": "2121 Allston Way, Berkeley, CA 94720",
+      "address": "2121 Allston Way, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330848-nancy-lee-katz-a-private-pantheon-part-1",
+      "description": "Nancy Lee Katz: A Private Pantheon explores the artist’s decades-long effort to photograph artists, writers, musicians, and thinkers she admired, including Justice Ruth Bader Ginsburg, Stephen Sondheim, Philip Glass, Elie Wiesel, and Seiji Ozawa. Part 1 on view through Dec 17, 2026.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "9d32b5b38002eb651c2a782e84a3@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334272-2026-12-15T11:00:00-08:00",
+      "title": "Exhibit | Time Capsules: Exploring the Permanent Collection",
+      "start": "2026-12-15T11:00:00-08:00",
+      "end": "2026-12-15T16:00:00-08:00",
+      "venue": "2121 Allston Way, Berkeley, CA 94720",
+      "address": "2121 Allston Way, Berkeley, CA 94720",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330912-exhibit-time-capsules-exploring-the-permanent",
+      "description": "In celebrating 15 years at UC Berkeley, Time Capsules revisits ten out of the over thirty exhibitions presented since the Magnes opened the doors of its new academic home to the public.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "048dae114efae0da0d606d7a64c4@global-arts-culture": {
       "source": "artsatl",
-      "source_id": "10045510-2026-12-14T08:30:00-05:00",
+      "source_id": "10045511-2026-12-15T08:30:00-05:00",
       "title": "Puppet Camp",
-      "start": "2026-12-14T08:30:00-05:00",
-      "end": "2026-12-14T15:00:00-05:00",
+      "start": "2026-12-15T08:30:00-05:00",
+      "end": "2026-12-15T15:00:00-05:00",
       "venue": "Center for Puppetry Arts",
       "address": "1404 Spring Street NW, Atlanta, 30309",
       "city": "Atlanta",
       "country": "United States",
       "region": "us",
       "category": "Theater",
-      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-14/",
+      "url": "https://www.artsatl.org/event/puppet-camp/2026-12-15/",
       "description": "Come spend the summer with us and bring your imagination to life! The Center for Puppetry Arts Puppet Camp values curiosity, creativity, and imagination. We invite your young artist, performer, doodler, singer, engineer, computer designer, and everyone in between to embark on a week (or two!) of creative confidence-building. At Puppet Camp, we will embark on an adventure in a program completely unique to Atlanta’s Center for Puppetry Arts. There will be puppet parties, parades, shows, and showcases.",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "4ce614a3a69824a3c2236a93d3b5@global-arts-culture": {
+    "41f04f1225963643362db1816023@global-arts-culture": {
       "source": "artsatl",
-      "source_id": "10043620-2026-12-14T18:00:00-05:00",
+      "source_id": "10043621-2026-12-15T18:00:00-05:00",
       "title": "A FINE LINE",
-      "start": "2026-12-14T18:00:00-05:00",
-      "end": "2026-12-14T20:00:00-05:00",
+      "start": "2026-12-15T18:00:00-05:00",
+      "end": "2026-12-15T20:00:00-05:00",
       "venue": "Spalding Nix Fine Art",
       "address": "425 Peachtree Hills Ave NE Suite 30A, Atlanta, GA, 30305",
       "city": "Atlanta",
       "country": "United States",
       "region": "us",
       "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-14/",
+      "url": "https://www.artsatl.org/event/a-fine-line/2026-12-15/",
       "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "338955414ed7b1bcec3e56507673@global-arts-culture": {
+    "142c5d01e8a6c3fa7e498b8c69a6@global-arts-culture": {
       "source": "artsatl",
-      "source_id": "10046033-2026-12-14T19:30:00-05:00",
+      "source_id": "10046034-2026-12-15T19:30:00-05:00",
       "title": "illumine 2026",
-      "start": "2026-12-14T19:30:00-05:00",
-      "end": "2026-12-14T23:00:00-05:00",
+      "start": "2026-12-15T19:30:00-05:00",
+      "end": "2026-12-15T23:00:00-05:00",
       "venue": "Oakland Cemetery",
       "address": "248 Oakland Ave SE, Atlanta, GA, 30312",
       "city": "Atlanta",
       "country": "United States",
       "region": "us",
       "category": "Art + Design",
-      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-14/",
+      "url": "https://www.artsatl.org/event/illumine-2026/2026-12-15/",
       "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "b554f7faf3b32b9da3e0f068921d@global-arts-culture": {
+    "ec727130306f7f72dfec96c6ddcb@global-arts-culture": {
       "source": "artsatl",
-      "source_id": "10050114-2026-12-14T20:00:00-05:00",
+      "source_id": "10050115-2026-12-15T20:00:00-05:00",
       "title": "“The Foreigner”, a comedy by Larry Shue",
-      "start": "2026-12-14T20:00:00-05:00",
-      "end": "2026-12-14T22:00:00-05:00",
+      "start": "2026-12-15T20:00:00-05:00",
+      "end": "2026-12-15T22:00:00-05:00",
       "venue": "Virginia-Highlands Church",
       "address": "743 Virginia Ave NE, Atlanta",
       "city": "Atlanta",
       "country": "United States",
       "region": "us",
       "category": "Theater",
-      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-14/",
+      "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-15/",
       "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "a9da008b2989d207ee77b5261ce6@global-arts-culture": {
+    "54b19fea6c4e6c6feca1fd2addd2@global-arts-culture": {
       "source": "matadero-madrid",
-      "source_id": "https://www.mataderomadrid.org/en/schedule/autumn-family-activities-programme-2027-01-31T00:00:00+0100",
-      "title": "Visitas dialogadas para familias",
-      "start": "2027-01-31T00:00:00+0100",
-      "end": "2027-06-30T23:59:59+0200",
-      "venue": "Matadero Madrid",
+      "source_id": "https://www.mataderomadrid.org/en/schedule/fundamental-errors-errores-fundamentales-performance-2026-12-15T22:00:00+0100",
+      "title": "Fundamental Errors (Errores fundamentales) (performance)",
+      "start": "2026-12-15T22:00:00+0100",
+      "end": "2026-12-15T22:00:00+0100",
+      "venue": "Nave 16. Centro de residencias",
       "address": "Plaza de Legazpi, 8, Madrid, 28045",
       "city": "Madrid",
       "country": "Spain",
       "region": "europe",
       "category": "Multidisciplinary",
-      "url": "https://www.mataderomadrid.org/en/schedule/autumn-family-activities-programme",
-      "description": "¿Te imaginas cómo era este lugar cuando todavía era un matadero? ¿Qué historias esconden sus edificios? ¿Y cómo se ha convertido en el espacio de creación contemporánea que conocemos hoy?Os invitamos a recorrer Matadero Madrid en familia para descubrir su historia, sus espacios y las muchas vidas que han pasado por ellos.A través de una visita dialogada, pensada para compartir entre pequeños y mayores, iremos recorriendo el recinto y descubriendo cómo ha cambiado a lo largo del tiempo: desde su construcción como matadero municipal a principios del siglo XX hasta su transformación en uno de los grandes espacios culturales de Madrid.Durante el recorrido observaremos los edificios, buscaremos p",
+      "url": "https://www.mataderomadrid.org/en/schedule/fundamental-errors-errores-fundamentales-performance",
+      "description": "Through the assembly and live staging of written texts and documents centred on the search for an Andean-Amazonian tree, the artist explores in this performance how operative fictions, omissions, and distortions continue to shape dominant ways of producing and organising knowledge.Conceived out of a reading group, Fundamental Errors combines reading, single-channel projection, and live sound, spanning five centuries of colonial history up to the present. Accounts from a Spanish countess in Lima, an English trafficker in Bolivia, and a US botanist in Ecuador intersect with the artist’s research and with contemporary testimonies from Cañaris, in Peru, where a Quechua community living in the la",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "7d5a4ca5f70b3fda95bdba539d21@global-arts-culture": {
+    "951eee8848000e5ce009dbd3bfa6@global-arts-culture": {
       "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/beauty-and-screens-2026-12-14T12:00:00+01:00",
-      "title": "Beauty and screens",
-      "start": "2026-12-14T12:00:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Education",
-      "url": "https://www.cccb.org/en/w/activities/beauty-and-screens",
-      "description": "A morning with Remedios Zafra",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "1b378cc80f6b030a654e70fcc4bf@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/introduction-and-free-visit-to-the-the-atomic-age-exhibition-2026-12-14T18:00:00+01:00",
-      "title": "Introduction and free visit to the \"The Atomic Age\" Exhibition",
-      "start": "2026-12-14T18:00:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Amics CCCB",
-      "url": "https://www.cccb.org/en/w/activities/introduction-and-free-visit-to-the-the-atomic-age-exhibition",
-      "description": "Exclusive activity for Amics CCCB",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "133433cbf4ebee501ef8664314c5@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/la-divina-comedia-iii-paradis-2026-12-14T18:30:00+01:00",
-      "title": "La Divina comèdia, III: «Paradís»",
-      "start": "2026-12-14T18:30:00+01:00",
+      "source_id": "https://www.cccb.org/en/w/activitats/el-segle-xviii-2026-12-15T18:30:00+01:00",
+      "title": "El segle XVIII",
+      "start": "2026-12-15T18:30:00+01:00",
       "end": null,
       "venue": "Centre de Cultura Contemporània de Barcelona",
       "address": "Carrer de Montalegre 5, 08001 Barcelona",
@@ -13358,8 +13817,59 @@
       "country": "Spain",
       "region": "europe",
       "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/la-divina-comedia-iii-paradis",
-      "description": "Lectura i interpretació d’un clàssic",
+      "url": "https://www.cccb.org/en/w/activitats/el-segle-xviii",
+      "description": "La tradició clàssica en la cultura occidental, 4",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "e45c49e7c1eef06728c2df04daab@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activities/guided-tour-the-atomic-age-led-by-maria-ptqk-2026-12-15T18:30:00+01:00",
+      "title": "Guided tour: \"The Atomic Age\" led by Maria Ptqk",
+      "start": "2026-12-15T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Amics CCCB",
+      "url": "https://www.cccb.org/en/w/activities/guided-tour-the-atomic-age-led-by-maria-ptqk",
+      "description": "Exclusive activity for Amics CCCB",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "00660348e8f3fd66facd687c12b8@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activities/digues-que-mestimes-montserrat-roig-2026-12-15T19:00:00+01:00",
+      "title": "Digues que m'estimes, Montserrat Roig",
+      "start": "2026-12-15T19:00:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Debates + Scene",
+      "url": "https://www.cccb.org/en/w/activities/digues-que-mestimes-montserrat-roig",
+      "description": "Festival Clàssics",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "957e62ecc16685f4c7ff5236da15@global-arts-culture": {
+      "source": "silent-green",
+      "source_id": "https://www.silent-green.net/programm/detail/mink-pres-return-to-sender-2026-12-15T20:00:00+01:00",
+      "title": "Mink pres. Return To Sender + Elsdeer",
+      "start": "2026-12-15T20:00:00+01:00",
+      "end": null,
+      "venue": "silent green — Kuppelhalle",
+      "address": "Gerichtstraße 35, 13347 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "category": "Konzert",
+      "url": "https://www.silent-green.net/programm/detail/mink-pres-return-to-sender?tx_news_pi1%5Bday%5D=15&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=8db653e4b10b0952382a075f81b0638c",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
@@ -13378,24 +13888,7 @@
       "url": "https://nwfilmforum.org/films/singles/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 20
-    },
-    "0c81d7fa4dd66beac27315665b92@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis-2026-12-14T19:00:00+01:00",
-      "title": "The Multiple Forms of the Unknown. The Cinema of James Otis",
-      "start": "2026-12-14T19:00:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Audiovisuals",
-      "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
-      "description": "",
-      "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 21
     },
     "329403099703b974079ec2f0dc11@global-arts-culture": {
       "source": "cccb",
@@ -13412,7 +13905,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "b16f573073ed23cc45947b41052b@global-arts-culture": {
       "source": "cccb",
@@ -13429,7 +13922,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "8a42d076b613024cd4ac85492884@global-arts-culture": {
       "source": "cccb",
@@ -13446,7 +13939,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "d373b71884e9df2780ae1ffd9695@global-arts-culture": {
       "source": "cccb",
@@ -13463,7 +13956,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "45d49be8eca8b1b9d21525d058fc@global-arts-culture": {
       "source": "cccb",
@@ -13480,7 +13973,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "4fb839a5c5ea88872757e5bfd022@global-arts-culture": {
       "source": "cccb",
@@ -13497,7 +13990,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "a81b3e7c6cfc403506385ffdff7b@global-arts-culture": {
       "source": "cccb",
@@ -13514,7 +14007,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "6d4ecd85c7486abaf27070d41623@global-arts-culture": {
       "source": "cccb",
@@ -13531,7 +14024,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "1c266b88f0a8a62372fe75d1cf7e@global-arts-culture": {
       "source": "cccb",
@@ -13548,7 +14041,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "d1873ac040425eca71fee05218f9@global-arts-culture": {
       "source": "cccb",
@@ -13565,7 +14058,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "0b71da706fb37a516ae91fc18b99@global-arts-culture": {
       "source": "cccb",
@@ -13582,7 +14075,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "46d57f302fbc121d0a9e690bab87@global-arts-culture": {
       "source": "cccb",
@@ -13599,7 +14092,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "be9f5489f9bdc1b8057a8c5ec267@global-arts-culture": {
       "source": "cccb",
@@ -13616,7 +14109,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "0d0a7a13be071e869a2f6a028aba@global-arts-culture": {
       "source": "cccb",
@@ -13633,7 +14126,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "1ff5651567b14355fa62467f95c5@global-arts-culture": {
       "source": "cccb",
@@ -13650,7 +14143,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "61ccf52ffee49708af21b92734c1@global-arts-culture": {
       "source": "cccb",
@@ -13667,7 +14160,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "bd5b88fe2e306cbe922a4cd28fca@global-arts-culture": {
       "source": "cccb",
@@ -13684,7 +14177,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "91642f012b2d26cbd1da2e203e4d@global-arts-culture": {
       "source": "cccb",
@@ -13701,7 +14194,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "8272ad8bcec91198081573865b19@global-arts-culture": {
       "source": "cccb",
@@ -13718,7 +14211,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "c02f42cfa60638eb0b8001af7204@global-arts-culture": {
       "source": "cccb",
@@ -13735,7 +14228,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "e6342778b23c2cb7072badb2e9d5@global-arts-culture": {
       "source": "cccb",
@@ -13752,7 +14245,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "2389d90afac22714910fa0713e05@global-arts-culture": {
       "source": "cccb",
@@ -13769,7 +14262,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "35ae5c39b6f9674a5e40d2228934@global-arts-culture": {
       "source": "cccb",
@@ -13786,7 +14279,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "358e007f8551ac59a9aa6db2c923@global-arts-culture": {
       "source": "cccb",
@@ -13803,7 +14296,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "9bbc1cb1b9af73708fa28287476a@global-arts-culture": {
       "source": "cccb",
@@ -13820,7 +14313,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "cd746fc62164e3fe72b64070cba0@global-arts-culture": {
       "source": "cccb",
@@ -13837,7 +14330,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "7c8eed0556e3be11a44c873f0e2f@global-arts-culture": {
       "source": "cccb",
@@ -13854,7 +14347,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "9a16d4f133058dc0f2656e88269e@global-arts-culture": {
       "source": "cccb",
@@ -13871,7 +14364,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "e5737ed8845b6f32b47aee55f419@global-arts-culture": {
       "source": "cccb",
@@ -13888,7 +14381,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "790d30fccd7715f112f9f7997327@global-arts-culture": {
       "source": "cccb",
@@ -13905,7 +14398,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "235cbdce9515a092865de6bcd59b@global-arts-culture": {
       "source": "cccb",
@@ -13922,7 +14415,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "42cd1ac6b88002bcb27477d65328@global-arts-culture": {
       "source": "cccb",
@@ -13939,7 +14432,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "f0b0b37039289794c8ed101ff3d9@global-arts-culture": {
       "source": "cccb",
@@ -13956,7 +14449,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "25cf2e432c7ff4b9371a2ded414e@global-arts-culture": {
       "source": "cccb",
@@ -13973,7 +14466,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "6c865835a332194a567b2806670b@global-arts-culture": {
       "source": "cccb",
@@ -13990,7 +14483,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "0021e7f73c10881d11e5c6bf67eb@global-arts-culture": {
       "source": "cccb",
@@ -14007,7 +14500,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "b11e9dd14c1ca2e8589e724edf19@global-arts-culture": {
       "source": "cccb",
@@ -14024,7 +14517,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "f402e8d49c0990408e2bbae4e9ed@global-arts-culture": {
       "source": "cccb",
@@ -14041,7 +14534,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "d80cbbb01c158f6bd35232204f45@global-arts-culture": {
       "source": "cccb",
@@ -14058,7 +14551,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "ff4cf4b46bd1e1d2170948443853@global-arts-culture": {
       "source": "cccb",
@@ -14075,7 +14568,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "3ecfcd9206ce72729a1f1bb7cae8@global-arts-culture": {
       "source": "cccb",
@@ -14092,7 +14585,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "029e6baf3c70ddc21bb4a201da5a@global-arts-culture": {
       "source": "cccb",
@@ -14109,7 +14602,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "a58821a8cb917723ab0133ab8daa@global-arts-culture": {
       "source": "cccb",
@@ -14126,7 +14619,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "54d54c550bd0ea7d729c48144d73@global-arts-culture": {
       "source": "cccb",
@@ -14143,7 +14636,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "ab8eda0a1d412afc8bf7a1b99e88@global-arts-culture": {
       "source": "cccb",
@@ -14160,7 +14653,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "63cbb168042410c51280e4f775c6@global-arts-culture": {
       "source": "cccb",
@@ -14177,7 +14670,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "b31ec51c6c5d969ac6d8dcb36e16@global-arts-culture": {
       "source": "cccb",
@@ -14194,7 +14687,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "e1305ed76f1944c6aa22a58f3973@global-arts-culture": {
       "source": "cccb",
@@ -14211,7 +14704,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "35f98f07f292d5ff4b3fd2aad895@global-arts-culture": {
       "source": "cccb",
@@ -14228,7 +14721,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "46322c4f90979c281aacf8abcc06@global-arts-culture": {
       "source": "cccb",
@@ -14245,7 +14738,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "02c95df5ab07eafde851f97bb08c@global-arts-culture": {
       "source": "cccb",
@@ -14262,7 +14755,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "e0894788209adf451405cd937f2d@global-arts-culture": {
       "source": "cccb",
@@ -14279,7 +14772,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "477a46bf97f66675daf6b28f1e8c@global-arts-culture": {
       "source": "cccb",
@@ -14296,7 +14789,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "f227bc635bb6b9320af8df0bd116@global-arts-culture": {
       "source": "cccb",
@@ -14313,7 +14806,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "f51145c919b4ff7e06eaa6b5923d@global-arts-culture": {
       "source": "cccb",
@@ -14330,7 +14823,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "59f39c3ff388c3a0e20b7a41a668@global-arts-culture": {
       "source": "cccb",
@@ -14347,7 +14840,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "b0fef1dd5c08ded5c8d4e95522f6@global-arts-culture": {
       "source": "cccb",
@@ -14364,7 +14857,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "c2ef9a855b97abe74f8a241646c0@global-arts-culture": {
       "source": "cccb",
@@ -14381,7 +14874,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "647258e02bcf3083f7a171de5c8e@global-arts-culture": {
       "source": "cccb",
@@ -14398,7 +14891,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "3b6eec86df81d70eca92b8fa173d@global-arts-culture": {
       "source": "cccb",
@@ -14415,7 +14908,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "b24c03111fa8f9efff2318b6360d@global-arts-culture": {
       "source": "cccb",
@@ -14432,7 +14925,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "623a869e2d087cbd67b36e89f7b2@global-arts-culture": {
       "source": "cccb",
@@ -14449,7 +14942,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "931c89fcaea21707e3cd6f418ab3@global-arts-culture": {
       "source": "cccb",
@@ -14466,7 +14959,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "863c0d2fd14ad0f2cbbae861e6f9@global-arts-culture": {
       "source": "cccb",
@@ -14483,7 +14976,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "3a97ce2bec99cb0a774a78bf22e7@global-arts-culture": {
       "source": "cccb",
@@ -14500,7 +14993,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "65abb0bfe573cc36f078e1802038@global-arts-culture": {
       "source": "cccb",
@@ -14517,7 +15010,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "5212e695a52d573d01e249834c24@global-arts-culture": {
       "source": "cccb",
@@ -14534,7 +15027,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "38442f98cb1dd7e02b7dc2b7ff95@global-arts-culture": {
       "source": "cccb",
@@ -14551,7 +15044,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "e0ca35535d301e23552e3f55aa41@global-arts-culture": {
       "source": "cccb",
@@ -14568,7 +15061,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "b3355889d353ff67aac37fa55ed9@global-arts-culture": {
       "source": "cccb",
@@ -14585,7 +15078,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "017ed61a89366eaa0c0dbc4b573b@global-arts-culture": {
       "source": "cccb",
@@ -14602,7 +15095,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "31e2220ae0c4476ed5fb075c67e4@global-arts-culture": {
       "source": "cccb",
@@ -14619,7 +15112,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "b9cab4e0dd598b278d1c964f814f@global-arts-culture": {
       "source": "cccb",
@@ -14636,7 +15129,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "b7f19d3bb1eb972107b73ff86529@global-arts-culture": {
       "source": "cccb",
@@ -14653,7 +15146,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "0e1f7d4cacab54e0712affcd81f8@global-arts-culture": {
       "source": "cccb",
@@ -14670,7 +15163,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "e153a34de8914f5218c760bbcd8c@global-arts-culture": {
       "source": "cccb",
@@ -14687,7 +15180,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "ea42718883fd70af632643bafb29@global-arts-culture": {
       "source": "cccb",
@@ -14704,7 +15197,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "9037c58154d7b2b2bfcb2464d24d@global-arts-culture": {
       "source": "cccb",
@@ -14721,7 +15214,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "9f8fe15db985217d3308520d7513@global-arts-culture": {
       "source": "cccb",
@@ -14738,7 +15231,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "20519ecaea9a00fc75a9bf36bab8@global-arts-culture": {
       "source": "cccb",
@@ -14755,7 +15248,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "5644b8fb6cd66b8218cb31029041@global-arts-culture": {
       "source": "cccb",
@@ -14772,7 +15265,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "5a57c3fb9e436dcbffbc334f5ccc@global-arts-culture": {
       "source": "cccb",
@@ -14789,7 +15282,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "a26e74aadab984a2514717ca3bf4@global-arts-culture": {
       "source": "cccb",
@@ -14806,7 +15299,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "89b209ca50a71cc158ee7d0874ba@global-arts-culture": {
       "source": "cccb",
@@ -14823,7 +15316,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "0e1ba5b10618f541a30898e0b194@global-arts-culture": {
       "source": "cccb",
@@ -14840,7 +15333,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "a87fab4da9de742693491314bd7c@global-arts-culture": {
       "source": "cccb",
@@ -14857,7 +15350,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "6238c26dbee6c8a99c75750a06a8@global-arts-culture": {
       "source": "cccb",
@@ -14874,7 +15367,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "1654551d65e9f51b7012d998d43f@global-arts-culture": {
       "source": "cccb",
@@ -14891,7 +15384,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "076a6fcff8a11b7e2491e12e8ca3@global-arts-culture": {
       "source": "cccb",
@@ -14908,7 +15401,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "62fd38b1b6fed17ec33a6fb066f6@global-arts-culture": {
       "source": "cccb",
@@ -14925,7 +15418,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "bf8d414fb0a57edd71cc62d95912@global-arts-culture": {
       "source": "gwu-arts",
@@ -14942,7 +15435,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "57f7e8445796d95a9a856d790406@global-arts-culture": {
       "source": "gwu-arts",
@@ -14959,7 +15452,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "e3f544a0da040407602cba198963@global-arts-culture": {
       "source": "gwu-arts",
@@ -14976,7 +15469,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "88171e0c3cee041df5aefdc978b3@global-arts-culture": {
       "source": "gwu-arts",
@@ -14993,7 +15486,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "9ca547f21a9933a7a5919c5cd35f@global-arts-culture": {
       "source": "gwu-arts",
@@ -15010,7 +15503,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 41
+      "missing_runs": 42
     },
     "4f213a0de3a991f8f6065d553ceb@global-arts-culture": {
       "source": "gwu-arts",
@@ -15027,7 +15520,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 41
+      "missing_runs": 42
     },
     "56f073d2bbb68e9164c06a049ce3@global-arts-culture": {
       "source": "gwu-arts",
@@ -15044,7 +15537,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 41
+      "missing_runs": 42
     },
     "cd69d731c8ec25c25aa531b94fd2@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -15061,7 +15554,7 @@
       "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 44
+      "missing_runs": 45
     },
     "55290c37f0c752c7d455a49fd3db@global-arts-culture": {
       "source": "noma",
@@ -15078,7 +15571,7 @@
       "url": "https://noma.org/event/gallery-talk-for-teens-second-nature-japanese-rinpa-paintings-from-the-gitter-yelen-collection/2027-01-19/",
       "description": "On November 17 and January 19, New Orleans Museum of Art is hosting a Gallery Talk for Teens. The programs will take place in the museum’s first floor Ella West Freeman Gallery, where the exhibition Second Nature: Japanese Rinpa Paintings from the Gitter-Yelen Collection is currently on view . This program will include an interactive gallery activity and a question-and-answer session to encourage peer discussion. To register for November 17’s program, please RSVP by October 30, 2026. To register for January 19’s program, please RSVP by December 10, 2026. To RSVP or for questions, contact Michelle Haysley, NOMA’s Education Programs Manager, at mhaysley@noma.org . Second Nature: Japanese Rinpa",
       "status": "CANCELLED",
-      "missing_runs": 48
+      "missing_runs": 49
     },
     "971861d67b111a1096594152beaa@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -15095,7 +15588,7 @@
       "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 57
+      "missing_runs": 58
     },
     "557b65341c093ba5bbf566d2f841@global-arts-culture": {
       "source": "cccb",
@@ -15112,7 +15605,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 74
+      "missing_runs": 75
     },
     "26d4e08834337934bf64d3d48940@global-arts-culture": {
       "source": "cccb",
@@ -15129,7 +15622,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 74
+      "missing_runs": 75
     },
     "81cced99fd60708935ed41eb100d@global-arts-culture": {
       "source": "cccb",
@@ -15146,7 +15639,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 74
+      "missing_runs": 75
     },
     "5f90f3650e431585d075beb95ce8@global-arts-culture": {
       "source": "cccb",
@@ -15163,7 +15656,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 74
+      "missing_runs": 75
     }
   }
 }
