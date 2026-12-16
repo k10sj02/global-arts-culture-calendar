@@ -1,17 +1,18 @@
 {
-  "generated": "2026-12-16T03:38:35.040222-05:00",
-  "count": 816,
-  "cancelled": 105,
+  "generated": "2026-12-16T16:08:20.536102-05:00",
+  "count": 803,
+  "cancelled": 127,
   "regions": {
-    "us": 603,
-    "europe": 213,
+    "us": 589,
+    "europe": 214,
     "mexico": 0
   },
   "sources": {
     "poetry-project": 2,
     "brown-arts": 11,
+    "chicago-humanities": 2,
     "harvard-film-archive": 31,
-    "gwu-arts": 87,
+    "gwu-arts": 85,
     "fringearts": 9,
     "redcat": 106,
     "berkeley-arts": 29,
@@ -20,12 +21,11 @@
     "noma": 21,
     "cac-new-orleans": 3,
     "ica-london": 5,
-    "matadero-madrid": 17,
+    "matadero-madrid": 21,
     "cccb": 127,
     "silent-green": 59
   },
   "errors": {
-    "chicago-humanities": "peer closed connection without sending complete message body (incomplete chunked read)",
     "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   }
 }
