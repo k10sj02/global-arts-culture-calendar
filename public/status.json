@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16T16:08:20.536102-05:00",
-  "count": 803,
-  "cancelled": 127,
+  "generated": "2026-12-17T00:58:01.357854-05:00",
+  "count": 808,
+  "cancelled": 109,
   "regions": {
-    "us": 589,
-    "europe": 214,
+    "us": 596,
+    "europe": 212,
     "mexico": 0
   },
   "sources": {
@@ -12,17 +12,17 @@
     "brown-arts": 11,
     "chicago-humanities": 2,
     "harvard-film-archive": 31,
-    "gwu-arts": 85,
+    "gwu-arts": 82,
     "fringearts": 9,
     "redcat": 106,
-    "berkeley-arts": 29,
+    "berkeley-arts": 18,
     "northwest-film-forum": 86,
-    "artsatl": 205,
-    "noma": 21,
-    "cac-new-orleans": 3,
+    "artsatl": 207,
+    "noma": 18,
+    "cac-new-orleans": 2,
     "ica-london": 5,
     "matadero-madrid": 21,
-    "cccb": 127,
+    "cccb": 125,
     "silent-green": 59
   },
   "errors": {
