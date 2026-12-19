@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19T00:19:50.750856-05:00",
-  "count": 817,
-  "cancelled": 108,
+  "generated": "2026-12-19T07:19:18.780869-05:00",
+  "count": 811,
+  "cancelled": 132,
   "regions": {
-    "us": 595,
-    "europe": 222,
+    "us": 590,
+    "europe": 221,
     "mexico": 0
   },
   "sources": {
@@ -15,7 +15,7 @@
     "gwu-arts": 72,
     "fringearts": 9,
     "redcat": 106,
-    "berkeley-arts": 24,
+    "berkeley-arts": 42,
     "northwest-film-forum": 86,
     "artsatl": 215,
     "noma": 20,

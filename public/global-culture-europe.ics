@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:Jean-François Stévenin: Jurassic Man — London
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:614c38f460fb72849b06ae75c6ea@global-arts-culture
 CATEGORIES:Arts & Culture\,Films\,London\,United Kingdom
 DESCRIPTION:A karate-trained\, motorcycle-riding\, wild man from the Jura
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261218T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d373b71884e9df2780ae1ffd9695@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:AI Applied to Creative Processes — Madrid
 DTSTART;TZID="UTC+01:00":20261218T210000
 DTEND;TZID="UTC+01:00":20261218T210000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:dd076e7417dcc140b554135ff5e9@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:A practical introduction to incorporating generative artificia
@@ -62,7 +62,7 @@ DESCRIPTION:A practical introduction to incorporating generative artificia
  ultidisciplinary\nOriginal listing: https://www.mataderomadrid.org/en/sche
  dule/ai-applied-creative-processes
 LOCATION:Nave 17. Terrario\, Plaza de Legazpi\, 8\, Madrid\, 28045
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.mataderomadrid.org/en/schedule/ai-applied-creative-process
  es
 X-GLOBAL-CULTURE-REGION:europe
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:SPOTLIGHT ON DIRECTOR MARÍA SILVIA ESTEVE — Madrid
 DTSTART;TZID="UTC+01:00":20261219T000000
 DTEND;TZID="UTC+01:00":20261220T235959
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d6d1fb3ded34095a08102e2f3dcd@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Argentine director and producer. She is the founder and presid
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anti-Gutter — Barcelona
 DTSTART;TZID="UTC+01:00":20261219T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:dcb72a4fe668e96aff7abff5f6b4@global-arts-culture
 CATEGORIES:Arts & Culture\,Festivals\,Barcelona\,Spain
 DESCRIPTION:The sound and graphic micro- and self-publishing fair\nCategor
@@ -113,7 +113,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+01:00":20261219T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f836576a3527ad7d16a17e772a9c@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -130,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261219T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:45d49be8eca8b1b9d21525d058fc@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -148,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:Silvia + Criatura — Madrid
 DTSTART;TZID="UTC+01:00":20261219T193000
 DTEND;TZID="UTC+01:00":20261219T193000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9d4152f445a91fbd98b64fd233aa@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Programa:Criatura (Argentina-Suiza\, 2021\, 16')En las profund
@@ -174,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261220T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4fb839a5c5ea88872757e5bfd022@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -192,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:Mailin + The Spiral — Madrid
 DTSTART;TZID="UTC+01:00":20261220T193000
 DTEND;TZID="UTC+01:00":20261220T193000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:7f5d756dceafd56785adcac03be1@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Programa:The Spiral (Argentina\, 2022\, 19')“No estoy loca\,
@@ -218,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261221T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a81b3e7c6cfc403506385ffdff7b@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -235,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261222T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8ad6e824c2dd91e41e2f3bfd34e0@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20261222T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:dc4a42cd04157869e2d698a8a923@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -267,7 +267,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261222T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6d4ecd85c7486abaf27070d41623@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -284,7 +284,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261223T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4c27cc465f4267a5afb52c1f8576@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -299,7 +299,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+01:00":20261223T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d4f78e08f92f9a378836c95d52dd@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -316,7 +316,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261223T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1c266b88f0a8a62372fe75d1cf7e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -333,7 +333,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261224T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e777625caea85ed16f6ef68037db@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -349,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261224T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d1873ac040425eca71fee05218f9@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -366,7 +366,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261225T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:557b65341c093ba5bbf566d2f841@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261225T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0b71da706fb37a516ae91fc18b99@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -399,7 +399,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261226T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e991eaf2e035ad4dbdfad81e6fa0@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -415,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Copiar (Copy) — Madrid
 DTSTART;TZID="UTC+01:00":20261226T180000
 DTEND;TZID="UTC+01:00":20261229T235900
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5124bbfdf63bf8347310f7cc6a0e@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:“IT MIGHT BE COOL TO BE SO UNORIGINAL”There are events tha
@@ -440,7 +440,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261226T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:46d57f302fbc121d0a9e690bab87@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -457,7 +457,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visit the Mirador CCCB 2026 — Barcelona
 DTSTART;TZID="UTC+01:00":20261227T100000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:443e35841806c96cb30b2878b9c4@global-arts-culture
 CATEGORIES:Arts & Culture\,\,Barcelona\,Spain
 DESCRIPTION:And enjoy the views of the city\nCategory: \nOriginal listing:
@@ -472,7 +472,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261227T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a5e3221ae0974c64130f4c5c3cac@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -488,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261227T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:be9f5489f9bdc1b8057a8c5ec267@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -505,7 +505,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261228T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:26d4e08834337934bf64d3d48940@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -521,7 +521,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261228T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0d0a7a13be071e869a2f6a028aba@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -538,7 +538,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261229T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b11dfa84378a9021d08a2f54af9e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -554,7 +554,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261229T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1ff5651567b14355fa62467f95c5@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -571,7 +571,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261230T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e968d4afa513ac9d673e7a21c6fc@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -587,7 +587,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261230T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:61ccf52ffee49708af21b92734c1@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -604,7 +604,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20261231T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0c0e9d26d0331f7a446ebe0c70cc@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -620,7 +620,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20261231T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:bd5b88fe2e306cbe922a4cd28fca@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -637,7 +637,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EMERGING LONDON — London
 DTSTART;VALUE=DATE:20270101
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c423a9c1ec47376c99d6244bf41c@global-arts-culture
 CATEGORIES:Arts & Culture\,Emerging London\,London\,United Kingdom
 DESCRIPTION:A new annual season spotlighting emerging practices within Lon
@@ -652,7 +652,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20270101T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:81cced99fd60708935ed41eb100d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -668,7 +668,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270101T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:91642f012b2d26cbd1da2e203e4d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -685,7 +685,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20270102T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f4af8225f5888a8dc861bb20bd81@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -701,7 +701,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270102T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8272ad8bcec91198081573865b19@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -718,7 +718,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20270103T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ac7b4c329b5bb1373ffcdd9b0801@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -734,7 +734,7 @@ BEGIN:VEVENT
 SUMMARY:Alice Wonder — Madrid
 DTSTART;TZID="UTC+01:00":20270103T180000
 DTEND;TZID="UTC+01:00":20270103T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1d6f5e0f17c91d441c99dd8fa619@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:“MAYBE TODAY IS THE DAY—IF NOT\, TELL ME WHEN”Some thing
@@ -759,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270103T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c02f42cfa60638eb0b8001af7204@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -776,7 +776,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20270104T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5f90f3650e431585d075beb95ce8@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -792,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270104T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e6342778b23c2cb7072badb2e9d5@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -809,7 +809,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20270105T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:aed138cf8717e32da2a2a0bb5142@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -825,7 +825,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270105T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2389d90afac22714910fa0713e05@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -843,7 +843,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270106T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:35ae5c39b6f9674a5e40d2228934@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -861,7 +861,7 @@ BEGIN:VEVENT
 SUMMARY:Escritura Creativa — Madrid
 DTSTART;TZID="UTC+01:00":20270107T000000
 DTEND;TZID="UTC+02:00":20270401T235959
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:dde3e1a14b79b06a4293335624f9@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Si quieres escribir\, puedes\, pero primero debes conocer las 
@@ -886,7 +886,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Let’s Go to the Circus! — Barcelona
 DTSTART;TZID="UTC+01:00":20270107T113000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5b45b9c0ed3d4307ff862cc64c69@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Cinema for all the family\nCategory: Audiovisuals\nOriginal li
@@ -902,7 +902,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270107T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:358e007f8551ac59a9aa6db2c923@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -920,7 +920,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270108T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9bbc1cb1b9af73708fa28287476a@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -938,7 +938,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270109T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:cd746fc62164e3fe72b64070cba0@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -955,7 +955,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Historische Führung — Berlin
 DTSTART;TZID="UTC+01:00":20270110T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a714abbdc832f76790ef53f7e21b@global-arts-culture
 CATEGORIES:Arts & Culture\,Music & Arts\,Berlin\,Germany
 DESCRIPTION:Category: Music & Arts\nOriginal listing: https://www.silent-g
@@ -974,7 +974,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270110T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:7c8eed0556e3be11a44c873f0e2f@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -993,7 +993,7 @@ SUMMARY:CURSO ANUAL de Cómic para niños y niñas de 8 a 12 años — Mad
  rid
 DTSTART;TZID="UTC+01:00":20270111T000000
 DTEND;TZID="UTC+02:00":20270630T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1b8f9e210ee3b63e067e5c709098@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Tras el gran éxito de nuestros cursos trimestrales y talleres
@@ -1018,7 +1018,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+01:00":20270111T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:57be10ef4c33103fb8fb2592c2cd@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -1035,7 +1035,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+01:00":20270111T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:65abb0bfe573cc36f078e1802038@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -1053,7 +1053,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270111T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9a16d4f133058dc0f2656e88269e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1070,7 +1070,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visible Justice   1948: The Colonial Present — London
 DTSTART;VALUE=DATE:20270112
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0a5b12c3c14496187edd553b580c@global-arts-culture
 CATEGORIES:Arts & Culture\,Talks & Events\,London\,United Kingdom
 DESCRIPTION:Visible Justice convenes Sim Chi Yin\, Tareq Baconi and Avery 
@@ -1086,7 +1086,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WiegenKlang – Nachtlieder (Elternzeitkonzert) — Berlin
 DTSTART;TZID="UTC+01:00":20270112T103000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:94ccfb4f9395a5d4b12e8e3ed130@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -1104,7 +1104,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270112T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e496c85d84396c0f401bebb8b99a@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -1121,7 +1121,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270112T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e5737ed8845b6f32b47aee55f419@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1138,7 +1138,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. V. Foix\, faroner de l’Eterna Permanència — Barcelona
 DTSTART;TZID="UTC+01:00":20270113T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3315ff4a51f8621318d7ad89061d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Category: Courses and workshops\nOriginal listing: https://www
@@ -1154,7 +1154,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270113T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:790d30fccd7715f112f9f7997327@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1172,7 +1172,7 @@ BEGIN:VEVENT
 SUMMARY:Los libros del vecino: Francia — Madrid
 DTSTART;TZID="UTC+01:00":20270113T210000
 DTEND;TZID="UTC+01:00":20270317T210000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ffe44e6a44da6a019518d64ade1b@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:De enero a marzo nos adentraremos en la obra de cinco autores 
@@ -1198,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:Curso anual de Ficción Sonora 2027 — Madrid
 DTSTART;TZID="UTC+01:00":20270114T000000
 DTEND;TZID="UTC+02:00":20270402T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b53d4cc64fa3d82920ced4c5b50a@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Se trata de un curso anual distribuido en tres trimestres. En 
@@ -1220,7 +1220,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Guided tour: "Tros de Dona"\, Museu Terra — Barcelona
 DTSTART;TZID="UTC+01:00":20270114T173000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:fdbed834eb820c658443e6764182@global-arts-culture
 CATEGORIES:Arts & Culture\,Amics CCCB\,Barcelona\,Spain
 DESCRIPTION:Exclusive activity for Amics CCCB\nCategory: Amics CCCB\nOrigi
@@ -1237,7 +1237,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Donna Haraway and Helen Torres — Barcelona
 DTSTART;TZID="UTC+01:00":20270114T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:40fd3607d24593164faea8c6830e@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Weaving the Web\, Again\nCategory: Debates\nOriginal listing: 
@@ -1252,7 +1252,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Odissea — Barcelona
 DTSTART;TZID="UTC+01:00":20270114T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0e32914aa3c6aca9c3a1248da762@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura del clàssic per excel·lència\nCategory: Courses and
@@ -1269,7 +1269,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270114T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:235cbdce9515a092865de6bcd59b@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1287,7 +1287,7 @@ BEGIN:VEVENT
 SUMMARY:CURRENTS: Ana Viktoria Dzinic\, Existers\, Louis Morlæ\, Ruoru Mo
  u and Claudia Williams — London
 DTSTART;VALUE=DATE:20270115
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e2406c19a997abe74c8b95abf626@global-arts-culture
 CATEGORIES:Arts & Culture\,Exhibitions\,London\,United Kingdom
 DESCRIPTION:CURRENTS  brings together a focused selection of London-based 
@@ -1304,7 +1304,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JGrrey — London
 DTSTART;VALUE=DATE:20270115
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c515205d4cde1af70c910e6a9e79@global-arts-culture
 CATEGORIES:Arts & Culture\,Live\,London\,United Kingdom
 DESCRIPTION:Following the release of her sophomore album  you\, me & jen\,
@@ -1320,7 +1320,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270115T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:42cd1ac6b88002bcb27477d65328@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1337,7 +1337,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LAKE [memory] — Berlin
 DTSTART;TZID="UTC+01:00":20270115T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:146da0ae42cf78f11e96f853db2d@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -1354,7 +1354,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+01:00":20270116T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5d81394dc79027cd14bbd2c81861@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -1370,7 +1370,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Historische Führung — Berlin
 DTSTART;TZID="UTC+01:00":20270116T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:71fd93e2db8eebea2fde2c3fc0ce@global-arts-culture
 CATEGORIES:Arts & Culture\,Music & Arts\,Berlin\,Germany
 DESCRIPTION:Category: Music & Arts\nOriginal listing: https://www.silent-g
@@ -1389,7 +1389,7 @@ BEGIN:VEVENT
 SUMMARY:Ven a descubrir el mundo de los eSports — Madrid
 DTSTART;TZID="UTC+01:00":20270116T150000
 DTEND;TZID="UTC+01:00":20270116T150000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:eef8d4f788af8293dca5733311e3@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Movistar KOI abre las puertas de sus instalaciones ofreciendo 
@@ -1415,7 +1415,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270116T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f0b0b37039289794c8ed101ff3d9@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1433,7 +1433,7 @@ BEGIN:VEVENT
 SUMMARY:Jugar el arte en familia — Madrid
 DTSTART;TZID="UTC+01:00":20270116T200000
 DTEND;TZID="UTC+01:00":20270306T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c0e0997f5d3f8708a23a126b2519@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:En esta emocionante actividad\, los niños y niñas descubrir
@@ -1459,7 +1459,7 @@ BEGIN:VEVENT
 SUMMARY:Der kleine Prinz von Antoine de Saint-Exupéry – Eine interaktiv
  e Lesung mit Film und Livemusik — Berlin
 DTSTART;TZID="UTC+01:00":20270117T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a46ea6517e2b5d13280bd5b77bda@global-arts-culture
 CATEGORIES:Arts & Culture\,Lesung\,Berlin\,Germany
 DESCRIPTION:Category: Lesung\nOriginal listing: https://www.silent-green.n
@@ -1480,7 +1480,7 @@ BEGIN:VEVENT
 SUMMARY:Talleres de cómic para niños y niñas — Madrid
 DTSTART;TZID="UTC+01:00":20270117T150000
 DTEND;TZID="UTC+01:00":20270314T150000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ba15769652ea1adb3e9037f20be8@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Estos talleres están especialmente diseñados para que los m
@@ -1506,7 +1506,7 @@ BEGIN:VEVENT
 SUMMARY:Der kleine Prinz von Antoine de Saint-Exupéry – Eine interaktiv
  e Lesung mit Film und Livemusik — Berlin
 DTSTART;TZID="UTC+01:00":20270117T150000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8b9f64e1a7bf371578abe7ca6942@global-arts-culture
 CATEGORIES:Arts & Culture\,Lesung\,Berlin\,Germany
 DESCRIPTION:Category: Lesung\nOriginal listing: https://www.silent-green.n
@@ -1527,7 +1527,7 @@ BEGIN:VEVENT
 SUMMARY:Der kleine Prinz von Antoine de Saint-Exupéry – Eine interaktiv
  e Lesung mit Film und Livemusik — Berlin
 DTSTART;TZID="UTC+01:00":20270117T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e0d03a45ab45b5093e21a9bffa49@global-arts-culture
 CATEGORIES:Arts & Culture\,Lesung\,Berlin\,Germany
 DESCRIPTION:Category: Lesung\nOriginal listing: https://www.silent-green.n
@@ -1548,7 +1548,7 @@ BEGIN:VEVENT
 SUMMARY:Talleres Junior de cómic AVANZADO — Madrid
 DTSTART;TZID="UTC+01:00":20270117T190000
 DTEND;TZID="UTC+01:00":20270314T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ecc0ffe8a63b3ef791a49fc7c1d8@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Se divide en tres talleres diferentes y complementarios:NUEVOS
@@ -1574,7 +1574,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270117T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:25cf2e432c7ff4b9371a2ded414e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1591,7 +1591,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Odissea — Barcelona
 DTSTART;TZID="UTC+01:00":20270118T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:125c97bd128ee7ce9686f45cbb4e@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura del clàssic per excel·lència\nCategory: Courses and
@@ -1607,7 +1607,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nuclear Energy and Energy Transition — Barcelona
 DTSTART;TZID="UTC+01:00":20270118T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:229aca7d4226f5d635f735840c61@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Jean-Baptiste Fressoz and Mar Reguant\nCategory: Debates\nOrig
@@ -1625,7 +1625,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270118T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6c865835a332194a567b2806670b@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1642,7 +1642,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Energy Transition and Climate Crisis — Barcelona
 DTSTART;TZID="UTC+01:00":20270119T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f3b98fa25d79263b07bbfe1217db@global-arts-culture
 CATEGORIES:Arts & Culture\,\,Barcelona\,Spain
 DESCRIPTION:A morning with Jean-Baptiste Fressoz\nCategory: \nOriginal lis
@@ -1659,7 +1659,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270119T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:65d22727b891e1c0cae934c12ba1@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -1676,7 +1676,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270119T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0021e7f73c10881d11e5c6bf67eb@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1694,7 +1694,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction and free visit to the "Aurèlia Muñoz. Beings" Exhib
  ition — Barcelona
 DTSTART;TZID="UTC+01:00":20270120T170000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:bba9934e7cc616588edbd4a41c63@global-arts-culture
 CATEGORIES:Arts & Culture\,Amics CCCB\,Barcelona\,Spain
 DESCRIPTION:Exclusive activity for Amics CCCB\nCategory: Amics CCCB\nOrigi
@@ -1711,7 +1711,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Endling"\, de Maria Reva — Barcelona
 DTSTART;TZID="UTC+01:00":20270120T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b918098326892e80168568ff1fad@global-arts-culture
 CATEGORIES:Arts & Culture\,Amics CCCB\,Barcelona\,Spain
 DESCRIPTION:Exclusive reading club for Amics CCCB\nCategory: Amics CCCB\nO
@@ -1727,7 +1727,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. V. Foix\, faroner de l’Eterna Permanència — Barcelona
 DTSTART;TZID="UTC+01:00":20270120T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ea94792bbe08c2b53ecf82a032f5@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Category: Courses and workshops\nOriginal listing: https://www
@@ -1743,7 +1743,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270120T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b11e9dd14c1ca2e8589e724edf19@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1760,7 +1760,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:da Googie & Cara Tivey — Berlin
 DTSTART;TZID="UTC+01:00":20270120T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:020c47faec7ae532c47946d0045a@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -1778,7 +1778,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El contracte sexual\, de Carole Pateman — Barcelona
 DTSTART;TZID="UTC+01:00":20270121T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:198c38d825b28a1195758b15d208@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Llegir filosofia\, 8\nCategory: Courses and workshops\nOrigina
@@ -1795,7 +1795,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El contracte sexual\, de Carole Pateman — Barcelona
 DTSTART;TZID="UTC+01:00":20270121T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5212e695a52d573d01e249834c24@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Llegir filosofia\, 8\nCategory: Courses and workshops\nOrigina
@@ -1811,7 +1811,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270121T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f402e8d49c0990408e2bbae4e9ed@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1828,7 +1828,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Melusine! — Berlin
 DTSTART;TZID="UTC+01:00":20270121T193000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b0a0e4fcb74d3c3132a1cb66997e@global-arts-culture
 CATEGORIES:Arts & Culture\,Filmvorführung\,Berlin\,Germany
 DESCRIPTION:Category: Filmvorführung\nOriginal listing: https://www.silen
@@ -1846,7 +1846,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CTM 2027: Methoding — Berlin
 DTSTART;TZID="UTC+01:00":20270122T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:89fa83da790c4b698e6e73d21e67@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,\n                \n                 
     Konzert\,Berlin\,Germany
@@ -1866,7 +1866,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270122T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d80cbbb01c158f6bd35232204f45@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -1884,7 +1884,7 @@ BEGIN:VEVENT
 SUMMARY:Partida de rol: Agencia de Brujería — Madrid
 DTSTART;TZID="UTC+01:00":20270122T200000
 DTEND;TZID="UTC+01:00":20270312T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9f1e5e5fa2c827c19a325ef72754@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Algo raro está pasando en la ciudad\, y los rumores corren m
@@ -1909,7 +1909,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CTM 2027: Eröffnungskonzert — Berlin
 DTSTART;TZID="UTC+01:00":20270122T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2bac035f1e15bc4e99f79244615d@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,\n                \n                 
     Konzert\,Berlin\,Germany
@@ -1928,7 +1928,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Imagining the Risk — Barcelona
 DTSTART;TZID="UTC+01:00":20270123T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:48db4c6aa9fc3906896fcf171230@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Workshop on rewriting texts about nuclear risk\, with Mariona 
@@ -1945,7 +1945,7 @@ BEGIN:VEVENT
 SUMMARY:Ronda de libros — Madrid
 DTSTART;TZID="UTC+01:00":20270123T140000
 DTEND;TZID="UTC+01:00":20270314T140000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8e58520b47f0f2dcc37126b30c6a@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:A lo largo de cada sesión compartimos lecturas especialmente 
@@ -1970,7 +1970,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CTM 2027: In Listening — Berlin
 DTSTART;TZID="UTC+01:00":20270123T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f15dfd11fc117754c2bf6160a046@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,\n                \n                 
     Konzert\,Berlin\,Germany
@@ -1990,7 +1990,7 @@ BEGIN:VEVENT
 SUMMARY:Jugamos a ser… — Madrid
 DTSTART;TZID="UTC+01:00":20270123T190000
 DTEND;TZID="UTC+01:00":20270314T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:674a91e72c3ca1f81b59bc9b2625@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Sesión de cuentos\, dramatización y creación en familia. A 
@@ -2016,7 +2016,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270123T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ff4cf4b46bd1e1d2170948443853@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2033,7 +2033,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CTM 2027: Colliding — Berlin
 DTSTART;TZID="UTC+01:00":20270123T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:93866cfc18806d508d000f883768@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,\n                \n                 
     Konzert\,Berlin\,Germany
@@ -2052,7 +2052,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CTM 2027: Echoing — Berlin
 DTSTART;TZID="UTC+01:00":20270124T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a574b3f394bf7c3dc74d1f3f37af@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -2072,7 +2072,7 @@ SUMMARY:Investigactiva: Especial SUPERCONSTRUCCIONES Y NATURALEZA — Madr
  id
 DTSTART;TZID="UTC+01:00":20270124T190000
 DTEND;TZID="UTC+01:00":20270314T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:80d210fa72ba103bfac1acee0a27@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Espacio de ciencia orientado a niñas y niños de 2 a 8 años
@@ -2098,7 +2098,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270124T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3ecfcd9206ce72729a1f1bb7cae8@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2115,7 +2115,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Designing an Economy to Combat Inequalities — Barcelona
 DTSTART;TZID="UTC+01:00":20270125T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d69f903bad9e9a9cae1c227cc1c8@global-arts-culture
 CATEGORIES:Arts & Culture\,Education\,Barcelona\,Spain
 DESCRIPTION:A morning with Jayati Ghosh\nCategory: Education\nOriginal lis
@@ -2132,7 +2132,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Odissea — Barcelona
 DTSTART;TZID="UTC+01:00":20270125T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:56a66d9add4f5e63778e39ddebf9@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura del clàssic per excel·lència\nCategory: Courses and
@@ -2149,7 +2149,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270125T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:029e6baf3c70ddc21bb4a201da5a@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2166,7 +2166,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270126T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5cc21b46bc939573ebe29887b42f@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -2183,7 +2183,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270126T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a58821a8cb917723ab0133ab8daa@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2200,7 +2200,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Guided tour: "The Atomic Age" — Barcelona
 DTSTART;TZID="UTC+01:00":20270127T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:288c85334428c56dea473b23dc64@global-arts-culture
 CATEGORIES:Arts & Culture\,Amics CCCB\,Barcelona\,Spain
 DESCRIPTION:Exclusive activity for Amics CCCB\nCategory: Amics CCCB\nOrigi
@@ -2216,7 +2216,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+01:00":20270127T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c01c606e720295175df75ad20c9d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -2232,7 +2232,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. V. Foix\, faroner de l’Eterna Permanència — Barcelona
 DTSTART;TZID="UTC+01:00":20270127T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ef577790da48535eb0f1c972b3d2@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Category: Courses and workshops\nOriginal listing: https://www
@@ -2248,7 +2248,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270127T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:54d54c550bd0ea7d729c48144d73@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2266,7 +2266,7 @@ BEGIN:VEVENT
 SUMMARY:ICA Book Club   How to Make a Woman by Marie Darrieussecq — Lond
  on
 DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d01586fcdb47497b5938b169f439@global-arts-culture
 CATEGORIES:Arts & Culture\,Bookshop\,London\,United Kingdom
 DESCRIPTION:A discussion of the French author's latest novel.\nCategory: B
@@ -2280,7 +2280,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:transmediale 2027: RFC 40 groundstates — Berlin
 DTSTART;TZID="UTC+01:00":20270128T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ff1dce37e8a893436a54dd993cd5@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -2299,7 +2299,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Günther Anders: ètica i catàstrofe — Barcelona
 DTSTART;TZID="UTC+01:00":20270128T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:caa7260be8ab60d1a807dc175fa8@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Fars\nCategory: Courses and workshops\nOriginal listing: https
@@ -2314,7 +2314,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Technological Totalitarianism — Barcelona
 DTSTART;TZID="UTC+01:00":20270128T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:020b93b8f125d2fa8b8a5a06c7ce@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Elke Schwarz and Marta Peirano\nCategory: Debates\nOriginal li
@@ -2330,7 +2330,7 @@ BEGIN:VEVENT
 SUMMARY:"She Shoots Her Colors All Around". Viktoria Schmid’s Films and 
  Companions — Barcelona
 DTSTART;TZID="UTC+01:00":20270128T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a29144e1a47b3ca8ad19b0285249@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Viktoria Schmid in attendance\nCategory: Audiovisuals\nOrigina
@@ -2348,7 +2348,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270128T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ab8eda0a1d412afc8bf7a1b99e88@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2365,7 +2365,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:transmediale 2027: RFC 40 groundstates — Berlin
 DTSTART;TZID="UTC+01:00":20270129T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:7e53ff34eaf431b686f5b0fea73c@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -2385,7 +2385,7 @@ BEGIN:VEVENT
 SUMMARY:"She Shoots Her Colors All Around". Viktoria Schmid’s Films and 
  Companions — Barcelona
 DTSTART;TZID="UTC+01:00":20270129T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:00fbabcf39a73ec9f7ead8faab76@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Viktoria Schmid in attendance\nCategory: Audiovisuals\nOrigina
@@ -2403,7 +2403,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270129T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:63cbb168042410c51280e4f775c6@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2421,7 +2421,7 @@ BEGIN:VEVENT
 SUMMARY:ELEVA- Madrid — Madrid
 DTSTART;TZID="UTC+01:00":20270130T000000
 DTEND;TZID="UTC+02:00":20270627T235959
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:17a420940b267a04c047ca2aca34@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:La lectura en voz alta es buena para el alma\, no toma mucho e
@@ -2446,7 +2446,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:transmediale 2027: RFC 40 groundstates — Berlin
 DTSTART;TZID="UTC+01:00":20270130T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:28f0e6237cabf7675b5b11598302@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -2465,7 +2465,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:«The Atomic Age» with Catalan Sign Language (LSC) — Barcelona
 DTSTART;TZID="UTC+01:00":20270130T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6cfc958bf0c50ba8a7f578ed7852@global-arts-culture
 CATEGORIES:Arts & Culture\,Accessible + Visits\,Barcelona\,Spain
 DESCRIPTION:Adapted guided tour\nCategory: Accessible + Visits\nOriginal l
@@ -2483,7 +2483,7 @@ BEGIN:VEVENT
 SUMMARY:Animales de Leyenda: La tortuga que sostenía el mundo — Madrid
 DTSTART;TZID="UTC+01:00":20270130T140000
 DTEND;TZID="UTC+01:00":20270130T140000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1d97fed856305475dd6d90abf997@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Entre historias\, materiales y texturas\, pequeños y mayores 
@@ -2504,7 +2504,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270130T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b31ec51c6c5d969ac6d8dcb36e16@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2522,7 +2522,7 @@ BEGIN:VEVENT
 SUMMARY:Misterios inmersivos — Madrid
 DTSTART;TZID="UTC+01:00":20270130T200000
 DTEND;TZID="UTC+01:00":20270306T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4bdf3b1e91f36c1c2b4025b610a2@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Una hora para meterse dentro de una historia al más puro esti
@@ -2548,7 +2548,7 @@ BEGIN:VEVENT
 SUMMARY:Visitas dialogadas para familias — Madrid
 DTSTART;TZID="UTC+01:00":20270131T000000
 DTEND;TZID="UTC+02:00":20270630T235959
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a9da008b2989d207ee77b5261ce6@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:¿Te imaginas cómo era este lugar cuando todavía era un mata
@@ -2573,7 +2573,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:transmediale 2027: RFC 40 groundstates — Berlin
 DTSTART;TZID="UTC+01:00":20270131T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d43fdb78b640e473b360505ed2e4@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -2593,7 +2593,7 @@ BEGIN:VEVENT
 SUMMARY:Maps to Nowhere. Spiral Jetty and Other Imagined Landscapes — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270131T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d9c22d43a4e540101d674193daac@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2611,7 +2611,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270131T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e1305ed76f1944c6aa22a58f3973@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2628,7 +2628,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Odissea — Barcelona
 DTSTART;TZID="UTC+01:00":20270201T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f063d7e25fe011bbd89237f16cf0@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura del clàssic per excel·lència\nCategory: Courses and
@@ -2645,7 +2645,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270201T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:35f98f07f292d5ff4b3fd2aad895@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2663,7 +2663,7 @@ BEGIN:VEVENT
 SUMMARY:"The Atomic Age" for Blind and Partially Sighted Visitors — Barc
  elona
 DTSTART;TZID="UTC+01:00":20270202T160000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2d764856357332531b684e06efe5@global-arts-culture
 CATEGORIES:Arts & Culture\,Accessible + Visits\,Barcelona\,Spain
 DESCRIPTION:Adapted guided tour\nCategory: Accessible + Visits\nOriginal l
@@ -2680,7 +2680,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270202T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:92f96f4392fa6dac642b79697e0f@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -2696,7 +2696,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Language of Power and the Nuclear Threat — Barcelona
 DTSTART;TZID="UTC+01:00":20270202T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:90c67a4836901e07a886e3137b67@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:M. Gessen\nCategory: Debates\nOriginal listing: https://www.cc
@@ -2713,7 +2713,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270202T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:46322c4f90979c281aacf8abcc06@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2730,7 +2730,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. V. Foix\, faroner de l’Eterna Permanència — Barcelona
 DTSTART;TZID="UTC+01:00":20270203T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c33a6cb68903b442d09fa14c1b2a@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Category: Courses and workshops\nOriginal listing: https://www
@@ -2745,7 +2745,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maggie O'Farrell — Barcelona
 DTSTART;TZID="UTC+01:00":20270203T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c32e583d721676c95daf22fee8d3@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:A Land Made of Stories\nCategory: Debates\nOriginal listing: h
@@ -2761,7 +2761,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270203T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:02c95df5ab07eafde851f97bb08c@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2778,7 +2778,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eerie Enterprise (upsammy & Piezo) + Jeena — Berlin
 DTSTART;TZID="UTC+01:00":20270203T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0a91a03afaf45057457cc63bb6dd@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -2796,7 +2796,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Günther Anders: ètica i catàstrofe — Barcelona
 DTSTART;TZID="UTC+01:00":20270204T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:69903067b9c0158278f2514bfabe@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Fars\nCategory: Courses and workshops\nOriginal listing: https
@@ -2812,7 +2812,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270204T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e0894788209adf451405cd937f2d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2829,7 +2829,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Up and Down: The Cinema of Ernie Gehr — Barcelona
 DTSTART;TZID="UTC+01:00":20270204T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b7d199527c4d61fdf29b5a2495eb@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2846,7 +2846,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270205T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:477a46bf97f66675daf6b28f1e8c@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2863,7 +2863,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+01:00":20270206T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:dca70aff800ec6442eb5d8bd12d7@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -2880,7 +2880,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270206T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f227bc635bb6b9320af8df0bd116@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2897,7 +2897,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sophia Stel – Zusatzshow II — Berlin
 DTSTART;TZID="UTC+01:00":20270206T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ac4856af6355f214d630a16cad7e@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -2916,7 +2916,7 @@ BEGIN:VEVENT
 SUMMARY:Música para sentir y compartir en familia — Madrid
 DTSTART;TZID="UTC+01:00":20270207T140000
 DTEND;TZID="UTC+01:00":20270207T140000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:30ffb6573e1927a01654002c7984@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Un taller en el que no solo escuchamos también participamos.I
@@ -2933,7 +2933,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Affective Matters. Three Films by Gunvor Nelson — Barcelona
 DTSTART;TZID="UTC+01:00":20270207T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6d9ef827f894db951aa14b9c063e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2950,7 +2950,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270207T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f51145c919b4ff7e06eaa6b5923d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -2967,7 +2967,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Odissea — Barcelona
 DTSTART;TZID="UTC+01:00":20270208T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:873be563dccfc4f64e6206dbefa7@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura del clàssic per excel·lència\nCategory: Courses and
@@ -2984,7 +2984,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270208T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:59f39c3ff388c3a0e20b7a41a668@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3001,7 +3001,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sophia Stel – Zusatzshow I – ausverkauft — Berlin
 DTSTART;TZID="UTC+01:00":20270208T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:17247264c33b43e17f81d773a4af@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -3018,7 +3018,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270209T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:aff4031352e3a164cc77c4b0f92e@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -3034,7 +3034,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nuclear Weapons: An Infinite Insecurity — Barcelona
 DTSTART;TZID="UTC+01:00":20270209T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a867401f7356842961925c573817@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Benoît Pelopidas and Jordi Armadans\nCategory: Debates\nOrigi
@@ -3052,7 +3052,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270209T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b0fef1dd5c08ded5c8d4e95522f6@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3069,7 +3069,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sophia Stel – ausverkauft — Berlin
 DTSTART;TZID="UTC+01:00":20270209T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4f1bff1f28fc9e48e99e0880015c@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -3086,7 +3086,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. V. Foix\, faroner de l’Eterna Permanència — Barcelona
 DTSTART;TZID="UTC+01:00":20270210T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:25aac02e0c76b1bf825f30d74a9f@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Category: Courses and workshops\nOriginal listing: https://www
@@ -3102,7 +3102,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270210T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c2ef9a855b97abe74f8a241646c0@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3119,7 +3119,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Günther Anders: ètica i catàstrofe — Barcelona
 DTSTART;TZID="UTC+01:00":20270211T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ede39208d6059f9d7c69b81d9d6d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Fars\nCategory: Courses and workshops\nOriginal listing: https
@@ -3135,7 +3135,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270211T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:647258e02bcf3083f7a171de5c8e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3153,7 +3153,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270212T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3b6eec86df81d70eca92b8fa173d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3170,7 +3170,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shelter — Barcelona
 DTSTART;TZID="UTC+01:00":20270213T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e281b4bf40bd61e513fdf1180473@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Workshop to design and build a safe space\, with Serrucho\nCat
@@ -3187,7 +3187,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270213T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b24c03111fa8f9efff2318b6360d@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3205,7 +3205,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270214T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:623a869e2d087cbd67b36e89f7b2@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3222,7 +3222,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+01:00":20270215T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ce153d416ba8dbf567a911d004ae@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -3239,7 +3239,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+01:00":20270215T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:38442f98cb1dd7e02b7dc2b7ff95@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -3257,7 +3257,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270215T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:931c89fcaea21707e3cd6f418ab3@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3274,7 +3274,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270216T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1760002db7e1b821c8de0c625c93@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -3291,7 +3291,7 @@ BEGIN:VEVENT
 SUMMARY:Nuclear Promises: from Fusion to Modular Fission Reactors — Barc
  elona
 DTSTART;TZID="UTC+01:00":20270216T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:57c00d29f7b6e156c128111f33e0@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Carlos Hidalgo i Markku Lehtonen\nCategory: Debates\nOriginal 
@@ -3309,7 +3309,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270216T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:863c0d2fd14ad0f2cbbae861e6f9@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3326,7 +3326,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Swann’s Way"\, by Marcel Proust — Barcelona
 DTSTART;TZID="UTC+01:00":20270217T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3b8552c7178d60416704e828fc1d@global-arts-culture
 CATEGORIES:Arts & Culture\,Amics CCCB\,Barcelona\,Spain
 DESCRIPTION:Exclusive reading club for Amics CCCB\nCategory: Amics CCCB\nO
@@ -3342,7 +3342,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. V. Foix\, faroner de l’Eterna Permanència — Barcelona
 DTSTART;TZID="UTC+01:00":20270217T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4141017e06ee1dd018bd030b4e70@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Category: Courses and workshops\nOriginal listing: https://www
@@ -3358,7 +3358,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270217T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3a97ce2bec99cb0a774a78bf22e7@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3375,7 +3375,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El contracte sexual\, de Carole Pateman — Barcelona
 DTSTART;TZID="UTC+01:00":20270218T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:7b2504b74be2f8ac52c9fb69f21f@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Llegir filosofia\, 8\nCategory: Courses and workshops\nOrigina
@@ -3392,7 +3392,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El contracte sexual\, de Carole Pateman — Barcelona
 DTSTART;TZID="UTC+01:00":20270218T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e0ca35535d301e23552e3f55aa41@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Llegir filosofia\, 8\nCategory: Courses and workshops\nOrigina
@@ -3408,7 +3408,7 @@ BEGIN:VEVENT
 SUMMARY:The Multiple Forms of the Unknown. The Cinema of James Otis — Ba
  rcelona
 DTSTART;TZID="UTC+01:00":20270218T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e6612ad237a56111e3ce891267d2@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:James Otis in attendance\nCategory: Audiovisuals\nOriginal lis
@@ -3425,7 +3425,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maria Baptist pres. Music for the Now — Berlin
 DTSTART;TZID="UTC+01:00":20270219T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:16a04e2a13138bdb852eb2cdc2d3@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -3443,7 +3443,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Where Does Electricity Come from? — Barcelona
 DTSTART;TZID="UTC+01:00":20270220T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:419463c810df992360f560e02b7d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops + Family\,Barcelona\,Spai
  n
@@ -3461,7 +3461,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Cult — Barcelona
 DTSTART;TZID="UTC+01:00":20270220T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a4c871d1df887b454413866f32df@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates + Scene\,Barcelona\,Spain
 DESCRIPTION:A Ceremony of the Political Fiction Crisis Cabinet\nCategory: 
@@ -3478,7 +3478,7 @@ BEGIN:VEVENT
 SUMMARY:Rise and Fall of the Emerald City. Mahagonny\, by Harry Smith — 
  Barcelona
 DTSTART;TZID="UTC+01:00":20270221T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:eba7cf4dd3ac334e48c07491be40@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3495,7 +3495,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The energy that moves the  world — Barcelona
 DTSTART;TZID="UTC+01:00":20270222T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c548451ba0cb60ac9d3890b144a3@global-arts-culture
 CATEGORIES:Arts & Culture\,Education\,Barcelona\,Spain
 DESCRIPTION:A morning with Mar Reguant\nCategory: Education\nOriginal list
@@ -3510,7 +3510,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beure — Barcelona
 DTSTART;TZID="UTC+01:00":20270222T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b19d1035ea9dc320b232fd8d44c4@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lèxic quotidià de filosofia\, 7\nCategory: Courses and works
@@ -3525,7 +3525,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El segle XVIII — Barcelona
 DTSTART;TZID="UTC+01:00":20270223T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c48126cadc2ae2219bf75320d24b@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:La tradició clàssica en la cultura occidental\, 4\nCategory:
@@ -3541,7 +3541,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:What Gets Left Behind: Waste and Energy Promises — Barcelona
 DTSTART;TZID="UTC+01:00":20270223T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2a182086c33d6a62527528ef1032@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Gabrielle Hecht\nCategory: Debates\nOriginal listing: https://
@@ -3558,7 +3558,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+01:00":20270224T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:877c664148612ed7149891948436@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -3574,7 +3574,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270224T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:cd15d3017aa9579e3e9a0adb8e9d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -3590,7 +3590,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270224T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b3355889d353ff67aac37fa55ed9@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -3606,7 +3606,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Helena Deland + Le Ren — Berlin
 DTSTART;TZID="UTC+01:00":20270224T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2fe0e4c05071d204dd73be6e57c0@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -3623,7 +3623,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Günther Anders: ètica i catàstrofe — Barcelona
 DTSTART;TZID="UTC+01:00":20270225T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:209648cb6ece5fe5e5e62557da1e@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Fars\nCategory: Courses and workshops\nOriginal listing: https
@@ -3639,7 +3639,7 @@ BEGIN:VEVENT
 SUMMARY:Forms of Love. The Cinema of Maria Lang and Ute Aurand — Barcelo
  na
 DTSTART;TZID="UTC+01:00":20270225T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4e2dc8af8ec166077675398c5865@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Ute Aurand in attendance\nCategory: Audiovisuals\nOriginal lis
@@ -3656,7 +3656,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+01:00":20270227T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:521c74918881ce2cf9d277ac010c@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -3673,7 +3673,7 @@ BEGIN:VEVENT
 SUMMARY:Animales de Leyenda: El dragón que traía la lluvia — Madrid
 DTSTART;TZID="UTC+01:00":20270227T140000
 DTEND;TZID="UTC+01:00":20270227T140000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9e9956e559305e4aceb3ee1bc903@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Entre historias\, papeles de colores y formas sorprendentes\, 
@@ -3693,7 +3693,7 @@ BEGIN:VEVENT
 SUMMARY:The Rhythm of My Films Is the Rhythm of My Blood: The Cinema-Diary
   of Teo Hernández — Barcelona
 DTSTART;TZID="UTC+01:00":20270228T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:cb4c0ff94ebdd178245fd75b73db@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Category: Audiovisuals\nOriginal listing: https://www.cccb.org
@@ -3710,7 +3710,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beure — Barcelona
 DTSTART;TZID="UTC+01:00":20270301T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:12e9eccad53eb26cbfaa5bcfbe88@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lèxic quotidià de filosofia\, 7\nCategory: Courses and works
@@ -3725,7 +3725,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Joe Sacco and Revista 5W — Barcelona
 DTSTART;TZID="UTC+01:00":20270302T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8639be8d5a9af185275f10ae0310@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Journalism in a World in Crisis\nCategory: Debates\nOriginal l
@@ -3740,7 +3740,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+01:00":20270302T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0b2928292c0fc2ff5786e823247b@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -3755,7 +3755,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+01:00":20270302T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:017ed61a89366eaa0c0dbc4b573b@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -3771,7 +3771,7 @@ BEGIN:VEVENT
 SUMMARY:Journalism in Vignettes: Comic Books to Understand the World — B
  arcelona
 DTSTART;TZID="UTC+01:00":20270303T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:62e5ec71c675a46f56ed8ef9186c@global-arts-culture
 CATEGORIES:Arts & Culture\,\,Barcelona\,Spain
 DESCRIPTION:A morning with Joe Sacco\nCategory: \nOriginal listing: https:
@@ -3788,7 +3788,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270303T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:eb8f64baae5b8bafe7315bce0a50@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -3804,7 +3804,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270303T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:31e2220ae0c4476ed5fb075c67e4@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -3820,7 +3820,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270305T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8c92bbb550170b6d8a36229a327e@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -3838,7 +3838,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A History of the Atom — Barcelona
 DTSTART;TZID="UTC+01:00":20270305T120000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c589d9c19ed8e1b6667ba289fccd@global-arts-culture
 CATEGORIES:Arts & Culture\,Education\,Barcelona\,Spain
 DESCRIPTION:Nuclear Physics and Contemporary Music\nCategory: Education\nO
@@ -3854,7 +3854,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Resonances — Barcelona
 DTSTART;TZID="UTC+01:00":20270305T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:bb6e9f8c3309e9d23eae07f1eb1c@global-arts-culture
 CATEGORIES:Arts & Culture\,Music + Debates + Scene\,Barcelona\,Spain
 DESCRIPTION:A Performative Talk that Connects Nuclear Physics with Music\n
@@ -3870,7 +3870,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HAINBACH presents VIVE — Berlin
 DTSTART;TZID="UTC+01:00":20270305T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3875da7c5c67fcd5ac4d3a71c3bc@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -3888,7 +3888,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270306T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:21f067529efcce2e019ae5217148@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -3906,7 +3906,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mapping the Intractable — Barcelona
 DTSTART;TZID="UTC+01:00":20270306T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:3740708776097eff0a2eeef5f5e5@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Workshop to create ways of representing atomic energy\, with A
@@ -3922,7 +3922,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270307T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4ce6c606dbfc66d888c421dcb833@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -3941,7 +3941,7 @@ BEGIN:VEVENT
 SUMMARY:Cuentos cantados\, sonados e interpretados — Madrid
 DTSTART;TZID="UTC+01:00":20270307T140000
 DTEND;TZID="UTC+01:00":20270307T140000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1257ff1f742afb0bb03c1c58acd3@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Un concierto participativo basado en diferentes cuentos de ant
@@ -3961,7 +3961,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270308T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ffdb1d5cb9d51a765c3ceb303ed5@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -3979,7 +3979,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Beure — Barcelona
 DTSTART;TZID="UTC+01:00":20270308T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:eb16326a251519d113593adf6135@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lèxic quotidià de filosofia\, 7\nCategory: Courses and works
@@ -3994,7 +3994,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270309T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1449a875497ca13a4c3fe136612e@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4012,7 +4012,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+01:00":20270309T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e566d57abb64f64bf2eb984d9703@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4027,7 +4027,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+01:00":20270309T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b9cab4e0dd598b278d1c964f814f@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4042,7 +4042,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270310T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:014b9c676efa94bbcdadd4bf36ed@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4061,7 +4061,7 @@ BEGIN:VEVENT
 SUMMARY:"The Atomic Age" for Blind and Partially Sighted Visitors — Barc
  elona
 DTSTART;TZID="UTC+01:00":20270310T160000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1a1a451c506f47aef6238757d16f@global-arts-culture
 CATEGORIES:Arts & Culture\,Accessible + Visits\,Barcelona\,Spain
 DESCRIPTION:Adapted guided tour\nCategory: Accessible + Visits\nOriginal l
@@ -4078,7 +4078,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270310T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ec79237cd37dc37f257a556c0c0d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -4094,7 +4094,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270310T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b7f19d3bb1eb972107b73ff86529@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -4110,7 +4110,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270311T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b3a953e4a5df369a1af10c1aed9d@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4128,7 +4128,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270312T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:81cff72e2bf753762b062517b4fa@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4146,7 +4146,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270313T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f61a6cdf8e8467b543e098730e9a@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4164,7 +4164,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+01:00":20270313T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:16b8dd98ec55d054e7e62b1fe51e@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -4180,7 +4180,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:«The Atomic Age» with Catalan Sign Language (LSC) — Barcelona
 DTSTART;TZID="UTC+01:00":20270313T170000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:415201d6db6cb59806655a6d6909@global-arts-culture
 CATEGORIES:Arts & Culture\,Accessible + Visits\,Barcelona\,Spain
 DESCRIPTION:Adapted guided tour\nCategory: Accessible + Visits\nOriginal l
@@ -4197,7 +4197,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270314T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:767c7771af41bb84380a72e0bdd0@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4215,7 +4215,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270315T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a98573468a277c8a8b9b079eb674@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4233,7 +4233,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+01:00":20270315T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b0a04851f05277022c9b70d3beed@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -4250,7 +4250,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+01:00":20270315T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0e1f7d4cacab54e0712affcd81f8@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -4267,7 +4267,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270316T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:7c87234d0b99172aabd13156ae18@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4285,7 +4285,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+01:00":20270316T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1b25178d1a36433110962076ceb8@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4300,7 +4300,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+01:00":20270316T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e153a34de8914f5218c760bbcd8c@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4315,7 +4315,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270317T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:4ffe3813c4f81e6e37e4718da28f@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4333,7 +4333,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Strangers on a Train"\, by Patricia Highsmith — Barcelona
 DTSTART;TZID="UTC+01:00":20270317T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9dae8468c3bd39217921371dec5c@global-arts-culture
 CATEGORIES:Arts & Culture\,Amics CCCB\,Barcelona\,Spain
 DESCRIPTION:Exclusive reading club for Amics CCCB\nCategory: Amics CCCB\nO
@@ -4350,7 +4350,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270317T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ef2efd3f4bf7997ac64480750ea6@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -4366,7 +4366,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Per un humanisme radical — Barcelona
 DTSTART;TZID="UTC+01:00":20270317T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ea42718883fd70af632643bafb29@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:El llegat d’Ivan Illich\nCategory: Courses and workshops\nOr
@@ -4382,7 +4382,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Omar Raafat — Berlin
 DTSTART;TZID="UTC+01:00":20270317T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8bdefd9966b29e37b39a614dfcb3@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4399,7 +4399,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270318T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5b3a8237e16f127ca78b16c5bf00@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4418,7 +4418,7 @@ BEGIN:VEVENT
 SUMMARY:A Justice System that Protects the Rights of Future Generations 
  — Barcelona
 DTSTART;TZID="UTC+01:00":20270318T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b29c90f1e4535d3e530bc4ad9d1f@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Philippe Sands\nCategory: Debates\nOriginal listing: https://w
@@ -4435,7 +4435,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El contracte sexual\, de Carole Pateman — Barcelona
 DTSTART;TZID="UTC+01:00":20270318T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8cf4ff80da60ab8e0e02e4ab4954@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Llegir filosofia\, 8\nCategory: Courses and workshops\nOrigina
@@ -4452,7 +4452,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El contracte sexual\, de Carole Pateman — Barcelona
 DTSTART;TZID="UTC+01:00":20270318T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9037c58154d7b2b2bfcb2464d24d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Llegir filosofia\, 8\nCategory: Courses and workshops\nOrigina
@@ -4467,7 +4467,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270319T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:42f84c7ff016139b759c492c9761@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4485,7 +4485,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270320T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6488e5252e3b83af3284fb9800b9@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4504,7 +4504,7 @@ BEGIN:VEVENT
 SUMMARY:Animales de Leyenda: El secreto de las orcas — Madrid
 DTSTART;TZID="UTC+01:00":20270320T140000
 DTEND;TZID="UTC+01:00":20270320T140000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:350bd77a50f3b801872a2396fd7b@global-arts-culture
 CATEGORIES:Arts & Culture\,Multidisciplinary\,Madrid\,Spain
 DESCRIPTION:Inspirándonos en las manifestaciones artísticas de los puebl
@@ -4524,7 +4524,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270321T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:7d1106e0c03439b59c9c42c43a42@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4542,7 +4542,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270322T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c6416253b8b7fe18bb6238dc81d1@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4560,7 +4560,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270323T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:44914b7163d6c69788a1cd78ef2b@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4578,7 +4578,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270324T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8a096f8cae66458f5c7896d82665@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4596,7 +4596,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tony Njoku — Berlin
 DTSTART;TZID="UTC+01:00":20270324T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2429090ee7a2d790bd0f7066798c@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4613,7 +4613,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270325T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ea5fc38336983c8b371f9af0d650@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4631,7 +4631,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270326T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2273ecce874b44e3a6807df8f0c7@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4649,7 +4649,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270327T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:49da596ac62cf3b30be853417d45@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4667,7 +4667,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+01:00":20270328T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:acfe851c2a464f1a260cbb3d9768@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4685,7 +4685,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Suspense of Spaces – Nina Fischer & Maroan el Sani — Berlin
 DTSTART;TZID="UTC+02:00":20270329T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9010fd97d13ee8d1b6fa4e58ba72@global-arts-culture
 CATEGORIES:Arts & Culture\,Ausstellung\,Berlin\,Germany
 DESCRIPTION:Category: Ausstellung\nOriginal listing: https://www.silent-gr
@@ -4703,7 +4703,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270330T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6f7924871daa588856bcfd6ba562@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4718,7 +4718,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270330T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:9f8fe15db985217d3308520d7513@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4733,7 +4733,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+02:00":20270331T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:f3019e8637079ca9997121dac493@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -4749,7 +4749,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:How Can We Warn the Future? — Barcelona
 DTSTART;TZID="UTC+02:00":20270403T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b4d3567c7f220583f1b01a61878d@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Workshop to design warning systems for the future\, with Anna 
@@ -4766,7 +4766,7 @@ BEGIN:VEVENT
 SUMMARY:Sound Metaphors pres. Alva Noto + William Basinski + Marta Salogni
   + Nhat-Vũ Đang — Berlin
 DTSTART;TZID="UTC+02:00":20270403T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b6d9b8605192ed0fdcde5038e8d4@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4785,7 +4785,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Vernon Spring — Berlin
 DTSTART;TZID="UTC+02:00":20270405T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:07a9d5fe5529954a2eef4e25aa04@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4803,7 +4803,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270406T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c6089fe1bab374555c1e5a948b30@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4818,7 +4818,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270406T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:20519ecaea9a00fc75a9bf36bab8@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4833,7 +4833,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Kilimanjaro Darkjazz Ensemble — Berlin
 DTSTART;TZID="UTC+02:00":20270406T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:05ab62e1089ae9bf8cc161f18a7b@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4851,7 +4851,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+02:00":20270410T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5b9e06f8bcfb83ad3fc4c1213443@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -4867,7 +4867,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:«The Atomic Age» with Catalan Sign Language (LSC) — Barcelona
 DTSTART;TZID="UTC+02:00":20270410T170000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ecf215b5ef2d6f3aa503fb03e534@global-arts-culture
 CATEGORIES:Arts & Culture\,Accessible + Visits\,Barcelona\,Spain
 DESCRIPTION:Adapted guided tour\nCategory: Accessible + Visits\nOriginal l
@@ -4884,7 +4884,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+02:00":20270412T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:c87ebfe1d7280cf5ec7d600903d7@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -4901,7 +4901,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+02:00":20270412T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5644b8fb6cd66b8218cb31029041@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -4918,7 +4918,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Danielle Ponder — Berlin
 DTSTART;TZID="UTC+02:00":20270412T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2a15288b17f5fcac69926970053d@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4936,7 +4936,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270413T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ec7460b9ac3d3626c271979fe925@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4951,7 +4951,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270413T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5a57c3fb9e436dcbffbc334f5ccc@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -4966,7 +4966,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mabe Fratti & Bill Orcutt — Berlin
 DTSTART;TZID="UTC+02:00":20270413T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2762c1f00de1a2cbe090da25ad7c@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -4984,7 +4984,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nuclear Japan: A Musical Journey — Barcelona
 DTSTART;TZID="UTC+02:00":20270415T190000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1080117ee427dec42601c18a88bc@global-arts-culture
 CATEGORIES:Arts & Culture\,Music\,Barcelona\,Spain
 DESCRIPTION:A collective listening session\, with Pierre Antoine\nCategory
@@ -5000,7 +5000,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270420T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:cdadd7c2b7036453927fcaa8d70c@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5015,7 +5015,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270420T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a26e74aadab984a2514717ca3bf4@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5030,7 +5030,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Making the Invisible Visible — Barcelona
 DTSTART;TZID="UTC+02:00":20270424T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:72bc21a0a7a61685ed0bb485ce59@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops + Family\,Barcelona\,Spai
  n
@@ -5047,7 +5047,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ryley Walker pres. Darkening the Glass — Berlin
 DTSTART;TZID="UTC+02:00":20270424T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d04033da03b7a83ab13b337b1bdb@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -5065,7 +5065,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Diles Que No Me Maten — Berlin
 DTSTART;TZID="UTC+02:00":20270426T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8378fcf6b91c650d223e72ab36cd@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
@@ -5083,7 +5083,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270427T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5c2a31cd7ac7a89f760fb359decf@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5098,7 +5098,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270427T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:89b209ca50a71cc158ee7d0874ba@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5113,7 +5113,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+02:00":20270428T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:294e3b3d775896328340b8498d04@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -5130,7 +5130,7 @@ BEGIN:VEVENT
 SUMMARY:"The Atomic Age" for Blind and Partially Sighted Visitors — Barc
  elona
 DTSTART;TZID="UTC+02:00":20270429T160000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:d6819f32eb8be04b620203966c59@global-arts-culture
 CATEGORIES:Arts & Culture\,Accessible + Visits\,Barcelona\,Spain
 DESCRIPTION:Adapted guided tour\nCategory: Accessible + Visits\nOriginal l
@@ -5148,7 +5148,7 @@ BEGIN:VEVENT
 SUMMARY:Thinking after the Atom: Artistic Vocabularies for the Nuclear Age
   — Barcelona
 DTSTART;TZID="UTC+02:00":20270503T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e0cfad1fec608c0b37416681b751@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Seminar with Maria PTQK\nCategory: Debates\nOriginal listing: 
@@ -5165,7 +5165,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270504T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:31227c36f528c15253d70f04ff7e@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5180,7 +5180,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270504T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:0e1ba5b10618f541a30898e0b194@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5196,7 +5196,7 @@ BEGIN:VEVENT
 SUMMARY:A MAZE. / Berlin 2027 – 16th International Games and Playful Med
  ia Festival — Berlin
 DTSTART;TZID="UTC+02:00":20270505T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:fb0265cb2ad1c3c8df8d94be0d26@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -5217,7 +5217,7 @@ BEGIN:VEVENT
 SUMMARY:A MAZE. / Berlin 2027 – 16th International Games and Playful Med
  ia Festival — Berlin
 DTSTART;TZID="UTC+02:00":20270506T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e2ecf8031b7574af2566f343d577@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -5238,7 +5238,7 @@ BEGIN:VEVENT
 SUMMARY:A MAZE. / Berlin 2027 – 16th International Games and Playful Med
  ia Festival — Berlin
 DTSTART;TZID="UTC+02:00":20270507T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:cae14aaa6765229e96119e10d4ce@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -5259,7 +5259,7 @@ BEGIN:VEVENT
 SUMMARY:A MAZE. / Berlin 2027 – 16th International Games and Playful Med
  ia Festival — Berlin
 DTSTART;TZID="UTC+02:00":20270508T000000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:85755aef303de6536dbad4156c2f@global-arts-culture
 CATEGORIES:Arts & Culture\,Festival\,Berlin\,Germany
 DESCRIPTION:Category: Festival\nOriginal listing: https://www.silent-green
@@ -5279,7 +5279,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atomic Debate — Barcelona
 DTSTART;TZID="UTC+02:00":20270508T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:8a6404929e0e6f1b655398bf31e2@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:An open space to discuss one of the great technological and sc
@@ -5295,7 +5295,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270511T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:ae98c8aecb618f14468423932f45@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5310,7 +5310,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270511T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a87fab4da9de742693491314bd7c@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5325,7 +5325,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thermal Prints — Barcelona
 DTSTART;TZID="UTC+02:00":20270515T110000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6fd5a49f3060e8ceb8229b71ebd3@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Thermal visualization workshop and creation of a collective at
@@ -5341,7 +5341,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270518T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1834d878d2695214944ec378c7c9@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5356,7 +5356,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270518T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:6238c26dbee6c8a99c75750a06a8@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5371,7 +5371,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+02:00":20270524T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:2f15fffdbcf108f76377782851e5@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -5388,7 +5388,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+02:00":20270524T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:1654551d65e9f51b7012d998d43f@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -5405,7 +5405,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270525T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:b133d45df1ee62568b7f65876b67@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5420,7 +5420,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La novel·la de no-ficció — Barcelona
 DTSTART;TZID="UTC+02:00":20270525T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:076a6fcff8a11b7e2491e12e8ca3@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:L'art de la novel·la\nCategory: Courses and workshops\nOrigin
@@ -5435,7 +5435,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rosi Braidotti — Barcelona
 DTSTART;TZID="UTC+02:00":20270525T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:32f3ca748a5b935cf6f5d33d1148@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:Category: Debates\nOriginal listing: https://www.cccb.org/en/w
@@ -5450,7 +5450,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+02:00":20270526T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:497200ee347f98496a5fcb925522@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -5466,7 +5466,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Olga Tokarczuk — Barcelona
 DTSTART;TZID="UTC+02:00":20270527T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:5c940f749255ab6ee666908c1ee8@global-arts-culture
 CATEGORIES:Arts & Culture\,Debates\,Barcelona\,Spain
 DESCRIPTION:The Places that Live Within Us\nCategory: Debates\nOriginal li
@@ -5481,7 +5481,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+02:00":20270621T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:956d5b596e4167bb3235e749b394@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -5498,7 +5498,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shakespeare\, l’alliberament d'allò humà — Barcelona
 DTSTART;TZID="UTC+02:00":20270621T183000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:62fd38b1b6fed17ec33a6fb066f6@global-arts-culture
 CATEGORIES:Arts & Culture\,Courses and workshops\,Barcelona\,Spain
 DESCRIPTION:Lectura i interpretació d’un clàssic\nCategory: Courses an
@@ -5515,7 +5515,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Xcèntric Film Club — Barcelona
 DTSTART;TZID="UTC+02:00":20270630T180000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:e20ced95104f0cb986f4f84c282e@global-arts-culture
 CATEGORIES:Arts & Culture\,Audiovisuals\,Barcelona\,Spain
 DESCRIPTION:Monthly film forum sessions at Xcèntric Archive\nCategory: Au
@@ -5531,7 +5531,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:untitled (halo) — Berlin
 DTSTART;TZID="UTC+02:00":20270714T200000
-DTSTAMP:20261219T051950Z
+DTSTAMP:20261219T121918Z
 UID:a7c437f9a091165587bc44814f6b@global-arts-culture
 CATEGORIES:Arts & Culture\,Konzert\,Berlin\,Germany
 DESCRIPTION:Category: Konzert\nOriginal listing: https://www.silent-green.
