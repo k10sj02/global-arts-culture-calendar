@@ -1,40 +1,6 @@
 {
-  "updated": "2026-12-21T00:46:37.024191-05:00",
+  "updated": "2026-12-21T10:33:18.073662-05:00",
   "events": {
-    "f9aa81575f43700e9295e550b5d1@global-arts-culture": {
-      "source": "poetry-project",
-      "source_id": "https://www.poetryproject.org/events/livestream-only-the-53rd-annual-new-year-s-day-marathon-2027-01-01T13:00:00-05:00",
-      "title": "LIVESTREAM ONLY The 53rd Annual New Year's Day Marathon",
-      "start": "2027-01-01T13:00:00-05:00",
-      "end": null,
-      "venue": "VIRTUAL",
-      "address": "131 E 10th St, New York, NY 10003",
-      "city": "New York",
-      "country": "United States",
-      "region": "us",
-      "category": "Reading",
-      "url": "https://www.poetryproject.org/events/livestream-only-the-53rd-annual-new-year-s-day-marathon",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "33c94d9e47cd0465326bc54d59f8@global-arts-culture": {
-      "source": "poetry-project",
-      "source_id": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon-2027-01-01T13:00:00-05:00",
-      "title": "The 53rd Annual New Year's Day Marathon",
-      "start": "2027-01-01T13:00:00-05:00",
-      "end": null,
-      "venue": "St. Mark’s Church",
-      "address": "131 E 10th St, New York, NY 10003",
-      "city": "New York",
-      "country": "United States",
-      "region": "us",
-      "category": "Reading",
-      "url": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "3a89991b8126e78dfa2ae8297820@global-arts-culture": {
       "source": "brown-arts",
       "source_id": "341444-2026-12-21T09:00:00-05:00",
@@ -270,533 +236,6 @@
       "category": "Arts & Ideas",
       "url": "https://www.chicagohumanities.org/events/attend/percival-everett/",
       "description": "The Pulitzer Prize-winning author of *James* on his newest work",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "099b39a52b79da0ba7d39c67bdc0@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02-2027-01-16 19:00:00",
-      "title": "The Day He Arrives",
-      "start": "2027-01-16T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2011",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "85cab5c2d50107b3190d6e131d8e@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01-2027-01-16 20:45:00",
-      "title": "Tale of Cinema",
-      "start": "2027-01-16T20:45:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2005",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "5e3cd460af78b010a8cb22f59fa2@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02-2027-01-22 19:00:00",
-      "title": "On the Beach at Night Alone",
-      "start": "2027-01-22T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "29ca9949b05a6dee67aab50a236b@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/introduction-2027-01-2027-01-22 21:15:00",
-      "title": "Introduction",
-      "start": "2027-01-22T21:15:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/introduction-2027-01",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2021",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2e6023b4117978373ad0bb5ccfe3@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01-2027-01-31 19:00:00",
-      "title": "Tale of Cinema",
-      "start": "2027-01-31T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2005",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3909bac5c8c8dffb555e51c9f8c6@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03-2027-02-01 19:00:00",
-      "title": "The Virgin Stripped Bare by Her Bachelors",
-      "start": "2027-02-01T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2000",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a4fdbf259ce8c3e6104b81244db2@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02-2027-02-05 19:00:00",
-      "title": "Woman Is the Future of Man",
-      "start": "2027-02-05T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2004",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e87660ba6f67b9fa5e813c457ca9@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03-2027-02-05 21:00:00",
-      "title": "Oki's Movie",
-      "start": "2027-02-05T21:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2010",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "9d73e2df13a4c77ede0de6e1b84c@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02-2027-02-07 19:00:00",
-      "title": "The Day He Arrives",
-      "start": "2027-02-07T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2011",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3d9b866b14b0e2cc4ce92e15bf5d@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02-2027-02-14 19:00:00",
-      "title": "On the Beach at Night Alone",
-      "start": "2027-02-14T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a88f851e7a0fa1f14ef5e0afaf95@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02-2027-02-21 19:00:00",
-      "title": "Woman Is the Future of Man",
-      "start": "2027-02-21T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2004",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ec4f6f24597d5d92976617daf3b8@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03-2027-02-26 19:00:00",
-      "title": "Right Now, Wrong Then",
-      "start": "2027-02-26T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2015",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6a4528c96d298a4c264e37841f2c@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03-2027-02-26 21:30:00",
-      "title": "Hotel by the River",
-      "start": "2027-02-26T21:30:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2018",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "714ce117a68747f50db4046ce893@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03-2027-02-28 19:00:00",
-      "title": "Nobody’s Daughter Haewon",
-      "start": "2027-02-28T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2010",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "58f048b01288dc33903594ca41fa@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03-2027-03-07 19:00:00",
-      "title": "Right Now, Wrong Then",
-      "start": "2027-03-07T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2015",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "86f0194b080fed15e4037bf90e45@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04-2027-03-08 19:00:00",
-      "title": "The Day After",
-      "start": "2027-03-08T19:00:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2f1248b3cade069c8e780784b8c9@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03-2027-03-12 21:15:00",
-      "title": "Nobody’s Daughter Haewon",
-      "start": "2027-03-12T21:15:00-05:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Free for HFA Members                                     Directed by Hong Sangsoo,                     2010",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "8f82bfc399ce94a13ea628460b34@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03-2027-03-14 19:00:00",
-      "title": "Oki's Movie",
-      "start": "2027-03-14T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Free for HFA Members                                     Directed by Hong Sangsoo,                     2010",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e50b43c3163135624105651eeb99@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03-2027-03-21 19:00:00",
-      "title": "Hotel by the River",
-      "start": "2027-03-21T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2018",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "418cabd8d1eb1c54e921ac1ec89b@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03-2027-03-28 19:00:00",
-      "title": "The Virgin Stripped Bare by Her Bachelors",
-      "start": "2027-03-28T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2000",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "46b868a0ebe585f4ba0e2e9cab75@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/in-water-2027-03-2027-03-29 19:00:00",
-      "title": "in water",
-      "start": "2027-03-29T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/in-water-2027-03",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2023",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d5fc5e6720ed60139366f1ef37dd@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-novelists-film-2027-04-2027-04-05 19:00:00",
-      "title": "The Novelist’s Film",
-      "start": "2027-04-05T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-novelists-film-2027-04",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2022",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "76330fe7112164b189b61856d23a@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05-2027-04-09 19:00:00",
-      "title": "Woman on the Beach",
-      "start": "2027-04-09T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2006",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f633da89a50df1d6f838db4bb37e@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04-2027-04-09 21:30:00",
-      "title": "The Day After",
-      "start": "2027-04-09T21:30:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "167d9d3a9f4039cb3bd58fec5764@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/the-day-she-returns-2027-04-2027-04-16 19:00:00",
-      "title": "The Day She Returns",
-      "start": "2027-04-16T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/the-day-she-returns-2027-04",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2026",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "930f16f2ab4e5e4cb8d0ab0834b6@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/nowhere-to-lay-my-eyes-2027-04-2027-04-17 19:00:00",
-      "title": "Nowhere to Lay My Eyes",
-      "start": "2027-04-17T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/nowhere-to-lay-my-eyes-2027-04",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2026",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3d65bc00a99722b01a5eaf9179d7@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05-2027-05-16 15:00:00",
-      "title": "Woman on the Beach",
-      "start": "2027-05-16T15:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2006",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d1d3371dba3f99015039bb374799@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/in-front-of-your-face-2027-05-2027-05-17 19:00:00",
-      "title": "In Front of Your Face",
-      "start": "2027-05-17T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/in-front-of-your-face-2027-05",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2021",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "594e2c1c2b627b9c7f6810a91861@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/what-does-that-nature-say-to-you-2027-05-2027-05-24 19:00:00",
-      "title": "What Does That Nature Say to You",
-      "start": "2027-05-24T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/what-does-that-nature-say-to-you-2027-05",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2025",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "80b502a923e8cf2c965d99b239f7@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/claires-camera-2027-05-2027-05-29 19:00:00",
-      "title": "Claire’s Camera",
-      "start": "2027-05-29T19:00:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/claires-camera-2027-05",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2018",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e1b9002728a118b2dfc8b600d30c@global-arts-culture": {
-      "source": "harvard-film-archive",
-      "source_id": "https://harvardfilmarchive.org/calendar/in-another-country-2027-05-2027-05-29 20:45:00",
-      "title": "In Another Country",
-      "start": "2027-05-29T20:45:00-04:00",
-      "end": null,
-      "venue": "Harvard Film Archive",
-      "address": "24 Quincy St, Cambridge, MA 02138",
-      "city": "Boston/Cambridge",
-      "country": "United States",
-      "region": "us",
-      "category": "Film",
-      "url": "https://harvardfilmarchive.org/calendar/in-another-country-2027-05",
-      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2012",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -3945,9 +3384,9 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "840e65b2f52baf56538deb7eb9f2@global-arts-culture": {
+    "efcef1f2904016120b5c07246221@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "309712-2026-12-21T00:00:00-08:00",
+      "source_id": "309080-2026-12-21T00:00:00-08:00",
       "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
       "start": "2026-12-21T00:00:00-08:00",
       "end": null,
@@ -3957,7 +3396,7 @@
       "country": "United States",
       "region": "us",
       "category": "Exhibits",
-      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4030,9 +3469,9 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "af838e5e15beef5f34c7f086a008@global-arts-culture": {
+    "64a6fdb161917f299b85b8b8fe9d@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "309080-2026-12-22T00:00:00-08:00",
+      "source_id": "309712-2026-12-22T00:00:00-08:00",
       "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
       "start": "2026-12-22T00:00:00-08:00",
       "end": null,
@@ -4042,7 +3481,7 @@
       "country": "United States",
       "region": "us",
       "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4098,9 +3537,9 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "2fd15050ab96de16afa3e3f78536@global-arts-culture": {
+    "8b032354ba7985d0bf95fbf7ad78@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "309712-2026-12-23T00:00:00-08:00",
+      "source_id": "309080-2026-12-23T00:00:00-08:00",
       "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
       "start": "2026-12-23T00:00:00-08:00",
       "end": null,
@@ -4110,7 +3549,7 @@
       "country": "United States",
       "region": "us",
       "category": "Exhibits",
-      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4166,9 +3605,9 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "fb9e908b71d9c94394f02e873094@global-arts-culture": {
+    "8e577d6a8b947c00bf705a2feda0@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "309712-2026-12-24T00:00:00-08:00",
+      "source_id": "309080-2026-12-24T00:00:00-08:00",
       "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
       "start": "2026-12-24T00:00:00-08:00",
       "end": null,
@@ -4178,7 +3617,7 @@
       "country": "United States",
       "region": "us",
       "category": "Exhibits",
-      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4234,9 +3673,9 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "29b8cf25e0e43adeacc62b43bc59@global-arts-culture": {
+    "aac98bfbe68ef147af40cc665ddd@global-arts-culture": {
       "source": "berkeley-arts",
-      "source_id": "309712-2026-12-25T00:00:00-08:00",
+      "source_id": "309080-2026-12-25T00:00:00-08:00",
       "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
       "start": "2026-12-25T00:00:00-08:00",
       "end": null,
@@ -4246,7 +3685,7 @@
       "country": "United States",
       "region": "us",
       "category": "Exhibits",
-      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4350,6 +3789,125 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330194-photography-installation-remembering-the-future",
       "description": "At Giannini Hall, 36 photographs selected from the recently published Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands (Radius Books, © 2026) by Mark Klett and William L. Fox extend the two men’s decades-long collaboration tracing the nuclear history of the American West and the broader Pacific sphere.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "922090aca50687e4f7bf4629f9c8@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "331665-2026-12-27T00:00:00-08:00",
+      "title": "Exhibit | De y para el pueblo / By and for the People: Revolutionary Mexican Prints",
+      "start": "2026-12-27T00:00:00-08:00",
+      "end": null,
+      "venue": "The Bancroft Library Gallery",
+      "address": "The Bancroft Library Gallery",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/329954-exhibit-de-y-para-el-pueblo-for-and-by-the-people-rev",
+      "description": "The exhibition, De y para el pueblo / By and for the People: Revolutionary Mexican Prints, features highlights from The Bancroft Library’s extensive collection of prints.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "21c46cce259c50565a30fb77a94f@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309712-2026-12-27T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-27T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "06deb29aae6fc656c5e88fc09070@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "330981-2026-12-27T00:00:00-08:00",
+      "title": "Exhibit | Kōmij Mour Ijin / Our Life Is Here",
+      "start": "2026-12-27T00:00:00-08:00",
+      "end": null,
+      "venue": "Bernice Layne Brown Gallery (inside Doe Library)",
+      "address": "Bernice Layne Brown Gallery (inside Doe Library)",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/Library/event/330981-exhibit-kmij-mour-ijin-our-life-is-here",
+      "description": "Kōmij Mour Ijin / Our Life Is Here at Doe Library brings together reproductions of works and interpretive material from the 2023 voyage, exploring climate change, the legacy of US nuclear testing, and Marshallese knowledge and resilience.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e256058afb77eda3a8d5667479fc@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "334141-2026-12-27T00:00:00-08:00",
+      "title": "Photography Installation: Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands",
+      "start": "2026-12-27T00:00:00-08:00",
+      "end": null,
+      "venue": "Giannini Hall",
+      "address": "Giannini Hall",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/330194-photography-installation-remembering-the-future",
+      "description": "At Giannini Hall, 36 photographs selected from the recently published Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands (Radius Books, © 2026) by Mark Klett and William L. Fox extend the two men’s decades-long collaboration tracing the nuclear history of the American West and the broader Pacific sphere.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "12adfcd880a02d608c95059f3b89@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "331665-2026-12-28T00:00:00-08:00",
+      "title": "Exhibit | De y para el pueblo / By and for the People: Revolutionary Mexican Prints",
+      "start": "2026-12-28T00:00:00-08:00",
+      "end": null,
+      "venue": "The Bancroft Library Gallery",
+      "address": "The Bancroft Library Gallery",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/329954-exhibit-de-y-para-el-pueblo-for-and-by-the-people-rev",
+      "description": "The exhibition, De y para el pueblo / By and for the People: Revolutionary Mexican Prints, features highlights from The Bancroft Library’s extensive collection of prints.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "c21866be2c75d1995a658bfc7dfc@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309712-2026-12-28T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-28T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ded227ade70addcd6b6bf12dbb18@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "330981-2026-12-28T00:00:00-08:00",
+      "title": "Exhibit | Kōmij Mour Ijin / Our Life Is Here",
+      "start": "2026-12-28T00:00:00-08:00",
+      "end": null,
+      "venue": "Bernice Layne Brown Gallery (inside Doe Library)",
+      "address": "Bernice Layne Brown Gallery (inside Doe Library)",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/Library/event/330981-exhibit-kmij-mour-ijin-our-life-is-here",
+      "description": "Kōmij Mour Ijin / Our Life Is Here at Doe Library brings together reproductions of works and interpretive material from the 2023 voyage, exploring climate change, the legacy of US nuclear testing, and Marshallese knowledge and resilience.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -10393,7 +9951,7 @@
       "source_id": "https://www.mataderomadrid.org/en/schedule/children-and-youth-programme-casa-del-lector-2027-01-16T15:00:00+0100",
       "title": "Ven a descubrir el mundo de los eSports",
       "start": "2027-01-16T15:00:00+0100",
-      "end": "2027-01-16T15:00:00+0100",
+      "end": "2027-02-28T15:00:00+0100",
       "venue": "Casa del Lector",
       "address": "Plaza de Legazpi, 8, Madrid, 28045",
       "city": "Madrid",
@@ -11068,23 +10626,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "ea94792bbe08c2b53ecf82a032f5@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/j-v-foix-2027-01-20T18:30:00+01:00",
-      "title": "J. V. Foix, faroner de l’Eterna Permanència",
-      "start": "2027-01-20T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/j-v-foix",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "b918098326892e80168568ff1fad@global-arts-culture": {
       "source": "cccb",
       "source_id": "https://www.cccb.org/en/w/activities/endling-de-maria-reva-2027-01-20T18:30:00+01:00",
@@ -11102,11 +10643,11 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "198c38d825b28a1195758b15d208@global-arts-culture": {
+    "ea94792bbe08c2b53ecf82a032f5@global-arts-culture": {
       "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman-2027-01-21T18:30:00+01:00",
-      "title": "El contracte sexual, de Carole Pateman",
-      "start": "2027-01-21T18:30:00+01:00",
+      "source_id": "https://www.cccb.org/en/w/activitats/j-v-foix-2027-01-20T18:30:00+01:00",
+      "title": "J. V. Foix, faroner de l’Eterna Permanència",
+      "start": "2027-01-20T18:30:00+01:00",
       "end": null,
       "venue": "Centre de Cultura Contemporània de Barcelona",
       "address": "Carrer de Montalegre 5, 08001 Barcelona",
@@ -11114,8 +10655,8 @@
       "country": "Spain",
       "region": "europe",
       "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman",
-      "description": "Llegir filosofia, 8",
+      "url": "https://www.cccb.org/en/w/activitats/j-v-foix",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -11408,23 +10949,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "c32e583d721676c95daf22fee8d3@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/maggie-ofarrell-1-2027-02-03T18:30:00+01:00",
-      "title": "Maggie O'Farrell",
-      "start": "2027-02-03T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Debates",
-      "url": "https://www.cccb.org/en/w/activities/maggie-ofarrell-1",
-      "description": "A Land Made of Stories",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "69903067b9c0158278f2514bfabe@global-arts-culture": {
       "source": "cccb",
       "source_id": "https://www.cccb.org/en/w/activitats/gunther-anders-etica-i-catastrofe-2027-02-04T18:30:00+01:00",
@@ -11677,23 +11201,6 @@
       "category": "Amics CCCB",
       "url": "https://www.cccb.org/en/w/activities/swanns-way-by-marcel-proust",
       "description": "Exclusive reading club for Amics CCCB",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "7b2504b74be2f8ac52c9fb69f21f@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman-2027-02-18T18:30:00+01:00",
-      "title": "El contracte sexual, de Carole Pateman",
-      "start": "2027-02-18T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman",
-      "description": "Llegir filosofia, 8",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -12258,23 +11765,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "8cf4ff80da60ab8e0e02e4ab4954@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman-2027-03-18T18:30:00+01:00",
-      "title": "El contracte sexual, de Carole Pateman",
-      "start": "2027-03-18T18:30:00+01:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Courses and workshops",
-      "url": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman",
-      "description": "Llegir filosofia, 8",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "6f7924871daa588856bcfd6ba562@global-arts-culture": {
       "source": "cccb",
       "source_id": "https://www.cccb.org/en/w/activitats/la-novella-de-no-ficcio-2027-03-30T18:30:00+02:00",
@@ -12646,23 +12136,6 @@
       "category": "Courses and workshops",
       "url": "https://www.cccb.org/en/w/activitats/la-novella-de-no-ficcio",
       "description": "L'art de la novel·la",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "32f3ca748a5b935cf6f5d33d1148@global-arts-culture": {
-      "source": "cccb",
-      "source_id": "https://www.cccb.org/en/w/activities/rosi-braidotti-2027-05-25T18:30:00+02:00",
-      "title": "Rosi Braidotti",
-      "start": "2027-05-25T18:30:00+02:00",
-      "end": null,
-      "venue": "Centre de Cultura Contemporània de Barcelona",
-      "address": "Carrer de Montalegre 5, 08001 Barcelona",
-      "city": "Barcelona",
-      "country": "Spain",
-      "region": "europe",
-      "category": "Debates",
-      "url": "https://www.cccb.org/en/w/activities/rosi-braidotti",
-      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -13839,6 +13312,737 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "f9aa81575f43700e9295e550b5d1@global-arts-culture": {
+      "source": "poetry-project",
+      "source_id": "https://www.poetryproject.org/events/livestream-only-the-53rd-annual-new-year-s-day-marathon-2027-01-01T13:00:00-05:00",
+      "title": "LIVESTREAM ONLY The 53rd Annual New Year's Day Marathon",
+      "start": "2027-01-01T13:00:00-05:00",
+      "end": null,
+      "venue": "VIRTUAL",
+      "address": "131 E 10th St, New York, NY 10003",
+      "city": "New York",
+      "country": "United States",
+      "region": "us",
+      "category": "Reading",
+      "url": "https://www.poetryproject.org/events/livestream-only-the-53rd-annual-new-year-s-day-marathon",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "33c94d9e47cd0465326bc54d59f8@global-arts-culture": {
+      "source": "poetry-project",
+      "source_id": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon-2027-01-01T13:00:00-05:00",
+      "title": "The 53rd Annual New Year's Day Marathon",
+      "start": "2027-01-01T13:00:00-05:00",
+      "end": null,
+      "venue": "St. Mark’s Church",
+      "address": "131 E 10th St, New York, NY 10003",
+      "city": "New York",
+      "country": "United States",
+      "region": "us",
+      "category": "Reading",
+      "url": "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "099b39a52b79da0ba7d39c67bdc0@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02-2027-01-16 19:00:00",
+      "title": "The Day He Arrives",
+      "start": "2027-01-16T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2011",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "85cab5c2d50107b3190d6e131d8e@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01-2027-01-16 20:45:00",
+      "title": "Tale of Cinema",
+      "start": "2027-01-16T20:45:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2005",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "5e3cd460af78b010a8cb22f59fa2@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02-2027-01-22 19:00:00",
+      "title": "On the Beach at Night Alone",
+      "start": "2027-01-22T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "29ca9949b05a6dee67aab50a236b@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/introduction-2027-01-2027-01-22 21:15:00",
+      "title": "Introduction",
+      "start": "2027-01-22T21:15:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/introduction-2027-01",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2021",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "2e6023b4117978373ad0bb5ccfe3@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01-2027-01-31 19:00:00",
+      "title": "Tale of Cinema",
+      "start": "2027-01-31T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2005",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3909bac5c8c8dffb555e51c9f8c6@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03-2027-02-01 19:00:00",
+      "title": "The Virgin Stripped Bare by Her Bachelors",
+      "start": "2027-02-01T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2000",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a4fdbf259ce8c3e6104b81244db2@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02-2027-02-05 19:00:00",
+      "title": "Woman Is the Future of Man",
+      "start": "2027-02-05T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2004",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e87660ba6f67b9fa5e813c457ca9@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03-2027-02-05 21:00:00",
+      "title": "Oki's Movie",
+      "start": "2027-02-05T21:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2010",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "9d73e2df13a4c77ede0de6e1b84c@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02-2027-02-07 19:00:00",
+      "title": "The Day He Arrives",
+      "start": "2027-02-07T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2011",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3d9b866b14b0e2cc4ce92e15bf5d@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02-2027-02-14 19:00:00",
+      "title": "On the Beach at Night Alone",
+      "start": "2027-02-14T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-2027-02",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a88f851e7a0fa1f14ef5e0afaf95@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02-2027-02-21 19:00:00",
+      "title": "Woman Is the Future of Man",
+      "start": "2027-02-21T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/woman-is-the-future-of-man-2027-02",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2004",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ec4f6f24597d5d92976617daf3b8@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03-2027-02-26 19:00:00",
+      "title": "Right Now, Wrong Then",
+      "start": "2027-02-26T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2015",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6a4528c96d298a4c264e37841f2c@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03-2027-02-26 21:30:00",
+      "title": "Hotel by the River",
+      "start": "2027-02-26T21:30:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2018",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "714ce117a68747f50db4046ce893@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03-2027-02-28 19:00:00",
+      "title": "Nobody’s Daughter Haewon",
+      "start": "2027-02-28T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2010",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "58f048b01288dc33903594ca41fa@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03-2027-03-07 19:00:00",
+      "title": "Right Now, Wrong Then",
+      "start": "2027-03-07T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/right-now-wrong-then-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2015",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "86f0194b080fed15e4037bf90e45@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04-2027-03-08 19:00:00",
+      "title": "The Day After",
+      "start": "2027-03-08T19:00:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "2f1248b3cade069c8e780784b8c9@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03-2027-03-12 21:15:00",
+      "title": "Nobody’s Daughter Haewon",
+      "start": "2027-03-12T21:15:00-05:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/nobodys-daughter-haewon-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Free for HFA Members                                     Directed by Hong Sangsoo,                     2010",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8f82bfc399ce94a13ea628460b34@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03-2027-03-14 19:00:00",
+      "title": "Oki's Movie",
+      "start": "2027-03-14T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/okis-movie-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Free for HFA Members                                     Directed by Hong Sangsoo,                     2010",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e50b43c3163135624105651eeb99@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03-2027-03-21 19:00:00",
+      "title": "Hotel by the River",
+      "start": "2027-03-21T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/hotel-by-the-river-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2018",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "418cabd8d1eb1c54e921ac1ec89b@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03-2027-03-28 19:00:00",
+      "title": "The Virgin Stripped Bare by Her Bachelors",
+      "start": "2027-03-28T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-virgin-stripped-bare-by-her-bachelors-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2000",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "46b868a0ebe585f4ba0e2e9cab75@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/in-water-2027-03-2027-03-29 19:00:00",
+      "title": "in water",
+      "start": "2027-03-29T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/in-water-2027-03",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2023",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "d5fc5e6720ed60139366f1ef37dd@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-novelists-film-2027-04-2027-04-05 19:00:00",
+      "title": "The Novelist’s Film",
+      "start": "2027-04-05T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-novelists-film-2027-04",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2022",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "76330fe7112164b189b61856d23a@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05-2027-04-09 19:00:00",
+      "title": "Woman on the Beach",
+      "start": "2027-04-09T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2006",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f633da89a50df1d6f838db4bb37e@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04-2027-04-09 21:30:00",
+      "title": "The Day After",
+      "start": "2027-04-09T21:30:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-day-after-2027-04",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2017",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "167d9d3a9f4039cb3bd58fec5764@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/the-day-she-returns-2027-04-2027-04-16 19:00:00",
+      "title": "The Day She Returns",
+      "start": "2027-04-16T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/the-day-she-returns-2027-04",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2026",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "930f16f2ab4e5e4cb8d0ab0834b6@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/nowhere-to-lay-my-eyes-2027-04-2027-04-17 19:00:00",
+      "title": "Nowhere to Lay My Eyes",
+      "start": "2027-04-17T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/nowhere-to-lay-my-eyes-2027-04",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2026",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3d65bc00a99722b01a5eaf9179d7@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05-2027-05-16 15:00:00",
+      "title": "Woman on the Beach",
+      "start": "2027-05-16T15:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/woman-on-the-beach-2027-05",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2006",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "d1d3371dba3f99015039bb374799@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/in-front-of-your-face-2027-05-2027-05-17 19:00:00",
+      "title": "In Front of Your Face",
+      "start": "2027-05-17T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/in-front-of-your-face-2027-05",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2021",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "594e2c1c2b627b9c7f6810a91861@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/what-does-that-nature-say-to-you-2027-05-2027-05-24 19:00:00",
+      "title": "What Does That Nature Say to You",
+      "start": "2027-05-24T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/what-does-that-nature-say-to-you-2027-05",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2025",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "80b502a923e8cf2c965d99b239f7@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/claires-camera-2027-05-2027-05-29 19:00:00",
+      "title": "Claire’s Camera",
+      "start": "2027-05-29T19:00:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/claires-camera-2027-05",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2018",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e1b9002728a118b2dfc8b600d30c@global-arts-culture": {
+      "source": "harvard-film-archive",
+      "source_id": "https://harvardfilmarchive.org/calendar/in-another-country-2027-05-2027-05-29 20:45:00",
+      "title": "In Another Country",
+      "start": "2027-05-29T20:45:00-04:00",
+      "end": null,
+      "venue": "Harvard Film Archive",
+      "address": "24 Quincy St, Cambridge, MA 02138",
+      "city": "Boston/Cambridge",
+      "country": "United States",
+      "region": "us",
+      "category": "Film",
+      "url": "https://harvardfilmarchive.org/calendar/in-another-country-2027-05",
+      "description": "The Seasons of Hong Sangsoo Part II, Winter ... — Directed by Hong Sangsoo,                     2012",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "840e65b2f52baf56538deb7eb9f2@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309712-2026-12-21T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-21T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "af838e5e15beef5f34c7f086a008@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309080-2026-12-22T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-22T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "2fd15050ab96de16afa3e3f78536@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309712-2026-12-23T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-23T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "fb9e908b71d9c94394f02e873094@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309712-2026-12-24T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-24T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "29b8cf25e0e43adeacc62b43bc59@global-arts-culture": {
+      "source": "berkeley-arts",
+      "source_id": "309712-2026-12-25T00:00:00-08:00",
+      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
+      "start": "2026-12-25T00:00:00-08:00",
+      "end": null,
+      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
+      "city": "Berkeley/San Francisco",
+      "country": "United States",
+      "region": "us",
+      "category": "Exhibits",
+      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
+      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "198c38d825b28a1195758b15d208@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman-2027-01-21T18:30:00+01:00",
+      "title": "El contracte sexual, de Carole Pateman",
+      "start": "2027-01-21T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Courses and workshops",
+      "url": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman",
+      "description": "Llegir filosofia, 8",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "c32e583d721676c95daf22fee8d3@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activities/maggie-ofarrell-1-2027-02-03T18:30:00+01:00",
+      "title": "Maggie O'Farrell",
+      "start": "2027-02-03T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Debates",
+      "url": "https://www.cccb.org/en/w/activities/maggie-ofarrell-1",
+      "description": "A Land Made of Stories",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "7b2504b74be2f8ac52c9fb69f21f@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman-2027-02-18T18:30:00+01:00",
+      "title": "El contracte sexual, de Carole Pateman",
+      "start": "2027-02-18T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Courses and workshops",
+      "url": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman",
+      "description": "Llegir filosofia, 8",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "8cf4ff80da60ab8e0e02e4ab4954@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman-2027-03-18T18:30:00+01:00",
+      "title": "El contracte sexual, de Carole Pateman",
+      "start": "2027-03-18T18:30:00+01:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Courses and workshops",
+      "url": "https://www.cccb.org/en/w/activitats/el-contracte-sexual-de-carole-pateman",
+      "description": "Llegir filosofia, 8",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "32f3ca748a5b935cf6f5d33d1148@global-arts-culture": {
+      "source": "cccb",
+      "source_id": "https://www.cccb.org/en/w/activities/rosi-braidotti-2027-05-25T18:30:00+02:00",
+      "title": "Rosi Braidotti",
+      "start": "2027-05-25T18:30:00+02:00",
+      "end": null,
+      "venue": "Centre de Cultura Contemporània de Barcelona",
+      "address": "Carrer de Montalegre 5, 08001 Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "region": "europe",
+      "category": "Debates",
+      "url": "https://www.cccb.org/en/w/activities/rosi-braidotti",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "41d350ac05d693a95ddff93f8289@global-arts-culture": {
       "source": "brown-arts",
       "source_id": "338354-2026-12-20T00:00:00-05:00",
@@ -13853,8 +14057,8 @@
       "category": " Open to the Public",
       "url": "https://events.brown.edu/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh",
       "description": "In her practice, Dayanita Singh experiments with form through photography, architecture, and books to create exhibitions. Using these mediums, Singh extends an invitation to audiences to question how books, and book-making, might transform a space into an exhibition. This show takes cues from Singh’s artist-led approach to exhibitions to explore the relationship between “making” and “reading.” With Singh’s Book Building (2022) as a blueprint, this exhibition analyzes book-making as an artistic practice, material form, and conceptual process. Works in the exhibition span Singh’s career, including Book Building (2022), Blue Book (2009), File Room (2013), Museum of Chance (2014), and Sent a Let",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "bed9bdbf29607a07b0dd070e7b22@global-arts-culture": {
       "source": "berkeley-arts",
@@ -13870,8 +14074,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/329954-exhibit-de-y-para-el-pueblo-for-and-by-the-people-rev",
       "description": "The exhibition, De y para el pueblo / By and for the People: Revolutionary Mexican Prints, features highlights from The Bancroft Library’s extensive collection of prints.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c80cebe9e49de5f82fbabfaed422@global-arts-culture": {
       "source": "berkeley-arts",
@@ -13887,8 +14091,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "4ffbd029784d53a3902fae2a4030@global-arts-culture": {
       "source": "berkeley-arts",
@@ -13904,8 +14108,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/Library/event/330981-exhibit-kmij-mour-ijin-our-life-is-here",
       "description": "Kōmij Mour Ijin / Our Life Is Here at Doe Library brings together reproductions of works and interpretive material from the 2023 voyage, exploring climate change, the legacy of US nuclear testing, and Marshallese knowledge and resilience.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "79fd387f74b6c1a578e1589b57e7@global-arts-culture": {
       "source": "berkeley-arts",
@@ -13921,8 +14125,8 @@
       "category": "Exhibits",
       "url": "https://events.berkeley.edu/live/events/330194-photography-installation-remembering-the-future",
       "description": "At Giannini Hall, 36 photographs selected from the recently published Remembering the Future: Nuclear Testing, Rising Seas, and The Marshall Islands (Radius Books, © 2026) by Mark Klett and William L. Fox extend the two men’s decades-long collaboration tracing the nuclear history of the American West and the broader Pacific sphere.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "e998927621c0315ce63b68bf290e@global-arts-culture": {
       "source": "berkeley-arts",
@@ -13938,8 +14142,8 @@
       "category": "Films",
       "url": "https://events.berkeley.edu/BAMPFA/event/338267-film-screening-the-shop-around-the-corner",
       "description": "Although his art is often described in terms of social satire, verbal wit, and elegant mise-en-scène, Ernst Lubitsch was himself an actor once, in love with the profession’s honorable pretense. What makes the love story here so intelligent and touching is the very way in which the lovers (James Stewart and Margaret Sullavan, coworkers in a Budapest shop who don’t realize that they are secret pen pals) confuse their ideal, role-playing sense of themselves with the reality. The shop is a sufficient world, full of instinctive familiarity and sublime misunderstandings; its natural comedy is all the greater in that no “comedian” is in the cast. —David Thomson",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "0323d3b095b246c34dbfceaa131c@global-arts-culture": {
       "source": "berkeley-arts",
@@ -13955,8 +14159,8 @@
       "category": "Films",
       "url": "https://events.berkeley.edu/BAMPFA/event/338321-film-screening-brazil",
       "description": "4K Digital Restoration | Director’s Cut Terry Gilliam’s anti-bureaucratic satire is a kaleidoscopic epic in which architecture and nightmarish indifference conspire to make an ordinary paper shuffler (the priceless Jonathan Pryce) into a victim of everyday apocalypse. The film captures a horror of building materials crowding out inhabitants (Robert De Niro is memorable as a pipe-and-duct prole), and the vertical power of the Hybrid City is given cinematic shape. The French, as usual, have a word for it— retrofuture —and architecture to match: for instance, in the self-reflexive Pompidou Centre, with its insides on the outside, or in the unintentionally nightmarish verticality of Palais d’Abr",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d630398dd9f1e4aeb6c0f1050909@global-arts-culture": {
       "source": "artsatl",
@@ -13972,8 +14176,8 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/a-fine-line/2026-12-20/",
       "description": "Spalding Nix Fine Art is pleased to announce A FINE LINE, a presentation of four shows by Kate Hooray Osmond, Nancy Talero, Shannon Davis and Laura Dargan on view January 24 – March 20. Charleston-based interdisciplinary Artist Kate Hooray Osmond’s “Americana” explores her evolving relationship with the shifting landscape of America through vibrant and expressive genre scene paintings. Atlanta-based Artist Nancy Talero’s “Super Nature” is a series of geometric modular paintings exploring the merging and blurred boundaries of the natural and supernatural worlds. Atlanta-based multi-media Artist Shannon Davis’s “Conversations in Motion” is a series of photographic digital compositions explorin",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d3d1774bf72f3da03604ec404414@global-arts-culture": {
       "source": "artsatl",
@@ -13989,8 +14193,8 @@
       "category": "Art + Design",
       "url": "https://www.artsatl.org/event/illumine-2026/2026-12-20/",
       "description": "As the sun sets, Oakland Cemetery is transformed. Through colorful lighting and art installations by some of Atlanta’s most innovative artists, illumine 2026 will light up the shadows of the night. We’re excited to once again partner with Atlanta gallery and studio Cat Eye Creative to curate artists, and join us in creating an elevated Oakland after dark experience against the inspiring backdrop of Atlanta’s glittering skyline. In addition to exploring parts of the Cemetery after the sun sets, illumine attendees will also enjoy live entertainment, multiple bars, and an Oakland pop-up shop. This year, we are excited to offer new ways to experience illumine—including Premium Tickets, Artist Sp",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d6a0e09121896605514e068ac575@global-arts-culture": {
       "source": "artsatl",
@@ -14006,8 +14210,8 @@
       "category": "Theater",
       "url": "https://www.artsatl.org/event/the-foreigner-a-comedy-by-larry-shue/2026-12-20/",
       "description": "Renegade Theatre Company is excited to present “The Foreigner”, a comedy by Larry Shue. MAKE A RESERVATION in advance at bit.ly/RTCtheforeigner VENUE « Virginia-Highland Church at 743 Virginia Ave NE, Atlanta There is free parking available across the street at Virginia Highland Elementary School. There is limited parking onsite at the church. Please plan to take public transportation, a ride share or arrive early to find street parking. We will begin shows promptly, so please plan ahead to be on time. PERFORMANCE DATES • Wednesday, July 15th, 2026 • 8PM • Thursday, July 16th, 2026 • 8PM • Friday, July 17th, 2026 • 8PM • Saturday, July 18th, 2026 • 2PM & 8PM COST OF ADMISSION We offer admiss",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "7f5d756dceafd56785adcac03be1@global-arts-culture": {
       "source": "matadero-madrid",
@@ -14023,8 +14227,8 @@
       "category": "Multidisciplinary",
       "url": "https://www.mataderomadrid.org/en/schedule/spotlight-director-maria-silvia-esteve",
       "description": "Programa:The Spiral (Argentina, 2022, 19')“No estoy loca, solo tengo el corazón roto” aparece en texto amarillo neón sobre una espiral arcoíris caleidoscópica. Una sinfonía caótica compuesta por imágenes hipnóticas y mensajes de voz de WhatsApp, narrada por una protagonista sin nombre al borde de un ataque de pánico relacionado con la salud, da lugar a una impactante exploración de la ansiedad, la identidad y de cómo encontramos un sentido de hogar.Mailin (Argentina-Francia-Rumanía, 2025, 89')Mientras le cuenta un cuento antes de dormir a su hija, Mailin recompone sus recuerdos. Lo que podría haber sido un cuento de hadas resulta ser la historia de una niña que sufrió abusos por parte de un ",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "88c0dc66a1bb9136f3abd4bb4f93@global-arts-culture": {
       "source": "berkeley-arts",
@@ -14041,7 +14245,7 @@
       "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
       "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
       "status": "CANCELLED",
-      "missing_runs": 3
+      "missing_runs": 4
     },
     "57662f596c2dc6d4dddcb297e06c@global-arts-culture": {
       "source": "berkeley-arts",
@@ -14058,7 +14262,7 @@
       "url": "https://events.berkeley.edu/BAMPFA/event/338267-film-screening-the-shop-around-the-corner",
       "description": "Although his art is often described in terms of social satire, verbal wit, and elegant mise-en-scène, Ernst Lubitsch was himself an actor once, in love with the profession’s honorable pretense. What makes the love story here so intelligent and touching is the very way in which the lovers (James Stewart and Margaret Sullavan, coworkers in a Budapest shop who don’t realize that they are secret pen pals) confuse their ideal, role-playing sense of themselves with the reality. The shop is a sufficient world, full of instinctive familiarity and sublime misunderstandings; its natural comedy is all the greater in that no “comedian” is in the cast. —David Thomson",
       "status": "CANCELLED",
-      "missing_runs": 3
+      "missing_runs": 4
     },
     "af824ebf8befe2ddbc38f847b57c@global-arts-culture": {
       "source": "berkeley-arts",
@@ -14075,75 +14279,7 @@
       "url": "https://events.berkeley.edu/BAMPFA/event/338321-film-screening-brazil",
       "description": "4K Digital Restoration | Director’s Cut Terry Gilliam’s anti-bureaucratic satire is a kaleidoscopic epic in which architecture and nightmarish indifference conspire to make an ordinary paper shuffler (the priceless Jonathan Pryce) into a victim of everyday apocalypse. The film captures a horror of building materials crowding out inhabitants (Robert De Niro is memorable as a pipe-and-duct prole), and the vertical power of the Hybrid City is given cinematic shape. The French, as usual, have a word for it— retrofuture —and architecture to match: for instance, in the self-reflexive Pompidou Centre, with its insides on the outside, or in the unintentionally nightmarish verticality of Palais d’Abr",
       "status": "CANCELLED",
-      "missing_runs": 3
-    },
-    "efcef1f2904016120b5c07246221@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "309080-2026-12-21T00:00:00-08:00",
-      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
-      "start": "2026-12-21T00:00:00-08:00",
-      "end": null,
-      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
-      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CANCELLED",
-      "missing_runs": 3
-    },
-    "64a6fdb161917f299b85b8b8fe9d@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "309712-2026-12-22T00:00:00-08:00",
-      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
-      "start": "2026-12-22T00:00:00-08:00",
-      "end": null,
-      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/AC/event/309712-exhibit-divestment-now-student-activism-and-the",
-      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CANCELLED",
-      "missing_runs": 3
-    },
-    "8b032354ba7985d0bf95fbf7ad78@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "309080-2026-12-23T00:00:00-08:00",
-      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
-      "start": "2026-12-23T00:00:00-08:00",
-      "end": null,
-      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
-      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CANCELLED",
-      "missing_runs": 3
-    },
-    "8e577d6a8b947c00bf705a2feda0@global-arts-culture": {
-      "source": "berkeley-arts",
-      "source_id": "309080-2026-12-24T00:00:00-08:00",
-      "title": "Exhibit | Divestment Now! Student Activism and the Anti-Apartheid Movement at UC Berkeley",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": null,
-      "venue": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "address": "The Rowell Exhibition Cases, Doe Library, 2nd floor",
-      "city": "Berkeley/San Francisco",
-      "country": "United States",
-      "region": "us",
-      "category": "Exhibits",
-      "url": "https://events.berkeley.edu/live/events/309073-exhibit-divestment-now-student-activism-and-the-anti-",
-      "description": "In 1985, UC Berkeley students, with support from faculty, staff, and labor unions, transformed the campus into the heart of a powerful anti-apartheid divestment campaign. They organized rallies, teach-ins, and shantytown encampments to protest the university’s financial ties to companies profiting from South Africa’s system of racial segregation.",
-      "status": "CANCELLED",
-      "missing_runs": 3
+      "missing_runs": 4
     },
     "67c78ab591c6e3e588c090500c9f@global-arts-culture": {
       "source": "gwu-arts",
@@ -14160,7 +14296,7 @@
       "url": "https://calendar.gwu.edu/event/an-evening-with-david-falk-1334",
       "description": "Run It Back Live Entertainment presents an exclusive live conversation with legendary sports agent David Falk, exploring the business of sports through the lens of one of the industry’s most influential dealmakers. University and high school students can redeem up to 2 discounted tickets by entering offer code STUDENT25 at checkout (Limit 2). There is an overall 10 ticket limit for this event.",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "a9da008b2989d207ee77b5261ce6@global-arts-culture": {
       "source": "matadero-madrid",
@@ -14177,7 +14313,7 @@
       "url": "https://www.mataderomadrid.org/en/schedule/autumn-family-activities-programme",
       "description": "¿Te imaginas cómo era este lugar cuando todavía era un matadero? ¿Qué historias esconden sus edificios? ¿Y cómo se ha convertido en el espacio de creación contemporánea que conocemos hoy?Os invitamos a recorrer Matadero Madrid en familia para descubrir su historia, sus espacios y las muchas vidas que han pasado por ellos.A través de una visita dialogada, pensada para compartir entre pequeños y mayores, iremos recorriendo el recinto y descubriendo cómo ha cambiado a lo largo del tiempo: desde su construcción como matadero municipal a principios del siglo XX hasta su transformación en uno de los grandes espacios culturales de Madrid.Durante el recorrido observaremos los edificios, buscaremos p",
       "status": "CANCELLED",
-      "missing_runs": 14
+      "missing_runs": 15
     },
     "d69f903bad9e9a9cae1c227cc1c8@global-arts-culture": {
       "source": "cccb",
@@ -14194,7 +14330,7 @@
       "url": "https://www.cccb.org/en/w/activities/designing-an-economy-to-combat-inequalities",
       "description": "A morning with Jayati Ghosh",
       "status": "CANCELLED",
-      "missing_runs": 14
+      "missing_runs": 15
     },
     "cae461993f872035795e2d05802d@global-arts-culture": {
       "source": "redcat",
@@ -14211,7 +14347,7 @@
       "url": "https://www.redcat.org/events/flesh-witness",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "5445f0adb5541475c07f5e648a26@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -14228,7 +14364,7 @@
       "url": "https://nwfilmforum.org/films/singles/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 35
+      "missing_runs": 36
     },
     "4fb839a5c5ea88872757e5bfd022@global-arts-culture": {
       "source": "cccb",
@@ -14245,7 +14381,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "a81b3e7c6cfc403506385ffdff7b@global-arts-culture": {
       "source": "cccb",
@@ -14262,7 +14398,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "6d4ecd85c7486abaf27070d41623@global-arts-culture": {
       "source": "cccb",
@@ -14279,7 +14415,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "1c266b88f0a8a62372fe75d1cf7e@global-arts-culture": {
       "source": "cccb",
@@ -14296,7 +14432,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "d1873ac040425eca71fee05218f9@global-arts-culture": {
       "source": "cccb",
@@ -14313,7 +14449,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "0b71da706fb37a516ae91fc18b99@global-arts-culture": {
       "source": "cccb",
@@ -14330,7 +14466,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "46d57f302fbc121d0a9e690bab87@global-arts-culture": {
       "source": "cccb",
@@ -14347,7 +14483,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "be9f5489f9bdc1b8057a8c5ec267@global-arts-culture": {
       "source": "cccb",
@@ -14364,7 +14500,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "0d0a7a13be071e869a2f6a028aba@global-arts-culture": {
       "source": "cccb",
@@ -14381,7 +14517,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "1ff5651567b14355fa62467f95c5@global-arts-culture": {
       "source": "cccb",
@@ -14398,7 +14534,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "61ccf52ffee49708af21b92734c1@global-arts-culture": {
       "source": "cccb",
@@ -14415,7 +14551,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "bd5b88fe2e306cbe922a4cd28fca@global-arts-culture": {
       "source": "cccb",
@@ -14432,7 +14568,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "91642f012b2d26cbd1da2e203e4d@global-arts-culture": {
       "source": "cccb",
@@ -14449,7 +14585,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "8272ad8bcec91198081573865b19@global-arts-culture": {
       "source": "cccb",
@@ -14466,7 +14602,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "c02f42cfa60638eb0b8001af7204@global-arts-culture": {
       "source": "cccb",
@@ -14483,7 +14619,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "e6342778b23c2cb7072badb2e9d5@global-arts-culture": {
       "source": "cccb",
@@ -14500,7 +14636,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "2389d90afac22714910fa0713e05@global-arts-culture": {
       "source": "cccb",
@@ -14517,7 +14653,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "35ae5c39b6f9674a5e40d2228934@global-arts-culture": {
       "source": "cccb",
@@ -14534,7 +14670,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "358e007f8551ac59a9aa6db2c923@global-arts-culture": {
       "source": "cccb",
@@ -14551,7 +14687,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "9bbc1cb1b9af73708fa28287476a@global-arts-culture": {
       "source": "cccb",
@@ -14568,7 +14704,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "cd746fc62164e3fe72b64070cba0@global-arts-culture": {
       "source": "cccb",
@@ -14585,7 +14721,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "7c8eed0556e3be11a44c873f0e2f@global-arts-culture": {
       "source": "cccb",
@@ -14602,7 +14738,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "9a16d4f133058dc0f2656e88269e@global-arts-culture": {
       "source": "cccb",
@@ -14619,7 +14755,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "e5737ed8845b6f32b47aee55f419@global-arts-culture": {
       "source": "cccb",
@@ -14636,7 +14772,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "790d30fccd7715f112f9f7997327@global-arts-culture": {
       "source": "cccb",
@@ -14653,7 +14789,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "235cbdce9515a092865de6bcd59b@global-arts-culture": {
       "source": "cccb",
@@ -14670,7 +14806,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "42cd1ac6b88002bcb27477d65328@global-arts-culture": {
       "source": "cccb",
@@ -14687,7 +14823,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "f0b0b37039289794c8ed101ff3d9@global-arts-culture": {
       "source": "cccb",
@@ -14704,7 +14840,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "25cf2e432c7ff4b9371a2ded414e@global-arts-culture": {
       "source": "cccb",
@@ -14721,7 +14857,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "6c865835a332194a567b2806670b@global-arts-culture": {
       "source": "cccb",
@@ -14738,7 +14874,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "0021e7f73c10881d11e5c6bf67eb@global-arts-culture": {
       "source": "cccb",
@@ -14755,7 +14891,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "b11e9dd14c1ca2e8589e724edf19@global-arts-culture": {
       "source": "cccb",
@@ -14772,7 +14908,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "f402e8d49c0990408e2bbae4e9ed@global-arts-culture": {
       "source": "cccb",
@@ -14789,7 +14925,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "d80cbbb01c158f6bd35232204f45@global-arts-culture": {
       "source": "cccb",
@@ -14806,7 +14942,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "ff4cf4b46bd1e1d2170948443853@global-arts-culture": {
       "source": "cccb",
@@ -14823,7 +14959,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "3ecfcd9206ce72729a1f1bb7cae8@global-arts-culture": {
       "source": "cccb",
@@ -14840,7 +14976,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "029e6baf3c70ddc21bb4a201da5a@global-arts-culture": {
       "source": "cccb",
@@ -14857,7 +14993,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "a58821a8cb917723ab0133ab8daa@global-arts-culture": {
       "source": "cccb",
@@ -14874,7 +15010,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "54d54c550bd0ea7d729c48144d73@global-arts-culture": {
       "source": "cccb",
@@ -14891,7 +15027,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "ab8eda0a1d412afc8bf7a1b99e88@global-arts-culture": {
       "source": "cccb",
@@ -14908,7 +15044,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "63cbb168042410c51280e4f775c6@global-arts-culture": {
       "source": "cccb",
@@ -14925,7 +15061,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "b31ec51c6c5d969ac6d8dcb36e16@global-arts-culture": {
       "source": "cccb",
@@ -14942,7 +15078,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "e1305ed76f1944c6aa22a58f3973@global-arts-culture": {
       "source": "cccb",
@@ -14959,7 +15095,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "35f98f07f292d5ff4b3fd2aad895@global-arts-culture": {
       "source": "cccb",
@@ -14976,7 +15112,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "46322c4f90979c281aacf8abcc06@global-arts-culture": {
       "source": "cccb",
@@ -14993,7 +15129,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "02c95df5ab07eafde851f97bb08c@global-arts-culture": {
       "source": "cccb",
@@ -15010,7 +15146,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "e0894788209adf451405cd937f2d@global-arts-culture": {
       "source": "cccb",
@@ -15027,7 +15163,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "477a46bf97f66675daf6b28f1e8c@global-arts-culture": {
       "source": "cccb",
@@ -15044,7 +15180,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "f227bc635bb6b9320af8df0bd116@global-arts-culture": {
       "source": "cccb",
@@ -15061,7 +15197,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "f51145c919b4ff7e06eaa6b5923d@global-arts-culture": {
       "source": "cccb",
@@ -15078,7 +15214,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "59f39c3ff388c3a0e20b7a41a668@global-arts-culture": {
       "source": "cccb",
@@ -15095,7 +15231,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "b0fef1dd5c08ded5c8d4e95522f6@global-arts-culture": {
       "source": "cccb",
@@ -15112,7 +15248,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "c2ef9a855b97abe74f8a241646c0@global-arts-culture": {
       "source": "cccb",
@@ -15129,7 +15265,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "647258e02bcf3083f7a171de5c8e@global-arts-culture": {
       "source": "cccb",
@@ -15146,7 +15282,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "3b6eec86df81d70eca92b8fa173d@global-arts-culture": {
       "source": "cccb",
@@ -15163,7 +15299,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "b24c03111fa8f9efff2318b6360d@global-arts-culture": {
       "source": "cccb",
@@ -15180,7 +15316,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "623a869e2d087cbd67b36e89f7b2@global-arts-culture": {
       "source": "cccb",
@@ -15197,7 +15333,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "931c89fcaea21707e3cd6f418ab3@global-arts-culture": {
       "source": "cccb",
@@ -15214,7 +15350,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "863c0d2fd14ad0f2cbbae861e6f9@global-arts-culture": {
       "source": "cccb",
@@ -15231,7 +15367,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "3a97ce2bec99cb0a774a78bf22e7@global-arts-culture": {
       "source": "cccb",
@@ -15248,7 +15384,7 @@
       "url": "https://www.cccb.org/en/w/activities/the-multiple-forms-of-the-unknown-the-cinema-of-james-otis",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     },
     "65abb0bfe573cc36f078e1802038@global-arts-culture": {
       "source": "cccb",
@@ -15265,7 +15401,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "5212e695a52d573d01e249834c24@global-arts-culture": {
       "source": "cccb",
@@ -15282,7 +15418,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "38442f98cb1dd7e02b7dc2b7ff95@global-arts-culture": {
       "source": "cccb",
@@ -15299,7 +15435,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "e0ca35535d301e23552e3f55aa41@global-arts-culture": {
       "source": "cccb",
@@ -15316,7 +15452,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "b3355889d353ff67aac37fa55ed9@global-arts-culture": {
       "source": "cccb",
@@ -15333,7 +15469,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "017ed61a89366eaa0c0dbc4b573b@global-arts-culture": {
       "source": "cccb",
@@ -15350,7 +15486,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "31e2220ae0c4476ed5fb075c67e4@global-arts-culture": {
       "source": "cccb",
@@ -15367,7 +15503,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "b9cab4e0dd598b278d1c964f814f@global-arts-culture": {
       "source": "cccb",
@@ -15384,7 +15520,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "b7f19d3bb1eb972107b73ff86529@global-arts-culture": {
       "source": "cccb",
@@ -15401,7 +15537,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "0e1f7d4cacab54e0712affcd81f8@global-arts-culture": {
       "source": "cccb",
@@ -15418,7 +15554,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "e153a34de8914f5218c760bbcd8c@global-arts-culture": {
       "source": "cccb",
@@ -15435,7 +15571,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "ea42718883fd70af632643bafb29@global-arts-culture": {
       "source": "cccb",
@@ -15452,7 +15588,7 @@
       "url": "https://www.cccb.org/en/w/actividades/por-un-humanismo-radical",
       "description": "El llegat d’Ivan Illich",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "9037c58154d7b2b2bfcb2464d24d@global-arts-culture": {
       "source": "cccb",
@@ -15469,7 +15605,7 @@
       "url": "https://www.cccb.org/en/w/actividades/el-contrato-sexual",
       "description": "Llegir filosofia, 8",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "9f8fe15db985217d3308520d7513@global-arts-culture": {
       "source": "cccb",
@@ -15486,7 +15622,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "20519ecaea9a00fc75a9bf36bab8@global-arts-culture": {
       "source": "cccb",
@@ -15503,7 +15639,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "5644b8fb6cd66b8218cb31029041@global-arts-culture": {
       "source": "cccb",
@@ -15520,7 +15656,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "5a57c3fb9e436dcbffbc334f5ccc@global-arts-culture": {
       "source": "cccb",
@@ -15537,7 +15673,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "a26e74aadab984a2514717ca3bf4@global-arts-culture": {
       "source": "cccb",
@@ -15554,7 +15690,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "89b209ca50a71cc158ee7d0874ba@global-arts-culture": {
       "source": "cccb",
@@ -15571,7 +15707,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "0e1ba5b10618f541a30898e0b194@global-arts-culture": {
       "source": "cccb",
@@ -15588,7 +15724,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "a87fab4da9de742693491314bd7c@global-arts-culture": {
       "source": "cccb",
@@ -15605,7 +15741,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "6238c26dbee6c8a99c75750a06a8@global-arts-culture": {
       "source": "cccb",
@@ -15622,7 +15758,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "1654551d65e9f51b7012d998d43f@global-arts-culture": {
       "source": "cccb",
@@ -15639,7 +15775,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "076a6fcff8a11b7e2491e12e8ca3@global-arts-culture": {
       "source": "cccb",
@@ -15656,7 +15792,7 @@
       "url": "https://www.cccb.org/en/w/la-novel%C2%B7la-de-no-ficcio",
       "description": "L'art de la novel·la",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "62fd38b1b6fed17ec33a6fb066f6@global-arts-culture": {
       "source": "cccb",
@@ -15673,7 +15809,7 @@
       "url": "https://www.cccb.org/en/w/shakespeare-l-alliberament-del-que-%C3%A9s-hum%C3%A0",
       "description": "Lectura i interpretació d’un clàssic",
       "status": "CANCELLED",
-      "missing_runs": 43
+      "missing_runs": 44
     },
     "9ca547f21a9933a7a5919c5cd35f@global-arts-culture": {
       "source": "gwu-arts",
@@ -15690,7 +15826,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     },
     "4f213a0de3a991f8f6065d553ceb@global-arts-culture": {
       "source": "gwu-arts",
@@ -15707,7 +15843,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     },
     "56f073d2bbb68e9164c06a049ce3@global-arts-culture": {
       "source": "gwu-arts",
@@ -15724,7 +15860,7 @@
       "url": "https://calendar.gwu.edu/event/eric-gottesmans-night-and-day",
       "description": "For Freedoms presents artist and educator Eric Gottesman’s NIGHT AND DAY which centers on Ethiopian journalist and author Baalu Girma’s controversial 1984 Amharic novel Oromay , written under the Derg regime and banned shortly after its publication. Drawing on Gottesman’s deep engagement with the novel, NIGHT AND DAY considers how artists create, communicate, and sustain cultural memory within and against conditions of censorship, political repression, and state violence. The exhibition extends beyond the gallery through a library of banned books, a self-guided workshop station that invites visitors to respond to censorship through writing and drawing, and a public conversation on how artist",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     },
     "cd69d731c8ec25c25aa531b94fd2@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -15741,7 +15877,7 @@
       "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 59
+      "missing_runs": 60
     },
     "55290c37f0c752c7d455a49fd3db@global-arts-culture": {
       "source": "noma",
@@ -15758,7 +15894,7 @@
       "url": "https://noma.org/event/gallery-talk-for-teens-second-nature-japanese-rinpa-paintings-from-the-gitter-yelen-collection/2027-01-19/",
       "description": "On November 17 and January 19, New Orleans Museum of Art is hosting a Gallery Talk for Teens. The programs will take place in the museum’s first floor Ella West Freeman Gallery, where the exhibition Second Nature: Japanese Rinpa Paintings from the Gitter-Yelen Collection is currently on view . This program will include an interactive gallery activity and a question-and-answer session to encourage peer discussion. To register for November 17’s program, please RSVP by October 30, 2026. To register for January 19’s program, please RSVP by December 10, 2026. To RSVP or for questions, contact Michelle Haysley, NOMA’s Education Programs Manager, at mhaysley@noma.org . Second Nature: Japanese Rinpa",
       "status": "CANCELLED",
-      "missing_runs": 63
+      "missing_runs": 64
     },
     "971861d67b111a1096594152beaa@global-arts-culture": {
       "source": "northwest-film-forum",
@@ -15775,7 +15911,7 @@
       "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 72
+      "missing_runs": 73
     },
     "557b65341c093ba5bbf566d2f841@global-arts-culture": {
       "source": "cccb",
@@ -15792,7 +15928,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 89
+      "missing_runs": 90
     },
     "26d4e08834337934bf64d3d48940@global-arts-culture": {
       "source": "cccb",
@@ -15809,7 +15945,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 89
+      "missing_runs": 90
     },
     "81cced99fd60708935ed41eb100d@global-arts-culture": {
       "source": "cccb",
@@ -15826,7 +15962,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 89
+      "missing_runs": 90
     },
     "5f90f3650e431585d075beb95ce8@global-arts-culture": {
       "source": "cccb",
@@ -15843,7 +15979,7 @@
       "url": "https://www.cccb.org/en/w/activities/lets-go-to-the-circus",
       "description": "Cinema for all the family",
       "status": "CANCELLED",
-      "missing_runs": 89
+      "missing_runs": 90
     }
   }
 }
