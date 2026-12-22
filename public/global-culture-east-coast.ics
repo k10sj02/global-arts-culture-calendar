@@ -6,38 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Global Culture — East Coast
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-SUMMARY:Exhibition on View | Building Books with Dayanita Singh — Provid
- ence
-DTSTART;TZID="UTC-05:00":20261220T000000
-DTSTAMP:20261222T004157Z
-UID:41d350ac05d693a95ddff93f8289@global-arts-culture
-CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
-DESCRIPTION:In her practice\, Dayanita Singh experiments with form through
-  photography\, architecture\, and books to create exhibitions. Using these
-  mediums\, Singh extends an invitation to audiences to question how books
- \, and book-making\, might transform a space into an exhibition. This show
-  takes cues from Singh’s artist-led approach to exhibitions to explore t
- he relationship between “making” and “reading.” With Singh’s Boo
- k Building (2022) as a blueprint\, this exhibition analyzes book-making as
-  an artistic practice\, material form\, and conceptual process. Works in t
- he exhibition span Singh’s career\, including Book Building (2022)\, Blu
- e Book (2009)\, File Room (2013)\, Museum of Chance (2014)\, and Sent a Le
- t\nCategory:  Open to the Public\nOriginal listing: https://events.brown.e
- du/bai/event/338354-exhibition-on-view-building-books-with-dayanita-singh
-LOCATION:Granoff Center for the Creative Arts\, Granoff Center for the Cre
- ative Arts
-STATUS:CANCELLED
-URL:https://events.brown.edu/bai/event/338354-exhibition-on-view-building-
- books-with-dayanita-singh
-X-GLOBAL-CULTURE-REGION:us
-X-GLOBAL-CULTURE-SOURCE:brown-arts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261221T090000
 DTEND;TZID="UTC-05:00":20261221T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:3a89991b8126e78dfa2ae8297820@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -59,7 +32,7 @@ SUMMARY:Exhibition on View | Liberty for Whom? Indigenous Unfreedom\, Resi
  stance and the Legacies of Revolutionary America — Providence
 DTSTART;TZID="UTC-05:00":20261221T100000
 DTEND;TZID="UTC-05:00":20261221T150000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d8683529f9e7692a486519012f23@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibition “ Liberty for Whom? Indigenous Unfreedom\, Re
@@ -88,7 +61,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261222T090000
 DTEND;TZID="UTC-05:00":20261222T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:b76877b5193ca00dc42fb26931f7@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -110,7 +83,7 @@ SUMMARY:Exhibition on View | Liberty for Whom? Indigenous Unfreedom\, Resi
  stance and the Legacies of Revolutionary America — Providence
 DTSTART;TZID="UTC-05:00":20261222T100000
 DTEND;TZID="UTC-05:00":20261222T150000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:807f93d38bd516f303ce097e7a36@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibition “ Liberty for Whom? Indigenous Unfreedom\, Re
@@ -139,7 +112,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261223T090000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:8d90c3eb715e85818d9df5da4775@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -160,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:7aab10ead82679eb9c0419cadd88@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -185,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:684bd0f499d65acc12b9895e0541@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -210,7 +183,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20261223T130000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:9ca547f21a9933a7a5919c5cd35f@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -236,7 +209,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261224T090000
 DTEND;TZID="UTC-05:00":20261224T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:f5a476b5466104588b3651c21035@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -258,7 +231,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261225T090000
 DTEND;TZID="UTC-05:00":20261225T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:36bc165f8a9525331693c8c29490@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -280,7 +253,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261228T090000
 DTEND;TZID="UTC-05:00":20261228T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:548e2a1791c91031d96907cfc95b@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -302,7 +275,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261229T090000
 DTEND;TZID="UTC-05:00":20261229T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:bb4502d2f571347682724b5e2f3d@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -324,7 +297,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261230T090000
 DTEND;TZID="UTC-05:00":20261230T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:8967544a891d3ac0eb739086794a@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -346,7 +319,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20261231T090000
 DTEND;TZID="UTC-05:00":20261231T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:f6cbebd5644152d7fde2eca6649f@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -368,7 +341,7 @@ SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
  ce
 DTSTART;TZID="UTC-05:00":20270101T090000
 DTEND;TZID="UTC-05:00":20270101T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:c27c6663e3ac5a72ba72ff6d250c@global-arts-culture
 CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
 DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
@@ -389,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:LIVESTREAM ONLY The 53rd Annual New Year's Day Marathon — New Yo
  rk
 DTSTART;TZID="UTC-05:00":20270101T130000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:f9aa81575f43700e9295e550b5d1@global-arts-culture
 CATEGORIES:Arts & Culture\,Reading\,New York\,United States
 DESCRIPTION:Category: Reading\nOriginal listing: https://www.poetryproject
@@ -404,7 +377,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The 53rd Annual New Year's Day Marathon — New York
 DTSTART;TZID="UTC-05:00":20270101T130000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:33c94d9e47cd0465326bc54d59f8@global-arts-culture
 CATEGORIES:Arts & Culture\,Reading\,New York\,United States
 DESCRIPTION:Category: Reading\nOriginal listing: https://www.poetryproject
@@ -420,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270102T130000
 DTEND;TZID="UTC-05:00":20270102T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:9d264d2513a06f024613c2052109@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -445,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270102T130000
 DTEND;TZID="UTC-05:00":20270102T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:41ba145f51a0f7f2185f81af0abd@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -470,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270102T130000
 DTEND;TZID="UTC-05:00":20270102T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:4f213a0de3a991f8f6065d553ceb@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -492,10 +465,83 @@ X-GLOBAL-CULTURE-REGION:us
 X-GLOBAL-CULTURE-SOURCE:gwu-arts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
+ ce
+DTSTART;TZID="UTC-05:00":20270104T090000
+DTEND;TZID="UTC-05:00":20270104T170000
+DTSTAMP:20261222T141026Z
+UID:54fc1c826bd750ffa7aa58f2302a@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition. The exhibi
+ t celebrates the centennial of Fernando Birri (1925–2017)\, the pioneeri
+ ng Argentine filmmaker\, artist\, and theorist of the New Latin American C
+ inema.\nCategory:  Open to the Public\nOriginal listing: https://events.br
+ own.edu/library/event/341454-a-pictorial-dragon-the-art-of-fernando-birri
+LOCATION:John Hay Library\, John Hay Library
+STATUS:CONFIRMED
+URL:https://events.brown.edu/library/event/341454-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit — Providen
+ ce
+DTSTART;TZID="UTC-05:00":20270105T090000
+DTEND;TZID="UTC-05:00":20270105T170000
+DTSTAMP:20261222T141026Z
+UID:58ae66a575e3aa060f93615f6cff@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition. The exhibi
+ t celebrates the centennial of Fernando Birri (1925–2017)\, the pioneeri
+ ng Argentine filmmaker\, artist\, and theorist of the New Latin American C
+ inema.\nCategory:  Open to the Public\nOriginal listing: https://events.br
+ own.edu/library/event/341455-a-pictorial-dragon-the-art-of-fernando-birri
+LOCATION:John Hay Library\, John Hay Library
+STATUS:CONFIRMED
+URL:https://events.brown.edu/library/event/341455-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exhibition on View | Liberty for Whom? Indigenous Unfreedom\, Resi
+ stance and the Legacies of Revolutionary America — Providence
+DTSTART;TZID="UTC-05:00":20270105T100000
+DTEND;TZID="UTC-05:00":20270105T150000
+DTSTAMP:20261222T141026Z
+UID:a8c94e8b5e4a9dcfcef7d01e8625@global-arts-culture
+CATEGORIES:Arts & Culture\, Open to the Public\,Providence\,United States
+DESCRIPTION:The exhibition “ Liberty for Whom? Indigenous Unfreedom\, Re
+ sistance and the Legacies of Revolutionary America \,” explores Indigeno
+ us experiences of enslavement and servitude in the era of the American Rev
+ olution\, drawing on the Stolen Relations Project . About the Exhibition N
+ ot all Americans experienced the Revolutionary rhetoric of liberty and rig
+ hts equally. The exhibition “Liberty for Whom? Indigenous Unfreedom\, Re
+ sistance and the Legacies of Revolutionary America” takes a closer look 
+ at the wider history of Native American enslavement and unfreedom\, with a
+  particular focus on the experiences of Indigenous people during the Ameri
+ can Revolutionary era. This exhibit highlights often-obscur\nCategory:  Op
+ en to the Public\nOriginal listing: https://events.brown.edu/cssj/event/34
+ 5330-exhibition-on-view-liberty-for-whom-indigenous
+LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
+ terman St.\, Providence\, RI 02906\, Ruth J. Simmons Center for the Study 
+ of Slavery & Justice\, 94 Waterman St.\, Providence\, RI 02906
+STATUS:CONFIRMED
+URL:https://events.brown.edu/cssj/event/345330-exhibition-on-view-liberty-
+ for-whom-indigenous
+X-GLOBAL-CULTURE-REGION:us
+X-GLOBAL-CULTURE-SOURCE:brown-arts
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270106T130000
 DTEND;TZID="UTC-05:00":20270106T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a11e67422244f0c50f4ef6e1c5da@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -520,7 +566,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270106T130000
 DTEND;TZID="UTC-05:00":20270106T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:1ac1ad60f574f211c01861afb96f@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -545,7 +591,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270106T130000
 DTEND;TZID="UTC-05:00":20270106T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:56f073d2bbb68e9164c06a049ce3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -570,7 +616,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270107T130000
 DTEND;TZID="UTC-05:00":20270107T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:ce3464f8761acadf3f283c52207b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -595,7 +641,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270107T130000
 DTEND;TZID="UTC-05:00":20270107T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:7c7d337378fec185de967c661ad9@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -620,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270108T130000
 DTEND;TZID="UTC-05:00":20270108T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:845ecd1de7a6daa1b42f90148cc6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -645,7 +691,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270108T130000
 DTEND;TZID="UTC-05:00":20270108T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:91b675130d4a8013cf273e0806b5@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -670,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270109T130000
 DTEND;TZID="UTC-05:00":20270109T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:fd5a7c4c3e7c0d5692029f185bb6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -695,7 +741,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270109T130000
 DTEND;TZID="UTC-05:00":20270109T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a102bb00ba61cbe460398b16ddad@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -720,7 +766,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270113T130000
 DTEND;TZID="UTC-05:00":20270113T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:4bd603d60cc7e6971402c7ed0fe3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -745,7 +791,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270113T130000
 DTEND;TZID="UTC-05:00":20270113T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:148a818f0f3ecd95294d6b4e2f42@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -770,7 +816,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270114T130000
 DTEND;TZID="UTC-05:00":20270114T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:cad3ffc3efb122c6d67d74e5624f@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -795,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270114T130000
 DTEND;TZID="UTC-05:00":20270114T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:f5df2c58a31b0505ace849f136a6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -820,7 +866,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270115T130000
 DTEND;TZID="UTC-05:00":20270115T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:dfae87a9423e8a54c1252458f3b3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -845,7 +891,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270115T130000
 DTEND;TZID="UTC-05:00":20270115T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:e73a7a4adc681c58af1070ac9ac1@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -869,7 +915,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270116
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:1f00f3c0ac09266482c1a6712d51@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -884,7 +930,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270116T130000
 DTEND;TZID="UTC-05:00":20270116T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:29a4ba64d8409460a0cd242f1736@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -909,7 +955,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270116T130000
 DTEND;TZID="UTC-05:00":20270116T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:75b925a31fdcf82759a2f787e5ff@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -933,7 +979,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Day He Arrives — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270116T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:099b39a52b79da0ba7d39c67bdc0@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -948,7 +994,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tale of Cinema — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270116T204500
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:85cab5c2d50107b3190d6e131d8e@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -964,7 +1010,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270120T130000
 DTEND;TZID="UTC-05:00":20270120T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:cafdadc8d01ef57e85fa1bedac67@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -989,7 +1035,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270120T130000
 DTEND;TZID="UTC-05:00":20270120T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:276fab7c27f83592e71cd0eda9e3@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1014,7 +1060,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270121T130000
 DTEND;TZID="UTC-05:00":20270121T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:58add1a7677fb288bc5ba4ad346d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1039,7 +1085,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270121T130000
 DTEND;TZID="UTC-05:00":20270121T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:1e0acf4dd376c94bb8dd638ee63c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1065,7 +1111,7 @@ SUMMARY:Book Launch: Transitional Shakespeare\, Gender and Adaption — Wa
  shington\, DC
 DTSTART;TZID="UTC-05:00":20270121T154500
 DTEND;TZID="UTC-05:00":20270121T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a701721f11e766dbeca31580c09c@global-arts-culture
 CATEGORIES:Arts & Culture\,Academic\,Washington\, DC\,United States
 DESCRIPTION:Join us for a book launch celebrating Professor of English Ale
@@ -1092,7 +1138,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270122T130000
 DTEND;TZID="UTC-05:00":20270122T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:99c81aceea53d3a617c7872d8e75@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1117,7 +1163,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270122T130000
 DTEND;TZID="UTC-05:00":20270122T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d1c20bda3e10e3d6f78ef1cdc127@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1141,7 +1187,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:On the Beach at Night Alone — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270122T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:5e3cd460af78b010a8cb22f59fa2@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1158,7 +1204,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Introduction — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270122T211500
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:29ca9949b05a6dee67aab50a236b@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1174,7 +1220,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270123T130000
 DTEND;TZID="UTC-05:00":20270123T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:51ef1f5cbd3f6fc733a80edfed6c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1199,7 +1245,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270123T130000
 DTEND;TZID="UTC-05:00":20270123T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:01a3d94a6826c8929b8f9e8ea588@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1223,7 +1269,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270126
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d9b8a3e77bd76a36548031561275@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -1238,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270127T130000
 DTEND;TZID="UTC-05:00":20270127T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:799e82c79389e64698183ba6d5d8@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1263,7 +1309,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270127T130000
 DTEND;TZID="UTC-05:00":20270127T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:e955ad0c5270e99eaade27839d5c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1288,7 +1334,7 @@ BEGIN:VEVENT
 SUMMARY:The International Family Law Year-in-Review — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270128T110000
 DTEND;TZID="UTC-05:00":20270128T123000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:c8b4b4c56d20a34d7c2f164f2310@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -1310,7 +1356,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270128T130000
 DTEND;TZID="UTC-05:00":20270128T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:feb3ed689a6085fc2e79d8a4ecb8@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1335,7 +1381,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270128T130000
 DTEND;TZID="UTC-05:00":20270128T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:aacd222e834263865fb5d4ce8112@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1360,7 +1406,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270129T130000
 DTEND;TZID="UTC-05:00":20270129T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:1dc98143e7a5a3d802b498f77b4e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1385,7 +1431,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270129T130000
 DTEND;TZID="UTC-05:00":20270129T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:637e3c4f77df5e817c87aee70b6d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1410,7 +1456,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270130T130000
 DTEND;TZID="UTC-05:00":20270130T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:b5368bc87b29eba24f35be3afaff@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1435,7 +1481,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270130T130000
 DTEND;TZID="UTC-05:00":20270130T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:970510829510a375c4df5910c2b8@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1459,7 +1505,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tale of Cinema — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270131T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:2e6023b4117978373ad0bb5ccfe3@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1474,7 +1520,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Virgin Stripped Bare by Her Bachelors — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270201T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:3909bac5c8c8dffb555e51c9f8c6@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1492,7 +1538,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270203T130000
 DTEND;TZID="UTC-05:00":20270203T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:1f6a460e0a4168175dc2b0dedf1c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1517,7 +1563,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270203T130000
 DTEND;TZID="UTC-05:00":20270203T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d7158b0f4a7921d343745b60af96@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1543,7 +1589,7 @@ SUMMARY:Dean's Conversation Series: Research for the Public Good — Washi
  ngton\, DC
 DTSTART;TZID="UTC-05:00":20270203T171500
 DTEND;TZID="UTC-05:00":20270203T181500
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:55c860b4c02e02cb9ad30c6777ce@global-arts-culture
 CATEGORIES:Arts & Culture\,Academic\,Washington\, DC\,United States
 DESCRIPTION:Moderated by CCAS Dean Paul Wahlbeck\, "Research for the Publi
@@ -1569,7 +1615,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270204T130000
 DTEND;TZID="UTC-05:00":20270204T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:5e107c6efedff1144360ab18244d@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1594,7 +1640,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270204T130000
 DTEND;TZID="UTC-05:00":20270204T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:13fa5a2dccb2a225316f26883a51@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1619,7 +1665,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270205T130000
 DTEND;TZID="UTC-05:00":20270205T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:2103db3449e2a31e8bf4e0d95f74@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1644,7 +1690,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270205T130000
 DTEND;TZID="UTC-05:00":20270205T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a1a5d9376ad0a70108910dffe63e@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1668,7 +1714,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Woman Is the Future of Man — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270205T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a4fdbf259ce8c3e6104b81244db2@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1685,7 +1731,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Oki's Movie — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270205T210000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:e87660ba6f67b9fa5e813c457ca9@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1701,7 +1747,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270206T130000
 DTEND;TZID="UTC-05:00":20270206T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:ff31c5a04f94a18aa78f48662887@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1726,7 +1772,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270206T130000
 DTEND;TZID="UTC-05:00":20270206T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:c09e2a7e6bef8013d20d436db2c6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1750,7 +1796,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270207
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:668a8403286c26570e27c8a76d2b@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -1764,7 +1810,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Day He Arrives — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270207T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:9d73e2df13a4c77ede0de6e1b84c@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1780,7 +1826,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270210T130000
 DTEND;TZID="UTC-05:00":20270210T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:47f8e1a144df75abb698cb5633de@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1805,7 +1851,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270210T130000
 DTEND;TZID="UTC-05:00":20270210T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:87c4ad46ffcbcb3f3daaf9571292@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1830,7 +1876,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270211T130000
 DTEND;TZID="UTC-05:00":20270211T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:8aaed21b016c3897b0b9eaa72c23@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1855,7 +1901,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270211T130000
 DTEND;TZID="UTC-05:00":20270211T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:6c5f7f067b073ea96d9758de667b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1880,7 +1926,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270212T130000
 DTEND;TZID="UTC-05:00":20270212T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:9c791eb6fd647ad9eca266f2df94@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1905,7 +1951,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270212T130000
 DTEND;TZID="UTC-05:00":20270212T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:2010816743cd728c1024477aa25c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1930,7 +1976,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270213T130000
 DTEND;TZID="UTC-05:00":20270213T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:4fd4763432a21374c133b1713594@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -1955,7 +2001,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270213T130000
 DTEND;TZID="UTC-05:00":20270213T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:4643b6924d3194e5c12136453b97@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -1979,7 +2025,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:On the Beach at Night Alone — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270214T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:3d9b866b14b0e2cc4ce92e15bf5d@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -1998,7 +2044,7 @@ SUMMARY:Bernard Center Speaker Series: Kat Geddes on Copyright’s Process
   Fetish for AI-Assisted Work — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270217T120000
 DTEND;TZID="UTC-05:00":20270217T130000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:4fbc681aaffea840a3ce0511c8ee@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -2024,7 +2070,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270217T130000
 DTEND;TZID="UTC-05:00":20270217T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:6a1aa4edc6b69dc0668c11898e61@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2049,7 +2095,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270217T130000
 DTEND;TZID="UTC-05:00":20270217T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:29793b8ca66865a878f7c1eafb0c@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2074,7 +2120,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270218T130000
 DTEND;TZID="UTC-05:00":20270218T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:3e92781cc6bbbb0b112c5572b99b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2099,7 +2145,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270218T130000
 DTEND;TZID="UTC-05:00":20270218T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:103baa4caf92935c73203db78103@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2123,7 +2169,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Three Minute Thesis Showdown — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270218T140000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:b17f42dceb16d564ae948e6eafaa@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:Step into the spotlight and compete for cash prizes\, campus p
@@ -2149,7 +2195,7 @@ BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:48f607ce0bcbf372fde88e9aca00@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -2164,7 +2210,7 @@ BEGIN:VEVENT
 SUMMARY:Cannupa Hanska Luger’s REFLECT — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270219T130000
 DTEND;TZID="UTC-05:00":20270219T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:6aeb07e52ea341f3d256d7bac1d5@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:REFLECT traces the evolution of artist Cannuap Hanska Luger’
@@ -2189,7 +2235,7 @@ BEGIN:VEVENT
 SUMMARY:Eric Gottesman’s NIGHT AND DAY — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270219T130000
 DTEND;TZID="UTC-05:00":20270219T170000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:13d59e7c306c5fac868671613310@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:For Freedoms presents artist and educator Eric Gottesman’s N
@@ -2213,7 +2259,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Woman Is the Future of Man — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270221T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a88f851e7a0fa1f14ef5e0afaf95@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2230,7 +2276,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SMALL MOUTH SOUNDS — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270225T193000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:a5196b6f557b94bf84190f93877b@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:by Bess Wohl\, Directed by Travis Xavier Can you find the mean
@@ -2255,7 +2301,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Right Now\, Wrong Then — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270226T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:ec4f6f24597d5d92976617daf3b8@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2270,7 +2316,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SMALL MOUTH SOUNDS — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270226T193000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:20731412e7d06d1277eac76f74f6@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:by Bess Wohl\, Directed by Travis Xavier Can you find the mean
@@ -2295,7 +2341,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hotel by the River — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270226T213000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:6a4528c96d298a4c264e37841f2c@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2310,7 +2356,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SMALL MOUTH SOUNDS — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270227T193000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:c2453d4ddebeaa0b758fcf7ef9f5@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:by Bess Wohl\, Directed by Travis Xavier Can you find the mean
@@ -2335,7 +2381,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SMALL MOUTH SOUNDS — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270228T140000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:81165e61f819b04bd37dd40635b1@global-arts-culture
 CATEGORIES:Arts & Culture\,Arts & Culture\,Washington\, DC\,United States
 DESCRIPTION:by Bess Wohl\, Directed by Travis Xavier Can you find the mean
@@ -2360,7 +2406,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nobody’s Daughter Haewon — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270228T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:714ce117a68747f50db4046ce893@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2378,7 +2424,7 @@ BEGIN:VEVENT
 SUMMARY:TRAILSCon 2027: Agency and Agentic AI: Building Trust Through Rese
  arch and Practice — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270303T000000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:e31d4da278d423d5356b5074c5ce@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -2408,7 +2454,7 @@ SUMMARY:1\,975 Nights: A Family's Journey Through Trauma\, Resilience\, an
  d Hope — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270303T120000
 DTEND;TZID="UTC-05:00":20270303T133000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:1d9cdce1d04e90fec1f33d993c7e@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -2432,7 +2478,7 @@ BEGIN:VEVENT
 SUMMARY:TRAILSCon 2027: Agency and Agentic AI: Building Trust Through Rese
  arch and Practice — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270304T000000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:9ab638b03ec765a466f1e1a56f10@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -2451,7 +2497,7 @@ DESCRIPTION:Agency refers to the ability of people and institutions to und
  ice
 LOCATION:Jack Morton Auditorium & University Student Center\, Washington\,
   DC
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://calendar.gwu.edu/event/trailscon-2027-agency-and-agentic-ai-bu
  ilding-trust-through-research-and-practice
 X-GLOBAL-CULTURE-REGION:us
@@ -2460,7 +2506,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:An Evening with David Falk — Washington\, DC
 DTSTART;TZID="UTC-05:00":20270306T000000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:67c78ab591c6e3e588c090500c9f@global-arts-culture
 CATEGORIES:Arts & Culture\,Lectures & Speakers\,Washington\, DC\,United St
  ates
@@ -2481,7 +2527,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Right Now\, Wrong Then — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270307T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:58f048b01288dc33903594ca41fa@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2496,7 +2542,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Day After — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270308T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:86f0194b080fed15e4037bf90e45@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2512,7 +2558,7 @@ BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:0107fe9fd0ea374cb3c30f61a562@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -2526,7 +2572,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nobody’s Daughter Haewon — Boston/Cambridge
 DTSTART;TZID="UTC-05:00":20270312T211500
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:2f1248b3cade069c8e780784b8c9@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Free for 
@@ -2543,7 +2589,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Oki's Movie — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270314T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:8f82bfc399ce94a13ea628460b34@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Free for 
@@ -2559,7 +2605,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hotel by the River — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270321T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:e50b43c3163135624105651eeb99@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2574,7 +2620,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Virgin Stripped Bare by Her Bachelors — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270328T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:418cabd8d1eb1c54e921ac1ec89b@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2591,7 +2637,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:in water — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270329T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:46b868a0ebe585f4ba0e2e9cab75@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2606,7 +2652,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Novelist’s Film — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270405T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d5fc5e6720ed60139366f1ef37dd@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2621,7 +2667,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Woman on the Beach — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270409T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:76330fe7112164b189b61856d23a@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2636,7 +2682,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Day After — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270409T213000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:f633da89a50df1d6f838db4bb37e@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2652,7 +2698,7 @@ BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270418
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:77e3881db8ada7354e3632a56e6f@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -2666,7 +2712,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Day She Returns — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270416T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:167d9d3a9f4039cb3bd58fec5764@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2681,7 +2727,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nowhere to Lay My Eyes — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270417T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:930f16f2ab4e5e4cb8d0ab0834b6@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2696,7 +2742,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270503
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:c13adc678a2d68870085da51416b@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -2710,7 +2756,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Woman on the Beach — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270516T150000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:3d65bc00a99722b01a5eaf9179d7@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2725,7 +2771,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:In Front of Your Face — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270517T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d1d3371dba3f99015039bb374799@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2741,7 +2787,7 @@ BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270522
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:9c0a56946c8169a5360ebb147065@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
@@ -2756,7 +2802,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:What Does That Nature Say to You — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270524T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:594e2c1c2b627b9c7f6810a91861@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2773,7 +2819,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Claire’s Camera — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270529T190000
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:80b502a923e8cf2c965d99b239f7@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2788,7 +2834,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:In Another Country — Boston/Cambridge
 DTSTART;TZID="UTC-04:00":20270529T204500
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:e1b9002728a118b2dfc8b600d30c@global-arts-culture
 CATEGORIES:Arts & Culture\,Film\,Boston/Cambridge\,United States
 DESCRIPTION:The Seasons of Hong Sangsoo Part II\, Winter ... — Directed 
@@ -2803,7 +2849,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Search — Philadelphia
 DTSTART;VALUE=DATE:20270626
-DTSTAMP:20261222T004157Z
+DTSTAMP:20261222T141026Z
 UID:d9119130ede3e8984c6e8c579e26@global-arts-culture
 CATEGORIES:Arts & Culture\,Performing Arts\,Philadelphia\,United States
 DESCRIPTION:Category: Performing Arts\nOriginal listing: https://fringeart
