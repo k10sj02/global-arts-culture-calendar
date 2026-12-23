@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22T18:12:19.107377-05:00",
-  "count": 821,
-  "cancelled": 134,
+  "generated": "2026-12-23T01:07:21.747969-05:00",
+  "count": 827,
+  "cancelled": 122,
   "regions": {
-    "us": 587,
+    "us": 593,
     "europe": 234,
     "mexico": 0
   },
@@ -15,14 +15,14 @@
     "gwu-arts": 67,
     "fringearts": 9,
     "redcat": 94,
-    "berkeley-arts": 40,
+    "berkeley-arts": 35,
     "northwest-film-forum": 86,
-    "artsatl": 222,
+    "artsatl": 223,
     "noma": 25,
     "cac-new-orleans": 2,
     "ica-london": 6,
-    "matadero-madrid": 36,
-    "cccb": 132,
+    "matadero-madrid": 32,
+    "cccb": 130,
     "silent-green": 64
   },
   "errors": {
