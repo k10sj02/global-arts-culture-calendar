@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24T09:00:09.111378-05:00",
-  "count": 831,
-  "cancelled": 123,
+  "generated": "2026-12-24T17:59:39.526622-05:00",
+  "count": 828,
+  "cancelled": 128,
   "regions": {
-    "us": 600,
+    "us": 597,
     "europe": 231,
     "mexico": 0
   },
@@ -11,7 +11,7 @@
     "poetry-project": 2,
     "brown-arts": 14,
     "chicago-humanities": 2,
-    "harvard-film-archive": 31,
+    "harvard-film-archive": 33,
     "gwu-arts": 64,
     "fringearts": 9,
     "redcat": 106,
