@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-24T17:59:39.526622-05:00",
-  "count": 828,
-  "cancelled": 128,
+  "generated": "2026-12-25T01:11:23.643369-05:00",
+  "count": 836,
+  "cancelled": 109,
   "regions": {
-    "us": 597,
+    "us": 605,
     "europe": 231,
     "mexico": 0
   },
   "sources": {
     "poetry-project": 2,
-    "brown-arts": 14,
+    "brown-arts": 13,
     "chicago-humanities": 2,
     "harvard-film-archive": 33,
-    "gwu-arts": 64,
+    "gwu-arts": 65,
     "fringearts": 9,
     "redcat": 106,
-    "berkeley-arts": 35,
+    "berkeley-arts": 30,
     "northwest-film-forum": 87,
-    "artsatl": 225,
+    "artsatl": 228,
     "noma": 25,
     "cac-new-orleans": 2,
     "ica-london": 5,
     "matadero-madrid": 37,
-    "cccb": 128,
+    "cccb": 127,
     "silent-green": 64
   },
   "errors": {
