@@ -1,14 +1,15 @@
 {
-  "generated": "2027-01-02T01:31:58.207477-05:00",
-  "count": 811,
-  "cancelled": 120,
+  "generated": "2027-01-02T13:28:17.884052-05:00",
+  "count": 804,
+  "cancelled": 128,
   "regions": {
-    "us": 608,
+    "us": 601,
     "europe": 203,
     "mexico": 0
   },
   "sources": {
     "brown-arts": 15,
+    "chicago-humanities": 2,
     "harvard-film-archive": 31,
     "gwu-arts": 65,
     "fringearts": 9,
@@ -24,8 +25,7 @@
     "silent-green": 64
   },
   "errors": {
-    "poetry-project": "The read operation timed out",
-    "chicago-humanities": "The read operation timed out",
+    "poetry-project": "No current Poetry Project events found",
     "inbal": "Client error '403 Forbidden' for url 'https://inba.gob.mx/cartelera/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   }
 }
